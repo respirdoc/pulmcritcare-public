@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="858" height="518" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="44" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Bladder Volume Estimate Concept</text>
+  <rect x="120" y="100" width="280" height="300" rx="12" fill="#0f172a"/>
+  <ellipse cx="260" cy="250" rx="90" ry="100" fill="#1e3a5f" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="170" y1="250" x2="350" y2="250" stroke="#4ade80" stroke-width="2"/>
+  <line x1="260" y1="150" x2="260" y2="350" stroke="#fbbf24" stroke-width="2"/>
+  <text x="440" y="180" font-family="system-ui,sans-serif" font-size="14" fill="#0f172a" font-weight="700">Volume ≈ L × W × H × k</text>
+  <text x="440" y="220" font-family="system-ui,sans-serif" font-size="13" fill="#334155">k is a correction factor</text>
+  <text x="440" y="250" font-family="system-ui,sans-serif" font-size="13" fill="#334155">(machine/protocol specific)</text>
+  <text x="440" y="300" font-family="system-ui,sans-serif" font-size="13" fill="#334155">Compare pre- and post-void</text>
+  <text x="440" y="330" font-family="system-ui,sans-serif" font-size="13" fill="#334155">for retention pathways</text>
+  <text x="40" y="460" font-family="system-ui,sans-serif" font-size="13" fill="#475569">Huge bladder + mild bilateral hydro may be back-pressure—empty bladder and reassess kidneys.</text>
+
+</svg>

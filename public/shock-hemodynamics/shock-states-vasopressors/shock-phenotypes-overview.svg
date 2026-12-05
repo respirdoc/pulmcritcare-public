@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="t d">
+  <title id="t">Four primary shock phenotypes</title>
+  <desc id="d">Hypovolemic, distributive, cardiogenic, and obstructive shock with key features</desc>
+  <rect width="960" height="640" fill="#f8fafc"/>
+  <rect x="1" y="1" width="958" height="638" fill="none" stroke="#e2e8f0" stroke-width="2" rx="14"/>
+  <text x="36" y="44" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Shock Phenotypes — Preload · Pump · Pipes · Obstruction</text>
+
+  <!-- Card 1 Hypovolemic -->
+  <rect x="28" y="72" width="440" height="250" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="48" y="108" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">1. Hypovolemic</text>
+  <text x="48" y="140" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#1e40af">Problem: low preload / lost volume</text>
+  <text x="48" y="170" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#1e40af">• Bleed, GI losses, burns, third-space</text>
+  <text x="48" y="198" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#1e40af">• Cool, dry, flat veins, narrow pulse pressure</text>
+  <text x="48" y="226" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#1e40af">• PAC: ↓ CVP/PCWP, ↓ CO, ↑ SVR</text>
+  <text x="48" y="254" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#1e40af">• POCUS: small hyperdynamic LV, small IVC</text>
+  <text x="48" y="290" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Rx: stop loss + volume + blood if needed</text>
+
+  <!-- Card 2 Distributive -->
+  <rect x="492" y="72" width="440" height="250" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="512" y="108" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="#78350f">2. Distributive</text>
+  <text x="512" y="140" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#92400e">Problem: low SVR / vasodilation</text>
+  <text x="512" y="170" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#92400e">• Sepsis, anaphylaxis, neurogenic, adrenal</text>
+  <text x="512" y="198" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#92400e">• Warm (classically), wide pulse pressure</text>
+  <text x="512" y="226" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#92400e">• PAC: ↓ SVR, normal/↑ CO early; CVP variable</text>
+  <text x="512" y="254" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#92400e">• POCUS: hyperdynamic LV (unless septic CM)</text>
+  <text x="512" y="290" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#78350f">Rx: fluids as appropriate + pressors + source control</text>
+
+  <!-- Card 3 Cardiogenic -->
+  <rect x="28" y="346" width="440" height="250" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="48" y="382" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="#7f1d1d">3. Cardiogenic</text>
+  <text x="48" y="414" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#991b1b">Problem: pump failure (usually LV)</text>
+  <text x="48" y="444" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#991b1b">• MI, myocarditis, end-stage CM, arrhythmia</text>
+  <text x="48" y="472" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#991b1b">• Cool, wet lungs, elevated JVP common</text>
+  <text x="48" y="500" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#991b1b">• PAC: ↑ PCWP, ↓ CO, ↑ SVR</text>
+  <text x="48" y="528" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#991b1b">• POCUS: poor LV, B-lines, large IVC often</text>
+  <text x="48" y="564" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#7f1d1d">Rx: inotropy ± afterload reduction ± MCS</text>
+
+  <!-- Card 4 Obstructive -->
+  <rect x="492" y="346" width="440" height="250" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+  <text x="512" y="382" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="#831843">4. Obstructive</text>
+  <text x="512" y="414" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#9d174d">Problem: blocked flow / filling</text>
+  <text x="512" y="444" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#9d174d">• PE, tamponade, tension PTX, dynamic LVOTO</text>
+  <text x="512" y="472" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#9d174d">• High venous pressures, clear or unequal lungs</text>
+  <text x="512" y="500" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#9d174d">• PAC: PE → ↑ PAP/PVR; tamponade equalized diastolics</text>
+  <text x="512" y="528" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#9d174d">• POCUS: RV strain / effusion+collapse / no sliding</text>
+  <text x="512" y="564" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#831843">Rx: relieve obstruction (lyse, drain, decompress)</text>
+</svg>

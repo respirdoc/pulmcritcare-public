@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="t d">
+  <title id="t">Depth and gain comparison</title>
+  <desc id="d">Three panels: too deep under-gain, over-gain, and optimized settings</desc>
+  <rect width="900" height="560" fill="#f8fafc"/>
+  <rect x="1" y="1" width="898" height="558" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="36" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Depth &amp; Gain: Wrong vs Optimized</text>
+
+  <!-- Panel 1 -->
+  <rect x="28" y="70" width="270" height="450" rx="12" fill="#0f172a"/>
+  <text x="48" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f87171">Too deep +</text>
+  <text x="48" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f87171">under-gain</text>
+  <ellipse cx="163" cy="230" rx="48" ry="28" fill="#334155"/>
+  <text x="48" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Target tiny at top</text>
+  <text x="48" y="350" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Empty black below</text>
+  <text x="48" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Miss fine detail</text>
+  <text x="48" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Far pathology lost</text>
+
+  <!-- Panel 2 -->
+  <rect x="315" y="70" width="270" height="450" rx="12" fill="#0f172a"/>
+  <text x="335" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#fbbf24">Over-gain</text>
+  <ellipse cx="450" cy="240" rx="78" ry="52" fill="#64748b"/>
+  <text x="335" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Fluid looks gray</text>
+  <text x="335" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Fake “sludge”</text>
+  <text x="335" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Noise everywhere</text>
+  <text x="335" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Borders washed out</text>
+
+  <!-- Panel 3 -->
+  <rect x="602" y="70" width="270" height="450" rx="12" fill="#0f172a"/>
+  <text x="622" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#4ade80">Optimized</text>
+  <ellipse cx="737" cy="245" rx="88" ry="58" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
+  <text x="622" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Target mid-screen</text>
+  <text x="622" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Fluid truly black</text>
+  <text x="622" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Walls crisp</text>
+  <text x="622" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">• Honest detail</text>
+</svg>

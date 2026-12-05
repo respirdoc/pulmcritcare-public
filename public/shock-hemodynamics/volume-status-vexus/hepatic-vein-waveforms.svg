@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="Hepatic vein pulse-wave Doppler patterns">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="24" y="32" font-family="system-ui,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#2a6175">Hepatic vein pulse-wave Doppler patterns</text>
+<rect x="40" y="55" width="270" height="400" rx="14" fill="#f8fafc" stroke="#e5e7eb"/>
+<text x="175" y="90" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#059669">Normal</text>
+<line x1="70" y1="200" x2="280" y2="200" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="60" y="195" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">baseline</text>
+
+    <!-- a wave (retrograde, above baseline) -->
+    <path d="M 90 200 Q 105 160 120 200" fill="none" stroke="#4396b5" stroke-width="3"/>
+    <text x="105" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#4396b5">a</text>
+    <!-- S wave large antegrade below -->
+    <path d="M 120 200 Q 150 310 180 200" fill="none" stroke="#4396b5" stroke-width="3"/>
+    <text x="150" y="330" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#4396b5">S</text>
+    <!-- v small -->
+    <path d="M 180 200 Q 190 185 200 200" fill="none" stroke="#4396b5" stroke-width="3"/>
+    <!-- D smaller than S -->
+    <path d="M 200 200 Q 225 260 250 200" fill="none" stroke="#4396b5" stroke-width="3"/>
+    <text x="225" y="280" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#4396b5">D</text>
+    <text x="175" y="380" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">S &gt; D (antegrade)</text>
+    <text x="175" y="402" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">Normal pattern</text>
+    <rect x="315" y="55" width="270" height="400" rx="14" fill="#f8fafc" stroke="#e5e7eb"/>
+<text x="450" y="90" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#d97706">Mild congestion</text>
+<line x1="345" y1="200" x2="555" y2="200" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="335" y="195" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">baseline</text>
+
+    <path d="M 365 200 Q 380 145 395 200" fill="none" stroke="#d97706" stroke-width="3"/>
+    <text x="380" y="135" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#d97706">a</text>
+    <path d="M 395 200 Q 425 265 455 200" fill="none" stroke="#d97706" stroke-width="3"/>
+    <text x="425" y="290" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#d97706">S</text>
+    <path d="M 455 200 Q 465 180 475 200" fill="none" stroke="#d97706" stroke-width="3"/>
+    <path d="M 475 200 Q 500 265 525 200" fill="none" stroke="#d97706" stroke-width="3"/>
+    <text x="500" y="290" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#d97706">D</text>
+    <text x="450" y="380" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">S ≈ D</text>
+    <text x="450" y="402" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">Mildly abnormal</text>
+    <rect x="590" y="55" width="270" height="400" rx="14" fill="#f8fafc" stroke="#e5e7eb"/>
+<text x="725" y="90" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#dc2626">Severe congestion</text>
+<line x1="620" y1="200" x2="830" y2="200" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="610" y="195" font-family="system-ui,sans-serif" font-size="11" fill="#6b7280">baseline</text>
+
+    <path d="M 640 200 Q 655 130 670 200" fill="none" stroke="#dc2626" stroke-width="3"/>
+    <text x="655" y="120" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#dc2626">a</text>
+    <!-- S reversed above baseline -->
+    <path d="M 670 200 Q 700 130 730 200" fill="none" stroke="#dc2626" stroke-width="3"/>
+    <text x="700" y="115" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#dc2626">S↑</text>
+    <path d="M 730 200 Q 740 175 750 200" fill="none" stroke="#dc2626" stroke-width="3"/>
+    <!-- large D below -->
+    <path d="M 750 200 Q 775 310 800 200" fill="none" stroke="#dc2626" stroke-width="3"/>
+    <text x="775" y="330" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#dc2626">D</text>
+    <text x="725" y="380" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">S reversal / D dominant</text>
+    <text x="725" y="402" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">Severely abnormal</text>
+    
+  <text x="450" y="475" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#4b5563">Schematic: above baseline = flow toward probe (often retrograde to RA); below = antegrade into RA. Correlate with ECG when available.</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+  <title id="t">Vasoactive drug selection by shock phenotype</title>
+  <desc id="d">First-line and adjunct pressors and inotropes by clinical phenotype</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="1" y="1" width="958" height="558" fill="none" stroke="#e2e8f0" stroke-width="2" rx="14"/>
+  <text x="36" y="42" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Vasoactive Selection by Phenotype (Starting Framework)</text>
+  <text x="36" y="68" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#64748b">Institutional protocols and patient-specific factors always override this teaching schematic.</text>
+
+  <g font-family="system-ui,-apple-system,sans-serif">
+    <rect x="36" y="96" width="280" height="200" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="52" y="128" font-size="16" font-weight="700" fill="#78350f">Septic / distributive</text>
+    <text x="52" y="160" font-size="13" fill="#92400e">1st: Norepinephrine</text>
+    <text x="52" y="184" font-size="13" fill="#92400e">2nd: Vasopressin (add-on)</text>
+    <text x="52" y="208" font-size="13" fill="#92400e">± Epinephrine if low CO</text>
+    <text x="52" y="232" font-size="13" fill="#92400e">± Hydrocortisone if refractory</text>
+    <text x="52" y="268" font-size="13" font-weight="700" fill="#78350f">Avoid pure α if true low CO</text>
+
+    <rect x="340" y="96" width="280" height="200" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="356" y="128" font-size="16" font-weight="700" fill="#7f1d1d">Cardiogenic (cold/wet)</text>
+    <text x="356" y="160" font-size="13" fill="#991b1b">Inotrope: Dobutamine or</text>
+    <text x="356" y="184" font-size="13" fill="#991b1b">Milrinone (if high SVR/RV)</text>
+    <text x="356" y="208" font-size="13" fill="#991b1b">Pressor: Norepi if MAP low</text>
+    <text x="356" y="232" font-size="13" fill="#991b1b">± Vasopressin sparingly</text>
+    <text x="356" y="268" font-size="13" font-weight="700" fill="#7f1d1d">Early MCS consult if refractory</text>
+
+    <rect x="644" y="96" width="280" height="200" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+    <text x="660" y="128" font-size="16" font-weight="700" fill="#831843">RV / PE obstructive</text>
+    <text x="660" y="160" font-size="13" fill="#9d174d">Support MAP: Norepinephrine</text>
+    <text x="660" y="184" font-size="13" fill="#9d174d">Inotrope: Dobutamine or</text>
+    <text x="660" y="208" font-size="13" fill="#9d174d">Milrinone (PVR ↓ effect)</text>
+    <text x="660" y="232" font-size="13" fill="#9d174d">Avoid pure α-heavy pressors</text>
+    <text x="660" y="268" font-size="13" font-weight="700" fill="#831843">Treat cause; careful fluids</text>
+
+    <rect x="36" y="320" width="280" height="200" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="52" y="352" font-size="16" font-weight="700" fill="#1e3a8a">Hypovolemic / bleed</text>
+    <text x="52" y="384" font-size="13" fill="#1e40af">Priority: stop loss + volume</text>
+    <text x="52" y="408" font-size="13" fill="#1e40af">/ blood products</text>
+    <text x="52" y="432" font-size="13" fill="#1e40af">Pressors: bridge only if MAP</text>
+    <text x="52" y="456" font-size="13" fill="#1e40af">life-threatening while filling</text>
+    <text x="52" y="492" font-size="13" font-weight="700" fill="#1e3a8a">Pressors ≠ substitute for blood</text>
+
+    <rect x="340" y="320" width="280" height="200" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="356" y="352" font-size="16" font-weight="700" fill="#312e81">Anaphylaxis</text>
+    <text x="356" y="384" font-size="13" fill="#3730a3">IM/IV epinephrine first</text>
+    <text x="356" y="408" font-size="13" fill="#3730a3">Fluids aggressively</text>
+    <text x="356" y="432" font-size="13" fill="#3730a3">Antihistamines / steroids</text>
+    <text x="356" y="456" font-size="13" fill="#3730a3">adjuncts, not primary MAP Rx</text>
+    <text x="356" y="492" font-size="13" font-weight="700" fill="#312e81">Refractory: epi infusion</text>
+
+    <rect x="644" y="320" width="280" height="200" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="660" y="352" font-size="16" font-weight="700" fill="#064e3b">Mixed / unclear</text>
+    <text x="660" y="384" font-size="13" fill="#065f46">Start Norepinephrine for MAP</text>
+    <text x="660" y="408" font-size="13" fill="#065f46">POCUS / lactate / source hunt</text>
+    <text x="660" y="432" font-size="13" fill="#065f46">Add inotrope if LV/RV weak</text>
+    <text x="660" y="456" font-size="13" fill="#065f46">Add vaso if vasodilated</text>
+    <text x="660" y="492" font-size="13" font-weight="700" fill="#064e3b">Reassess every titration</text>
+  </g>
+</svg>

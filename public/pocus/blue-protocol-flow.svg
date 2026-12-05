@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="40" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">BLUE Protocol — Acute Respiratory Failure (Adult)</text>
+  <g font-family="system-ui,sans-serif" font-size="12">
+    <rect x="280" y="70" width="240" height="40" rx="8" fill="#1d4ed8"/>
+    <text x="310" y="95" fill="#fff" font-weight="700">Anterior lung + PLAPS + veins</text>
+    <rect x="40" y="140" width="150" height="60" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="60" y="165" font-weight="700" fill="#1e3a8a">A-profile + sliding</text>
+    <text x="55" y="185" fill="#1e40af">→ check DVT → PE?</text>
+    <rect x="210" y="140" width="150" height="60" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="235" y="165" font-weight="700" fill="#14532d">B-profile</text>
+    <text x="220" y="185" fill="#166534">→ pulmonary edema</text>
+    <rect x="380" y="140" width="150" height="60" rx="8" fill="#fef3c7" stroke="#d97706"/>
+    <text x="400" y="165" font-weight="700" fill="#78350f">A/B or C</text>
+    <text x="395" y="185" fill="#92400e">→ pneumonia patterns</text>
+    <rect x="550" y="140" width="210" height="60" rx="8" fill="#fce7f3" stroke="#db2777"/>
+    <text x="575" y="165" font-weight="700" fill="#831843">A' (no sliding) + lung point</text>
+    <text x="590" y="185" fill="#9d174d">→ pneumothorax</text>
+    <rect x="40" y="230" width="720" height="180" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <text x="60" y="265" font-weight="700" fill="#0f172a" font-size="14">Critical care integration</text>
+    <text x="60" y="295" fill="#334155" font-size="13">• Always reassess after diuresis, recruitment, chest tube, or PE therapy</text>
+    <text x="60" y="325" fill="#334155" font-size="13">• PLAPS (Posterolateral Alveolar/Pleural Syndrome) detects effusion + posterior consolidation</text>
+    <text x="60" y="355" fill="#334155" font-size="13">• Combine with cardiac views if shock + dyspnea coexist (RUSH + BLUE overlap)</text>
+    <text x="60" y="385" fill="#334155" font-size="13">• False positives: large bullae, mainstem intubation, pleural adhesions, subcutaneous emphysema</text>
+  </g>
+
+</svg>

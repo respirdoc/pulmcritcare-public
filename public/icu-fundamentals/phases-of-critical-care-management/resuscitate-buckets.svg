@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Three buckets of resuscitation">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="28" y="34" font-family="system-ui,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#2a6175">Phase 2 — Resuscitate in three buckets</text>
+  <text x="28" y="58" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">Restore oxygen delivery and stop time-critical disease processes in parallel</text>
+
+  <g font-family="system-ui,sans-serif">
+    <rect x="40" y="90" width="250" height="210" rx="16" fill="#eef6f9" stroke="#4396b5" stroke-width="2"/>
+    <text x="165" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#2a6175">1. Gas exchange</text>
+    <text x="60" y="165" font-size="13" fill="#4b5563">O₂ → HFNC / NIV</text>
+    <text x="60" y="190" font-size="13" fill="#4b5563">→ Intubation if failing</text>
+    <text x="60" y="215" font-size="13" fill="#4b5563">Protect lungs early</text>
+    <text x="60" y="250" font-size="12" fill="#2a6175" font-weight="600">Goal: adequate O₂ delivery</text>
+    <text x="60" y="270" font-size="12" fill="#2a6175" font-weight="600">without VILI / delay</text>
+
+    <rect x="325" y="90" width="250" height="210" rx="16" fill="#e8f5ef" stroke="#3d9b74" stroke-width="2"/>
+    <text x="450" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1f6b4f">2. Perfusion</text>
+    <text x="345" y="165" font-size="13" fill="#4b5563">Fluids if responsive</text>
+    <text x="345" y="190" font-size="13" fill="#4b5563">Vasopressors / inotropes</text>
+    <text x="345" y="215" font-size="13" fill="#4b5563">POCUS phenotype</text>
+    <text x="345" y="250" font-size="12" fill="#1f6b4f" font-weight="600">Goal: organ perfusion,</text>
+    <text x="345" y="270" font-size="12" fill="#1f6b4f" font-weight="600">not a single number</text>
+
+    <rect x="610" y="90" width="250" height="210" rx="16" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="735" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#b45309">3. Source / disease</text>
+    <text x="630" y="165" font-size="13" fill="#4b5563">Sepsis: abx + source control</text>
+    <text x="630" y="190" font-size="13" fill="#4b5563">STEMI: reperfusion</text>
+    <text x="630" y="215" font-size="13" fill="#4b5563">Bleed / K⁺ / PE / tamponade</text>
+    <text x="630" y="250" font-size="12" fill="#b45309" font-weight="600">Goal: reverse the driver</text>
+    <text x="630" y="270" font-size="12" fill="#b45309" font-weight="600">while supporting organs</text>
+  </g>
+</svg>

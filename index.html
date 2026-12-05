@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PulmCritCare — pulmonary and critical care education for medical residents and new nurse practitioners."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="theme-color" content="#4396B5" />
+    <title>PulmCritCare — Pulmonary & Critical Care Medicine</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PulmCritCare — Pulmonary & Critical Care Medicine" />
+    <meta
+      property="og:description"
+      content="PulmCritCare — pulmonary and critical care education for medical residents and new nurse practitioners."
+    />
+    <meta property="og:image" content="https://www.pulmcritcare.com/logo-square.png" />
+    <meta property="og:url" content="https://www.pulmcritcare.com/" />
+    <meta property="og:site_name" content="PulmCritCare" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PulmCritCare — Pulmonary & Critical Care Medicine" />
+    <meta
+      name="twitter:description"
+      content="PulmCritCare — pulmonary and critical care education for medical residents and new nurse practitioners."
+    />
+    <meta name="twitter:image" content="https://www.pulmcritcare.com/logo-square.png" />
+    <!-- Google tag (gtag.js) - GA4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVS0KLV5GM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'G-RVS0KLV5GM')
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      ;(function (location) {
+        if (location.search[1] === '/') {
+          var decoded = location.search
+            .slice(1)
+            .split('&')
+            .map(function (segment) {
+              return segment.replace(/~and~/g, '&')
+            })
+            .join('?')
+          window.history.replaceState(
+            null,
+            null,
+            location.pathname.slice(0, -1) + decoded + location.hash,
+          )
+        }
+      })(window.location)
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img">
+  <rect width="960" height="580" fill="#f8fafc"/>
+  <rect x="1" y="1" width="958" height="578" fill="none" stroke="#e2e8f0" stroke-width="2" rx="14"/>
+  <text x="36" y="40" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Common Modes — When to Reach for Them</text>
+
+  <g font-family="system-ui,-apple-system,sans-serif" font-size="13">
+    <rect x="28" y="70" width="440" height="150" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="48" y="100" font-size="16" font-weight="700" fill="#1e3a8a">AC-VC / Volume Control</text>
+    <text x="48" y="130" fill="#1e40af">Guaranteed VT each mandatory breath</text>
+    <text x="48" y="155" fill="#1e40af">Use: initial vent setup, ARDS VT control,</text>
+    <text x="48" y="178" fill="#1e40af">need for stable minute ventilation</text>
+    <text x="48" y="205" font-weight="600" fill="#1e3a8a">Watch: rising PIP if resistance/compliance worsen</text>
+
+    <rect x="492" y="70" width="440" height="150" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="512" y="100" font-size="16" font-weight="700" fill="#14532d">AC-PC / Pressure Control</text>
+    <text x="512" y="130" fill="#166534">Set inspiratory pressure + Ti</text>
+    <text x="512" y="155" fill="#166534">Use: high PIP on VC, stiff lungs,</text>
+    <text x="512" y="178" fill="#166534">some prefer for synchrony / decelerating flow</text>
+    <text x="512" y="205" font-weight="600" fill="#14532d">Watch: VT falls if compliance falls</text>
+
+    <rect x="28" y="240" width="440" height="150" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="48" y="270" font-size="16" font-weight="700" fill="#78350f">PSV / Pressure Support</text>
+    <text x="48" y="300" fill="#92400e">All breaths patient-triggered</text>
+    <text x="48" y="325" fill="#92400e">Use: spontaneous trials, weaning,</text>
+    <text x="48" y="348" fill="#92400e">stable patients with good drive</text>
+    <text x="48" y="375" font-weight="600" fill="#78350f">Watch: apnea, fatigue, inadequate VT</text>
+
+    <rect x="492" y="240" width="440" height="150" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+    <text x="512" y="270" font-size="16" font-weight="700" fill="#831843">SIMV ± PS</text>
+    <text x="512" y="300" fill="#9d174d">Mandatory breaths + spontaneous</text>
+    <text x="512" y="325" fill="#9d174d">Use: less common primary mode now;</text>
+    <text x="512" y="348" fill="#9d174d">transition / institutional preference</text>
+    <text x="512" y="375" font-weight="600" fill="#831843">Watch: increased work between breaths</text>
+
+    <rect x="28" y="410" width="904" height="130" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="48" y="445" font-size="15" font-weight="700" fill="#0f172a">Other modes you will hear about</text>
+    <text x="48" y="475" fill="#334155">• PRVC / VC+ / adaptive volume-targeted pressure modes — deliver a target VT with variable pressure</text>
+    <text x="48" y="502" fill="#334155">• APRV / BiLevel — long high-pressure phase for recruitment (experienced teams; watch auto-PEEP / RV)</text>
+    <text x="48" y="529" fill="#334155">• NIPPV (BiPAP/CPAP) — non-invasive; not the same as invasive AC modes but same gas-exchange goals</text>
+  </g>
+</svg>

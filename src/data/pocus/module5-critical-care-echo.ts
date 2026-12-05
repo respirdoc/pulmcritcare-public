@@ -1,0 +1,222 @@
+import type { PocusSubtopic } from '../pocus'
+
+/** Adult POCUS — Module 5: Advanced Critical Care Echo (board-review). */
+import { quantitative_calculationsContent } from '../critical-care-echo/quantitative-calculations'
+import { aortic_regurgitationContent } from '../critical-care-echo/aortic-regurgitation'
+import { mitral_regurgitationContent } from '../critical-care-echo/mitral-regurgitation'
+import { tricuspid_regurgitation_rvContent } from '../critical-care-echo/tricuspid-regurgitation-rv'
+import { valvular_stenosisContent } from '../critical-care-echo/valvular-stenosis'
+import { diastolic_functionContent } from '../critical-care-echo/diastolic-function'
+import { tamponade_constrictionContent } from '../critical-care-echo/tamponade-constriction'
+import { wall_motion_mi_complicationsContent } from '../critical-care-echo/wall-motion-mi-complications'
+import { intracardiac_massesContent } from '../critical-care-echo/intracardiac-masses'
+import { congenital_heart_diseaseContent } from '../critical-care-echo/congenital-heart-disease'
+import { lv_chamber_assessmentContent } from '../critical-care-echo/lv-chamber-assessment'
+import { hemodynamics_volumeContent } from '../critical-care-echo/hemodynamics-volume'
+import { rv_function_ph_peContent } from '../critical-care-echo/rv-function-ph-pe'
+import { m_mode_high_yieldContent } from '../critical-care-echo/m-mode-high-yield'
+import { physics_artifacts_knobologyContent } from '../critical-care-echo/physics-artifacts-knobology'
+import { lung_pleura_blueContent } from '../critical-care-echo/lung-pleura-blue'
+import { vascular_trauma_abdomenContent } from '../critical-care-echo/vascular-trauma-abdomen'
+import { devices_prosthetic_valvesContent } from '../critical-care-echo/devices-prosthetic-valves'
+
+export const module5Topics: PocusSubtopic[] = [
+  {
+    slug: 'quantitative-calculations',
+    title: 'Quantitative Echo Calculations',
+    shortTitle: 'Quantitative Echo Calculations',
+    description: 'Continuity equation, stroke volume, regurgitant volume, EROA, and PISA methods for board-level quantification.',
+    content: quantitative_calculationsContent,
+    weight: 26,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'aortic-regurgitation',
+    title: 'Aortic Regurgitation',
+    shortTitle: 'Aortic Regurgitation',
+    description: 'AR mechanisms, endocarditis cases, vena contracta, RVol/RF/EROA, pressure half-time, jet width, and holodiastolic flow reversal.',
+    content: aortic_regurgitationContent,
+    weight: 27,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'mitral-regurgitation',
+    title: 'Mitral Regurgitation',
+    shortTitle: 'Mitral Regurgitation',
+    description: 'MV anatomy, Carpentier classification, primary vs secondary MR, tenting area, MVP diagnosis, and MR severity criteria.',
+    content: mitral_regurgitationContent,
+    weight: 28,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'tricuspid-regurgitation-rv',
+    title: 'Tricuspid Regurgitation & RV Dysfunction',
+    shortTitle: 'Tricuspid Regurgitation & RV Dysfunction',
+    description: 'TR causes and severity, hepatic vein flow, and TAPSE/RV dysfunction markers.',
+    content: tricuspid_regurgitation_rvContent,
+    weight: 29,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'valvular-stenosis',
+    title: 'Valvular Stenosis',
+    shortTitle: 'Valvular Stenosis',
+    description: 'Aortic, mitral, tricuspid, and pulmonic stenosis severity grading with continuity and PHT methods.',
+    content: valvular_stenosisContent,
+    weight: 30,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'diastolic-function',
+    title: 'LV Diastolic Function',
+    shortTitle: 'LV Diastolic Function',
+    description: 'e\\u2032, tissue Doppler patterns, Valsalva maneuvers, and filling-pressure estimation pearls.',
+    content: diastolic_functionContent,
+    weight: 31,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'tamponade-constriction',
+    title: 'Tamponade & Constrictive Physiology',
+    shortTitle: 'Tamponade & Constrictive Physiology',
+    description: 'Echo signs of tamponade, chamber collapse, respiratory variation, and constriction vs restriction concepts.',
+    content: tamponade_constrictionContent,
+    weight: 32,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'wall-motion-mi-complications',
+    title: 'Wall Motion & MI Complications',
+    shortTitle: 'Wall Motion & MI Complications',
+    description: 'WMSI scoring, hypokinesis/akinesis, LV aneurysm, VSD, papillary rupture concepts, and post-MI complications.',
+    content: wall_motion_mi_complicationsContent,
+    weight: 33,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'intracardiac-masses',
+    title: 'Intracardiac Masses & Pseudomasses',
+    shortTitle: 'Intracardiac Masses & Pseudomasses',
+    description: 'Myxoma, fibroelastoma, Lambl\\u2019s, fibroma, thrombus mimics, Eustachian valve, Chiari network, and rare tumors.',
+    content: intracardiac_massesContent,
+    weight: 34,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'congenital-heart-disease',
+    title: 'Adult Congenital Heart Disease',
+    shortTitle: 'Adult Congenital Heart Disease',
+    description: 'High-yield CHD for boards: ASDs, PFO, Ebstein, transposition, univentricular hearts, and valve morphology variants.',
+    content: congenital_heart_diseaseContent,
+    weight: 35,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'lv-chamber-assessment',
+    title: 'LV Chamber Assessment',
+    shortTitle: 'LV Chamber Assessment',
+    description: 'Fractional shortening, Simpson biplane, internal dimensions, relative wall thickness, and EF grading.',
+    content: lv_chamber_assessmentContent,
+    weight: 36,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'hemodynamics-volume',
+    title: 'Hemodynamics & Volume Responsiveness',
+    shortTitle: 'Hemodynamics & Volume Responsiveness',
+    description: 'Hepatic vein flow, LAP estimation, preload vs fluid responsiveness, and IVC pitfalls on mechanical ventilation.',
+    content: hemodynamics_volumeContent,
+    weight: 37,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'rv-function-ph-pe',
+    title: 'RV Function, Pulmonary Hypertension & PE',
+    shortTitle: 'RV Function, Pulmonary Hypertension & PE',
+    description: 'RV dimensions, FAC, S\\u2032, septal dyskinesia, ARDS ACP risk, IVC under PPV, and PE high-yield findings.',
+    content: rv_function_ph_peContent,
+    weight: 38,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'm-mode-high-yield',
+    title: 'M-Mode High-Yield Patterns',
+    shortTitle: 'M-Mode High-Yield Patterns',
+    description: 'M-mode physics and classic board patterns: MVP, AR, MS, myxoma, flutter, AS, HCM, PV disease, tamponade cases.',
+    content: m_mode_high_yieldContent,
+    weight: 39,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'physics-artifacts-knobology',
+    title: 'Physics, Artifacts & Knobology',
+    shortTitle: 'Physics, Artifacts & Knobology',
+    description: 'PRF, Doppler shift, imaging assumptions, mirror/side-lobe, enhancement, clutter, and knobology board facts.',
+    content: physics_artifacts_knobologyContent,
+    weight: 40,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'lung-pleura-blue',
+    title: 'Lung, Pleura & BLUE Protocol',
+    shortTitle: 'Lung, Pleura & BLUE Protocol',
+    description: 'PTX, effusion, B-lines, consolidation, air bronchograms, pneumonia performance, and BLUE algorithm.',
+    content: lung_pleura_blueContent,
+    weight: 41,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'vascular-trauma-abdomen',
+    title: 'Vascular, Abdominal & Trauma Ultrasound',
+    shortTitle: 'Vascular, Abdominal & Trauma Ultrasound',
+    description: 'DVT compression technique, bowel/ileus, eFAST windows, and vascular injury Doppler patterns.',
+    content: vascular_trauma_abdomenContent,
+    weight: 42,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  },
+  {
+    slug: 'devices-prosthetic-valves',
+    title: 'Devices, ECMO/Impella & Prosthetic Valves',
+    shortTitle: 'Devices, ECMO/Impella & Prosthetic Valves',
+    description: 'ECMO weaning predictors, Impella contraindications, and prosthetic aortic/mitral valve board assessment.',
+    content: devices_prosthetic_valvesContent,
+    weight: 43,
+    module: 5,
+    moduleName: 'Advanced Critical Care Echo',
+    textbookReferences: '## Primary Source\n\n- Author personal **High Yield Critical Care Echo** board-review compilation (EchoSAP-aligned valvular notes, ASE cutoffs, critical care ultrasound high-yield).\n\n## Related Guidelines & References\n\n- ASE chamber quantification and valvular regurgitation/stenosis guideline documents (use current institutional ASE/ACC versions).\n- Critical care ultrasound consensus statements for lung, vascular, and hemodynamic applications.\n\n## Scope Note\n\nAdult patients. Quantitative thresholds are board high-yield anchors — integrate with mechanism, loading conditions, and clinical severity before changing management.\n',
+  }
+]

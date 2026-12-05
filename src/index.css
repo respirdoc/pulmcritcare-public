@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Epilogue", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary-25: #eef6f9;
+  --color-primary-50: #dceef4;
+  --color-primary-100: #b9dce8;
+  --color-primary-200: #8fc5d8;
+  --color-primary-300: #6aafc8;
+  --color-primary-400: #57a0be;
+  --color-primary-500: #4b9bbb;
+  --color-primary-600: #4396b5;
+  --color-primary-700: #357a94;
+  --color-primary-800: #2a6175;
+  --color-primary-900: #1d4454;
+
+  --color-violet-25: #f2eff7;
+  --color-violet-50: #d5cce5;
+  --color-violet-100: #c0b2d9;
+  --color-violet-200: #ab98cc;
+  --color-violet-500: #6d50a1;
+  --color-violet-600: #574081;
+  --color-violet-800: #2c2040;
+
+  --color-surface: #fafafa;
+  --color-cream: #fff9f3;
+  --color-warm: #fcf0e1;
+  --color-accent: #fc7b36;
+
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-gray-800 antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight text-gray-900;
+  }
+}
+
+@layer components {
+  .prose-medical {
+    @apply max-w-none text-base leading-relaxed text-gray-700;
+  }
+
+  .prose-medical h2 {
+    @apply mt-10 mb-4 text-2xl text-primary-800;
+  }
+
+  .prose-medical h3 {
+    @apply mt-8 mb-3 text-xl text-primary-700;
+  }
+
+  .prose-medical p {
+    @apply mb-4;
+  }
+
+  .prose-medical ul {
+    @apply mb-4 list-disc space-y-2 pl-6;
+  }
+
+  .prose-medical ol {
+    @apply mb-4 list-decimal space-y-2 pl-6;
+  }
+
+  .prose-medical li {
+    @apply text-gray-700;
+  }
+
+  .prose-medical strong {
+    @apply font-semibold text-gray-900;
+  }
+
+  .prose-medical a {
+    @apply text-primary-600 underline decoration-primary-200 underline-offset-2 hover:text-primary-700;
+  }
+
+  .prose-medical blockquote {
+    @apply my-6 border-l-4 border-primary-300 bg-primary-25 py-3 pl-4 text-gray-700 italic;
+  }
+
+  .prose-medical code {
+    @apply rounded bg-gray-100 px-1.5 py-0.5 text-sm text-primary-800;
+  }
+
+  .prose-medical .figure-block img {
+    @apply my-0 mx-auto h-auto w-full max-w-full rounded-2xl border border-gray-100 bg-white object-contain shadow-md;
+    /* Prefer full content-column width so board-review echo stills stay study-sized */
+    min-height: 12rem;
+  }
+
+  .prose-medical .figure-block {
+    @apply my-10 text-center;
+  }
+
+  .prose-medical .image-caption {
+    @apply mt-3 text-center text-sm text-gray-700;
+  }
+
+  .prose-medical .figure-source {
+    @apply -mt-4 mb-8 text-center text-xs leading-relaxed text-gray-500;
+  }
+
+  /* Markdown / GFM tables — site-wide breathing room between columns */
+  .prose-medical .table-scroll {
+    @apply my-6 w-full overflow-x-auto rounded-xl border border-gray-100 bg-white shadow-sm;
+  }
+
+  .prose-medical table {
+    @apply w-full min-w-full border-collapse text-left text-sm leading-relaxed;
+  }
+
+  .prose-medical thead {
+    @apply border-b border-primary-100 bg-primary-25;
+  }
+
+  .prose-medical th {
+    @apply px-5 py-3.5 align-top font-semibold text-primary-800;
+  }
+
+  .prose-medical td {
+    @apply border-b border-gray-100 px-5 py-3.5 align-top text-gray-700;
+  }
+
+  .prose-medical tbody tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .prose-medical tbody tr:nth-child(even) {
+    @apply bg-gray-50/60;
+  }
+
+  .prose-medical th + th,
+  .prose-medical td + td {
+    @apply border-l border-gray-100;
+  }
+}
+
+

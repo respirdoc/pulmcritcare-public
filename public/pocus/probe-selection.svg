@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Adult Probe Selection</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="40" y="90" width="230" height="300" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="60" y="125" font-weight="700" fill="#1e3a8a" font-size="16">Linear (high f)</text>
+    <text x="60" y="155" fill="#1e40af">~7–15+ MHz</text>
+    <text x="60" y="185" fill="#1e40af">• Vascular access</text>
+    <text x="60" y="210" fill="#1e40af">• DVT</text>
+    <text x="60" y="235" fill="#1e40af">• Soft tissue / MSK</text>
+    <text x="60" y="260" fill="#1e40af">• Ocular (reduced MI)</text>
+    <text x="60" y="285" fill="#1e40af">• Lung sliding (pleura)</text>
+    <text x="60" y="320" fill="#1e3a8a" font-weight="600">Best resolution</text>
+    <text x="60" y="345" fill="#1e3a8a">Limited depth</text>
+
+    <rect x="285" y="90" width="230" height="300" rx="12" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="305" y="125" font-weight="700" fill="#14532d" font-size="16">Curvilinear</text>
+    <text x="305" y="155" fill="#166534">~2–5 MHz</text>
+    <text x="305" y="185" fill="#166534">• FAST / eFAST</text>
+    <text x="305" y="210" fill="#166534">• Aorta / GB / renal</text>
+    <text x="305" y="235" fill="#166534">• Bladder / OB</text>
+    <text x="305" y="260" fill="#166534">• Deep soft tissue</text>
+    <text x="305" y="285" fill="#166534">• Lung (some views)</text>
+    <text x="305" y="320" fill="#14532d" font-weight="600">Deep penetration</text>
+    <text x="305" y="345" fill="#14532d">Wide field</text>
+
+    <rect x="530" y="90" width="230" height="300" rx="12" fill="#fef3c7" stroke="#d97706"/>
+    <text x="550" y="125" font-weight="700" fill="#78350f" font-size="16">Phased array</text>
+    <text x="550" y="155" fill="#92400e">~1–5 MHz</text>
+    <text x="550" y="185" fill="#92400e">• Cardiac FOCUS</text>
+    <text x="550" y="210" fill="#92400e">• RUSH heart views</text>
+    <text x="550" y="235" fill="#92400e">• Subcostal IVC</text>
+    <text x="550" y="260" fill="#92400e">• Intercostal windows</text>
+    <text x="550" y="285" fill="#92400e">• Some lung views</text>
+    <text x="550" y="320" fill="#78350f" font-weight="600">Small footprint</text>
+    <text x="550" y="345" fill="#78350f">Between ribs</text>
+  </g>
+
+</svg>

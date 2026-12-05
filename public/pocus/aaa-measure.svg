@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="858" height="518" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="44" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">AAA Measurement: Outer-to-Outer AP Diameter</text>
+  <rect x="200" y="100" width="460" height="320" rx="12" fill="#0f172a"/>
+  <ellipse cx="430" cy="260" rx="110" ry="90" fill="none" stroke="#f87171" stroke-width="6"/>
+  <line x1="430" y1="170" x2="430" y2="350" stroke="#4ade80" stroke-width="3"/>
+  <text x="450" y="200" fill="#4ade80" font-family="system-ui,sans-serif" font-size="14" font-weight="700">AP outer→outer</text>
+  <ellipse cx="430" cy="400" rx="80" ry="20" fill="#334155"/>
+  <text x="390" y="405" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">Vertebral shadow</text>
+  <text x="40" y="470" font-family="system-ui,sans-serif" font-size="13" fill="#475569">Measure perpendicular to vessel axis. ≥3.0 cm = aneurysm (common definition). Follow to iliacs when possible.</text>
+
+</svg>

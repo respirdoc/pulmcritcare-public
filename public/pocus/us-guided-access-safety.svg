@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Ultrasound-Guided Vascular Access Safety Loop</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="40" y="100" width="140" height="70" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="70" y="130" font-weight="700" fill="#1e3a8a">Identify</text>
+    <text x="55" y="155" fill="#1e40af">Vein vs artery</text>
+    <rect x="210" y="100" width="140" height="70" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="245" y="130" font-weight="700" fill="#14532d">Compress</text>
+    <text x="225" y="155" fill="#166534">Vein collapses</text>
+    <rect x="380" y="100" width="140" height="70" rx="8" fill="#fef3c7" stroke="#d97706"/>
+    <text x="415" y="130" font-weight="700" fill="#78350f">Needle tip</text>
+    <text x="400" y="155" fill="#92400e">Track continuously</text>
+    <rect x="550" y="100" width="210" height="70" rx="8" fill="#fce7f3" stroke="#db2777"/>
+    <text x="590" y="130" font-weight="700" fill="#831843">Confirm</text>
+    <text x="570" y="155" fill="#9d174d">Wire/catheter in vein</text>
+    <rect x="40" y="210" width="720" height="200" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <text x="60" y="245" font-weight="700" fill="#0f172a">Pearls</text>
+    <text x="60" y="280" fill="#334155">• In-plane shows entire needle shaft; out-of-plane needs meticulous tip tracking (follow the tip)</text>
+    <text x="60" y="310" fill="#334155">• Color Doppler and probe pressure help distinguish artery from noncompressible vein</text>
+    <text x="60" y="340" fill="#334155">• For IJ: Trendelenburg if safe; watch carotid; confirm lung sliding after subclavian/IJ attempts</text>
+    <text x="60" y="370" fill="#334155">• For PIV/midline: choose large, straight, shallow target; aseptic technique remains mandatory</text>
+  </g>
+
+</svg>

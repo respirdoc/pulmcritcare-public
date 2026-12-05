@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="40" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">RUSH Protocol — HI-MAP Framework (Adult Shock)</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="300" y="70" width="200" height="45" rx="8" fill="#1d4ed8"/>
+    <text x="335" y="98" fill="#fff" font-weight="700">Unstable / Shock</text>
+    <path d="M400 115 L400 140" stroke="#64748b" stroke-width="2"/>
+    <rect x="40" y="145" width="140" height="70" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="60" y="175" font-weight="700" fill="#1e3a8a">Heart</text>
+    <text x="55" y="198" fill="#1e40af">Pump failure?</text>
+    <rect x="200" y="145" width="140" height="70" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="235" y="175" font-weight="700" fill="#14532d">IVC</text>
+    <text x="210" y="198" fill="#166534">Volume status?</text>
+    <rect x="360" y="145" width="140" height="70" rx="8" fill="#fef3c7" stroke="#d97706"/>
+    <text x="385" y="175" font-weight="700" fill="#78350f">Morison</text>
+    <text x="375" y="198" fill="#92400e">Free fluid?</text>
+    <rect x="520" y="145" width="110" height="70" rx="8" fill="#fce7f3" stroke="#db2777"/>
+    <text x="545" y="175" font-weight="700" fill="#831843">Aorta</text>
+    <text x="530" y="198" fill="#9d174d">AAA?</text>
+    <rect x="650" y="145" width="110" height="70" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
+    <text x="675" y="175" font-weight="700" fill="#4c1d95">Pneumo</text>
+    <text x="660" y="198" fill="#5b21b6">PTX?</text>
+    <rect x="40" y="250" width="720" height="180" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <text x="60" y="285" font-weight="700" fill="#0f172a">Shock phenotype shortcuts</text>
+    <text x="60" y="320" fill="#334155">• Hyperdynamic LV + small collapsible IVC → hypovolemic / distributive (still culture/abx if septic)</text>
+    <text x="60" y="350" fill="#334155">• Dilated poorly contracting LV → cardiogenic; check lungs for B-lines before fluids</text>
+    <text x="60" y="380" fill="#334155">• RV strain + small LV → obstructive (PE/high PVR); cautious fluids, afterload reduction plan</text>
+    <text x="60" y="410" fill="#334155">• Effusion + RA/RV diastolic collapse → tamponade physiology → urgent drainage pathway</text>
+  </g>
+
+</svg>

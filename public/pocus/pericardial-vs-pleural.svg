@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">PLAX: Pericardial vs Pleural Fluid Landmark</text>
+  <rect x="100" y="120" width="600" height="280" rx="12" fill="#0f172a"/>
+  <ellipse cx="320" cy="260" rx="100" ry="70" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
+  <text x="290" y="265" fill="#e0f2fe" font-family="system-ui" font-size="14">Heart</text>
+  <ellipse cx="500" cy="300" rx="25" ry="40" fill="#334155" stroke="#fbbf24" stroke-width="2"/>
+  <text x="470" y="360" fill="#fbbf24" font-family="system-ui" font-size="12">Desc. aorta</text>
+  <path d="M220 200 Q280 180 340 200" stroke="#22d3ee" stroke-width="14" fill="none" opacity="0.9"/>
+  <text x="120" y="170" fill="#22d3ee" font-family="system-ui" font-size="13">Pericardial fluid</text>
+  <text x="120" y="190" fill="#67e8f9" font-family="system-ui" font-size="12">(anterior to aorta)</text>
+  <path d="M520 220 Q580 250 560 320" stroke="#a78bfa" stroke-width="14" fill="none" opacity="0.9"/>
+  <text x="560" y="200" fill="#c4b5fd" font-family="system-ui" font-size="13">Pleural fluid</text>
+  <text x="560" y="220" fill="#ddd6fe" font-family="system-ui" font-size="12">(posterolateral)</text>
+  <text x="40" y="450" font-family="system-ui" font-size="13" fill="#475569">Use the descending aorta as your PLAX landmark every time.</text>
+
+</svg>

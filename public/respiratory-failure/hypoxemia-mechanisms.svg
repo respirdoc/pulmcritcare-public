@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img">
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="1" y="1" width="958" height="558" fill="none" stroke="#e2e8f0" stroke-width="2" rx="14"/>
+  <text x="36" y="42" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Mechanisms of Hypoxemia</text>
+  <text x="36" y="68" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#64748b">A-a gradient and O₂ response help sort the mechanism at the bedside.</text>
+
+  <g font-family="system-ui,-apple-system,sans-serif" font-size="13">
+    <rect x="28" y="96" width="290" height="200" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="44" y="128" font-size="15" font-weight="700" fill="#1e3a8a">1. Low inspired O₂</text>
+    <text x="44" y="158" fill="#1e40af">Altitude / low FiO₂</text>
+    <text x="44" y="186" fill="#1e40af">A-a gradient: normal</text>
+    <text x="44" y="214" fill="#1e40af">O₂ response: excellent</text>
+    <text x="44" y="250" font-weight="600" fill="#1e3a8a">↓ PIO₂ → ↓ PAO₂</text>
+
+    <rect x="335" y="96" width="290" height="200" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="351" y="128" font-size="15" font-weight="700" fill="#14532d">2. Hypoventilation</text>
+    <text x="351" y="158" fill="#166534">↑ PaCO₂ displaces O₂</text>
+    <text x="351" y="186" fill="#166534">A-a gradient: normal</text>
+    <text x="351" y="214" fill="#166534">O₂ response: good</text>
+    <text x="351" y="250" font-weight="600" fill="#14532d">Fix ventilation</text>
+
+    <rect x="642" y="96" width="290" height="200" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="658" y="128" font-size="15" font-weight="700" fill="#78350f">3. Diffusion limit</text>
+    <text x="658" y="158" fill="#92400e">ILD, edema, exercise</text>
+    <text x="658" y="186" fill="#92400e">A-a gradient: ↑</text>
+    <text x="658" y="214" fill="#92400e">O₂ response: good</text>
+    <text x="658" y="250" font-weight="600" fill="#78350f">Thick blood–gas barrier</text>
+
+    <rect x="28" y="320" width="290" height="200" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="44" y="352" font-size="15" font-weight="700" fill="#7f1d1d">4. V/Q mismatch</text>
+    <text x="44" y="382" fill="#991b1b">Most common ICU cause</text>
+    <text x="44" y="410" fill="#991b1b">A-a gradient: ↑</text>
+    <text x="44" y="438" fill="#991b1b">O₂ response: usually good</text>
+    <text x="44" y="474" font-weight="600" fill="#7f1d1d">Pneumonia, PE, COPD, edema</text>
+
+    <rect x="335" y="320" width="290" height="200" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+    <text x="351" y="352" font-size="15" font-weight="700" fill="#831843">5. Right-to-left shunt</text>
+    <text x="351" y="382" fill="#9d174d">Anatomic or intrapulmonary</text>
+    <text x="351" y="410" fill="#9d174d">A-a gradient: ↑</text>
+    <text x="351" y="438" fill="#9d174d">O₂ response: poor</text>
+    <text x="351" y="474" font-weight="600" fill="#831843">ARDS, atelectasis, PFO+R→L</text>
+
+    <rect x="642" y="320" width="290" height="200" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="658" y="352" font-size="15" font-weight="700" fill="#312e81">6. Low mixed venous O₂</text>
+    <text x="658" y="382" fill="#3730a3">Low CO + some V/Q or shunt</text>
+    <text x="658" y="410" fill="#3730a3">Amplifies arterial hypoxemia</text>
+    <text x="658" y="438" fill="#3730a3">Treat the shock / anemia</text>
+    <text x="658" y="474" font-weight="600" fill="#312e81">Not a pure lung problem</text>
+  </g>
+</svg>

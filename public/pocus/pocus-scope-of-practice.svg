@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Adult POCUS clinical scope map</title>
+  <desc id="desc">Four ICU intents of adult POCUS: diagnostic, procedural, protocolized, and monitoring</desc>
+  <rect width="800" height="500" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Adult POCUS: Clinical Scope Map (ICU)</text>
+  <text x="40" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Bedside clinician-performed ultrasound for time-sensitive adult decisions</text>
+
+  <rect x="40" y="100" width="170" height="100" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="55" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Diagnostic</text>
+  <text x="55" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e40af">eFAST / FOCUS</text>
+  <text x="55" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e40af">Lung / AAA / DVT</text>
+
+  <rect x="230" y="100" width="170" height="100" rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="245" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14532d">Procedural</text>
+  <text x="245" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#166534">Access / Blocks</text>
+  <text x="245" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#166534">Taps / LP / Joints</text>
+
+  <rect x="420" y="100" width="170" height="100" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="435" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#78350f">Protocolized</text>
+  <text x="435" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#92400e">RUSH / BLUE</text>
+  <text x="435" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#92400e">Shock / Dyspnea</text>
+
+  <rect x="610" y="100" width="150" height="100" rx="12" fill="#fce7f3" stroke="#ec4899" stroke-width="2"/>
+  <text x="625" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#831843">Monitoring</text>
+  <text x="625" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#9d174d">Serial B-lines</text>
+  <text x="625" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#9d174d">IVC / LVOT VTI</text>
+
+  <text x="40" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Always ask: Does this exam change management now?</text>
+
+  <rect x="40" y="270" width="720" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="60" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1. Rule-in / rule-out time-critical pathology (PTX, free fluid, severe LV failure, AAA)</text>
+  <text x="60" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2. Guide safe procedures and reduce attempts / complications</text>
+  <text x="60" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">3. Phenotype shock and respiratory failure at the bedside</text>
+  <text x="60" y="415" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4. Document findings, limitations, and plan for confirmatory imaging when needed</text>
+</svg>

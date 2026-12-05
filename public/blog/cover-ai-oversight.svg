@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" role="img" aria-label="Oversight">
+  <rect width="1600" height="800" fill="#f7f4ef"/>
+  <rect x="-40" y="560" width="280" height="280" rx="48" fill="#e4d8c8"/>
+  <rect x="1320" y="-60" width="260" height="260" rx="48" fill="#d9cbb8"/>
+  <rect x="1080" y="250" width="70" height="300" rx="16" fill="#10233f"/>
+  <rect x="1180" y="310" width="70" height="240" rx="16" fill="#8a5a3b"/>
+  <rect x="1280" y="370" width="70" height="180" rx="16" fill="#c4a484"/>
+  <text x="110" y="360" fill="#10233f" font-family="Georgia, 'Iowan Old Style', serif" font-size="108" font-weight="700">Oversight</text>
+  <text x="114" y="450" fill="#5c4a3a" font-family="Georgia, serif" font-size="34">Cascades, compensation, the call</text>
+  <line x1="114" y1="510" x2="390" y2="510" stroke="#8a5a3b" stroke-width="8"/>
+</svg>

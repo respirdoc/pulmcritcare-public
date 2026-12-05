@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Iterative critical care: Assess Intervene Reassess loop and phase progression">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Page title -->
+  <text x="32" y="36" font-family="system-ui,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#2a6175">Critical care is iterative</text>
+  <text x="32" y="60" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">Progressive phases ride on a continuous Assess → Intervene → Reassess loop</text>
+
+  <!-- ===================== LEFT PANEL (x=24..472) ===================== -->
+  <rect x="24" y="84" width="448" height="360" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Title band -->
+  <rect x="24" y="84" width="448" height="48" rx="16" fill="#eef2f7" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="24" y="116" width="448" height="16" fill="#eef2f7"/>
+  <text x="248" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#2a6175">Every phase, every shift</text>
+
+  <!--
+    Inner content: x=48..448 (24px padding inside panel)
+    Three boxes width 108, two arrow gaps 30:
+    48 + 108 = 156 | gap | 186 + 108 = 294 | gap | 324 + 108 = 432 (≤ 448)
+  -->
+  <g font-family="system-ui,sans-serif">
+    <!-- Assess -->
+    <rect x="48" y="160" width="108" height="88" rx="12" fill="#eef6f9" stroke="#4396b5" stroke-width="2"/>
+    <text x="102" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#2a6175">Assess</text>
+    <text x="102" y="222" text-anchor="middle" font-size="11" fill="#4b5563">find threats</text>
+
+    <!-- Arrow Assess → Intervene -->
+    <line x1="162" y1="204" x2="178" y2="204" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="182,204 172,198 172,210" fill="#64748b"/>
+
+    <!-- Intervene -->
+    <rect x="186" y="160" width="108" height="88" rx="12" fill="#e8f5ef" stroke="#3d9b74" stroke-width="2"/>
+    <text x="240" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#1f6b4f">Intervene</text>
+    <text x="240" y="222" text-anchor="middle" font-size="11" fill="#4b5563">treat / support</text>
+
+    <!-- Arrow Intervene → Reassess -->
+    <line x1="300" y1="204" x2="316" y2="204" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="320,204 310,198 310,210" fill="#64748b"/>
+
+    <!-- Reassess (ends at x=432, panel inner right 448) -->
+    <rect x="324" y="160" width="108" height="88" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="378" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309">Reassess</text>
+    <text x="378" y="222" text-anchor="middle" font-size="11" fill="#4b5563">check endpoints</text>
+  </g>
+
+  <!-- Return path under cards (centers of Assess / Reassess) -->
+  <g fill="none" stroke="#64748b" stroke-width="2">
+    <path d="M378 248 L378 280 L102 280 L102 248"/>
+  </g>
+  <polygon points="102,248 96,258 108,258" fill="#64748b"/>
+  <text x="248" y="304" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">then loop again</text>
+
+  <!-- Cadence -->
+  <rect x="48" y="328" width="384" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="240" y="360" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#2a6175">Acuity sets the cadence</text>
+  <text x="240" y="384" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#4b5563">Unstable: minutes · Stabilizing: hourly</text>
+  <text x="240" y="404" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">Optimizing / de-escalating: each shift</text>
+
+  <!-- ===================== RIGHT PANEL ===================== -->
+  <rect x="492" y="84" width="444" height="360" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <rect x="492" y="84" width="444" height="48" rx="16" fill="#eef2f7" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="492" y="116" width="444" height="16" fill="#eef2f7"/>
+  <text x="714" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#2a6175">Phase progression (can reverse)</text>
+
+  <g font-family="system-ui,sans-serif">
+    <rect x="560" y="148" width="340" height="50" rx="10" fill="#e8f5ef" stroke="#3d9b74" stroke-width="2"/>
+    <text x="580" y="170" font-size="14" font-weight="700" fill="#1f6b4f">1. Resuscitate</text>
+    <text x="580" y="188" font-size="12" fill="#4b5563">restore oxygen delivery &amp; perfusion</text>
+
+    <line x1="536" y1="198" x2="536" y2="214" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="536,220 530,210 542,210" fill="#64748b"/>
+
+    <rect x="560" y="224" width="340" height="50" rx="10" fill="#f5f0fa" stroke="#8b6bb5" stroke-width="2"/>
+    <text x="580" y="246" font-size="14" font-weight="700" fill="#5b3d8a">2. Stabilize</text>
+    <text x="580" y="264" font-size="12" fill="#4b5563">reduce volatility; secure plan</text>
+
+    <line x1="536" y1="274" x2="536" y2="290" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="536,296 530,286 542,286" fill="#64748b"/>
+
+    <rect x="560" y="300" width="340" height="50" rx="10" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="580" y="322" font-size="14" font-weight="700" fill="#b45309">3. Optimize</text>
+    <text x="580" y="340" font-size="12" fill="#4b5563">drive recovery; limit harm</text>
+
+    <line x1="536" y1="350" x2="536" y2="366" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="536,372 530,362 542,362" fill="#64748b"/>
+
+    <rect x="560" y="376" width="340" height="50" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+    <text x="580" y="398" font-size="14" font-weight="700" fill="#0369a1">4. De-escalate</text>
+    <text x="580" y="416" font-size="12" fill="#4b5563">wean supports; transition out</text>
+  </g>
+
+  <!-- ===================== BOTTOM MANTRAS ===================== -->
+  <g font-family="system-ui,sans-serif">
+    <rect x="24" y="468" width="448" height="100" rx="14" fill="#eef6f9" stroke="#4396b5" stroke-width="1.5"/>
+    <text x="248" y="512" text-anchor="middle" font-size="15" font-weight="700" fill="#2a6175">Treat first what kills first</text>
+    <text x="248" y="538" text-anchor="middle" font-size="13" fill="#4b5563">Time-critical physiology first</text>
+
+    <rect x="492" y="468" width="444" height="100" rx="14" fill="#eef6f9" stroke="#4396b5" stroke-width="1.5"/>
+    <text x="714" y="512" text-anchor="middle" font-size="15" font-weight="700" fill="#2a6175">Start broad, then narrow</text>
+    <text x="714" y="538" text-anchor="middle" font-size="13" fill="#4b5563">Therapies, diagnostics, devices</text>
+  </g>
+</svg>

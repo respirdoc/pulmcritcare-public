@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img">
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="1" y="1" width="958" height="558" fill="none" stroke="#e2e8f0" stroke-width="2" rx="14"/>
+  <text x="36" y="40" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#0f172a">First 5 Minutes After Intubation — Checklist Mindset</text>
+
+  <g font-family="system-ui,-apple-system,sans-serif">
+    <rect x="36" y="70" width="280" height="210" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="56" y="105" font-size="16" font-weight="700" fill="#1e3a8a">1. Confirm safety</text>
+    <text x="56" y="140" font-size="13" fill="#1e40af">• ETCO₂ / colorimetry</text>
+    <text x="56" y="165" font-size="13" fill="#1e40af">• Bilateral chest rise</text>
+    <text x="56" y="190" font-size="13" fill="#1e40af">• Tube depth / secure</text>
+    <text x="56" y="215" font-size="13" fill="#1e40af">• SpO₂ recovering</text>
+    <text x="56" y="240" font-size="13" fill="#1e40af">• Hemodynamics stable?</text>
+    <text x="56" y="265" font-size="13" font-weight="600" fill="#1e3a8a">If crashing → DOPE</text>
+
+    <rect x="340" y="70" width="280" height="210" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="360" y="105" font-size="16" font-weight="700" fill="#14532d">2. Initial settings</text>
+    <text x="360" y="140" font-size="13" fill="#166534">• Mode: often AC-VC</text>
+    <text x="360" y="165" font-size="13" fill="#166534">• VT 6 mL/kg PBW</text>
+    <text x="360" y="190" font-size="13" fill="#166534">• RR 12–20 (context)</text>
+    <text x="360" y="215" font-size="13" fill="#166534">• FiO₂ start high → wean</text>
+    <text x="360" y="240" font-size="13" fill="#166534">• PEEP 5–8 (or ARDS table)</text>
+    <text x="360" y="265" font-size="13" font-weight="600" fill="#14532d">• Flow/Ti for I:E</text>
+
+    <rect x="644" y="70" width="280" height="210" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="664" y="105" font-size="16" font-weight="700" fill="#78350f">3. Immediate checks</text>
+    <text x="664" y="140" font-size="13" fill="#92400e">• PIP / Pplat</text>
+    <text x="664" y="165" font-size="13" fill="#92400e">• Auto-PEEP suspicion</text>
+    <text x="664" y="190" font-size="13" fill="#92400e">• Synchrony / sedation</text>
+    <text x="664" y="215" font-size="13" fill="#92400e">• ABG in 15–30 min</text>
+    <text x="664" y="240" font-size="13" fill="#92400e">• Head of bed ↑</text>
+    <text x="664" y="265" font-size="13" font-weight="600" fill="#78350f">• Alarm limits set</text>
+
+    <rect x="36" y="310" width="888" height="210" rx="12" fill="#0f172a"/>
+    <text x="56" y="350" font-size="16" font-weight="700" fill="#f8fafc">DOPE mnemonic if sudden desaturation / high pressure / instability</text>
+    <text x="56" y="390" font-size="14" fill="#93c5fd">D — Displacement of the tube (right mainstem, esophageal, extubation)</text>
+    <text x="56" y="420" font-size="14" fill="#86efac">O — Obstruction (kink, bite, mucus plug, severe bronchospasm)</text>
+    <text x="56" y="450" font-size="14" fill="#fcd34d">P — Pneumothorax (especially after line/procedure or high pressures)</text>
+    <text x="56" y="480" font-size="14" fill="#f9a8d4">E — Equipment failure (circuit disconnect, vent malfunction, O₂ failure)</text>
+  </g>
+</svg>

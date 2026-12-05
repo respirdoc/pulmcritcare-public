@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Visual first then chart review workflow for sick versus not sick assessment">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="32" y="36" font-family="system-ui,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#2a6175">Visual first → Chart / monitors second</text>
+  <text x="32" y="60" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">ICU gestalt drives support intensity; numbers refine and confirm</text>
+
+  <g font-family="system-ui,sans-serif">
+    <!-- Step 1 -->
+    <rect x="40" y="100" width="200" height="140" rx="14" fill="#eef6f9" stroke="#4396b5" stroke-width="2"/>
+    <circle cx="72" cy="132" r="18" fill="#4396b5"/>
+    <text x="72" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+    <text x="140" y="138" font-size="14" font-weight="700" fill="#2a6175">Doorway look</text>
+    <text x="60" y="176" font-size="12" fill="#4b5563">ICU bay / RRT</text>
+    <text x="60" y="198" font-size="12" fill="#4b5563">RPM + skin + position</text>
+    <text x="60" y="220" font-size="12" fill="#4b5563">Sick or not sick?</text>
+
+    <line x1="250" y1="170" x2="278" y2="170" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="286,170 276,164 276,176" fill="#64748b"/>
+
+    <!-- Step 2 -->
+    <rect x="296" y="100" width="200" height="140" rx="14" fill="#e8f5ef" stroke="#3d9b74" stroke-width="2"/>
+    <circle cx="328" cy="132" r="18" fill="#3d9b74"/>
+    <text x="328" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+    <text x="396" y="138" font-size="14" font-weight="700" fill="#1f6b4f">Act if sick</text>
+    <text x="316" y="176" font-size="12" fill="#4b5563">O₂ / NIV / airway</text>
+    <text x="316" y="198" font-size="12" fill="#4b5563">Fluids / pressors</text>
+    <text x="316" y="220" font-size="12" fill="#4b5563">Escalate intensity</text>
+
+    <line x1="506" y1="170" x2="534" y2="170" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="542,170 532,164 532,176" fill="#64748b"/>
+
+    <!-- Step 3 -->
+    <rect x="552" y="100" width="200" height="140" rx="14" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <circle cx="584" cy="132" r="18" fill="#d97706"/>
+    <text x="584" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <text x="652" y="138" font-size="14" font-weight="700" fill="#b45309">Chart / monitors</text>
+    <text x="572" y="176" font-size="12" fill="#4b5563">Trends + supports</text>
+    <text x="572" y="198" font-size="12" fill="#4b5563">Labs, vent, pressors</text>
+    <text x="572" y="220" font-size="12" fill="#4b5563">Code status / devices</text>
+
+    <line x1="762" y1="170" x2="790" y2="170" stroke="#64748b" stroke-width="2.5"/>
+    <polygon points="798,170 788,164 788,176" fill="#64748b"/>
+
+    <!-- Step 4 -->
+    <rect x="808" y="100" width="120" height="140" rx="14" fill="#f5f0fa" stroke="#8b6bb5" stroke-width="2"/>
+    <circle cx="868" cy="148" r="18" fill="#8b6bb5"/>
+    <text x="868" y="154" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+    <text x="868" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#5b3d8a">Refine</text>
+    <text x="868" y="214" text-anchor="middle" font-size="12" fill="#4b5563">Confirm or</text>
+    <text x="868" y="232" text-anchor="middle" font-size="12" fill="#4b5563">reclassify</text>
+  </g>
+
+  <!-- Caveat banner -->
+  <rect x="40" y="280" width="888" height="108" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="484" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#92400e">ICU caveat: monitors can look “OK” while the patient is still sick</text>
+  <text x="484" y="346" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#4b5563">Compensated shock · PE · ACS · hypercapnic exhaustion · occult deterioration</text>
+  <text x="484" y="370" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#4b5563">Subtle clues (diaphoresis, mottling, restlessness) → escalate support and reassess</text>
+</svg>

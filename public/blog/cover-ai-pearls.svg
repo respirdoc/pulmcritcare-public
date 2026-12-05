@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" role="img" aria-label="Pitfalls and pearls">
+  <rect width="1600" height="800" fill="#f2f7f4"/>
+  <circle cx="1460" cy="160" r="120" fill="#d7ebe0"/>
+  <circle cx="160" cy="680" r="140" fill="#c9e2d4"/>
+  <circle cx="1280" cy="430" r="28" fill="#1f6b4a"/>
+  <circle cx="1360" cy="500" r="18" fill="#c4a35a"/>
+  <circle cx="1430" cy="430" r="14" fill="#10233f"/>
+  <text x="110" y="340" fill="#10233f" font-family="Georgia, Iowan Old Style, serif" font-size="96" font-weight="700">Pitfalls</text>
+  <text x="110" y="450" fill="#10233f" font-family="Georgia, Iowan Old Style, serif" font-size="96" font-weight="700">and Pearls</text>
+  <text x="116" y="530" fill="#3e6654" font-family="Georgia, serif" font-size="32">Design before deploy</text>
+  <line x1="116" y1="588" x2="360" y2="588" stroke="#1f6b4a" stroke-width="8"/>
+</svg>

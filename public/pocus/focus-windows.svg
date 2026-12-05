@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">FOCUS Windows (Adult Bedside Cardiac)</text>
+  <g font-family="system-ui,sans-serif" font-size="14">
+    <rect x="40" y="100" width="170" height="120" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="55" y="140" font-weight="700" fill="#1e3a8a">PLAX</text>
+    <text x="55" y="165" fill="#1e40af">Pericardium</text>
+    <text x="55" y="185" fill="#1e40af">LV size/function</text>
+    <text x="55" y="205" fill="#1e40af">Aortic root/MV</text>
+    <rect x="230" y="100" width="170" height="120" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="245" y="140" font-weight="700" fill="#14532d">PSAX</text>
+    <text x="245" y="165" fill="#166534">LV short axis</text>
+    <text x="245" y="185" fill="#166534">Septal kinetics</text>
+    <text x="245" y="205" fill="#166534">RV pressure load</text>
+    <rect x="420" y="100" width="170" height="120" rx="10" fill="#fef3c7" stroke="#d97706"/>
+    <text x="435" y="140" font-weight="700" fill="#78350f">A4C</text>
+    <text x="435" y="165" fill="#92400e">LV vs RV size</text>
+    <text x="435" y="185" fill="#92400e">Gross EF</text>
+    <text x="435" y="205" fill="#92400e">TV/MV overview</text>
+    <rect x="610" y="100" width="150" height="120" rx="10" fill="#fce7f3" stroke="#db2777"/>
+    <text x="625" y="140" font-weight="700" fill="#831843">Subxiphoid</text>
+    <text x="625" y="165" fill="#9d174d">Best in shock</text>
+    <text x="625" y="185" fill="#9d174d">Effusion/tamponade</text>
+    <text x="625" y="205" fill="#9d174d">IVC transition</text>
+  </g>
+  <rect x="40" y="250" width="720" height="170" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="60" y="285" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a">FOCUS questions (not a comprehensive echo)</text>
+  <text x="60" y="320" font-family="system-ui,sans-serif" font-size="14" fill="#334155">1) Pericardial effusion ± chamber collapse?  2) Gross LV function (hyperdynamic / normal / reduced / severely reduced)?</text>
+  <text x="60" y="350" font-family="system-ui,sans-serif" font-size="14" fill="#334155">3) RV size/strain clues?  4) IVC size/collapsibility context?  5) Is there an alternative shock driver?</text>
+  <text x="60" y="385" font-family="system-ui,sans-serif" font-size="13" fill="#64748b">From ASE-aligned FOCUS teaching + Board Review – Echo notes (user Google Drive).</text>
+
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="t d">
+  <title id="t">Every breath has four control decisions</title>
+  <desc id="d">Trigger, target/limit, cycle, and baseline PEEP phases of a mechanical breath</desc>
+  <rect width="960" height="620" fill="#f8fafc"/>
+  <rect x="1" y="1" width="958" height="618" fill="none" stroke="#e2e8f0" stroke-width="2" rx="14"/>
+
+  <text x="36" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Every Breath Has Four Control Decisions</text>
+
+  <!-- Card 1 -->
+  <rect x="36" y="70" width="430" height="200" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="56" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">1. Trigger</text>
+  <text x="56" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#1e40af">What starts the breath?</text>
+  <text x="56" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">• Time (mandatory / backup rate)</text>
+  <text x="56" y="204" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">• Patient effort (pressure or flow</text>
+  <text x="56" y="228" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">  trigger)</text>
+
+  <!-- Card 2 -->
+  <rect x="494" y="70" width="430" height="200" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="514" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#14532d">2. Target / limit</text>
+  <text x="514" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#166534">What does the vent control?</text>
+  <text x="514" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">• Volume target (VT set)</text>
+  <text x="514" y="204" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">• Pressure target (Pinsp set)</text>
+  <text x="514" y="232" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">• Dual / adaptive modes</text>
+
+  <!-- Card 3 -->
+  <rect x="36" y="290" width="430" height="200" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="56" y="328" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#78350f">3. Cycle</text>
+  <text x="56" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#92400e">What ends inspiration?</text>
+  <text x="56" y="396" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">• Volume delivered (VC)</text>
+  <text x="56" y="424" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">• Time / Ti (PC)</text>
+  <text x="56" y="452" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">• Flow decay (pressure support)</text>
+
+  <!-- Card 4 -->
+  <rect x="494" y="290" width="430" height="200" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+  <text x="514" y="328" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#831843">4. Baseline</text>
+  <text x="514" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#9d174d">What is expiration?</text>
+  <text x="514" y="396" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9d174d">• PEEP / CPAP level</text>
+  <text x="514" y="424" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9d174d">• Expiratory time (Te)</text>
+  <text x="514" y="452" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9d174d">• Auto-PEEP risk if Te too short</text>
+
+  <!-- Pearl -->
+  <rect x="36" y="514" width="888" height="80" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="56" y="546" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Resident pearl</text>
+  <text x="56" y="572" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Mode names differ by manufacturer. Think: what starts the breath, what is limited,</text>
+  <text x="56" y="592" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">what ends it, and what PEEP remains at end-expiration.</text>
+</svg>

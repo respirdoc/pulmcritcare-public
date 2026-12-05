@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Five phases of critical care management as a cycle">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="28" y="36" font-family="system-ui,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#2a6175">Five phases — iterative, not strictly linear</text>
+  <text x="28" y="60" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">Assess → Resuscitate → Stabilize → Optimize → De-escalate (re-enter earlier phases if the patient worsens)</text>
+
+  <!-- Phase boxes -->
+  <g font-family="system-ui,sans-serif">
+    <rect x="28" y="100" width="160" height="120" rx="14" fill="#eef6f9" stroke="#4396b5" stroke-width="2"/>
+    <text x="108" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#2a6175">1. Assess</text>
+    <text x="108" y="168" text-anchor="middle" font-size="12" fill="#4b5563">Threats + severity</text>
+    <text x="108" y="188" text-anchor="middle" font-size="12" fill="#4b5563">Working problem list</text>
+
+    <rect x="216" y="100" width="160" height="120" rx="14" fill="#e8f5ef" stroke="#3d9b74" stroke-width="2"/>
+    <text x="296" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#1f6b4f">2. Resuscitate</text>
+    <text x="296" y="168" text-anchor="middle" font-size="12" fill="#4b5563">Restore DO₂ / perfusion</text>
+    <text x="296" y="188" text-anchor="middle" font-size="12" fill="#4b5563">Time-critical therapy</text>
+
+    <rect x="404" y="100" width="160" height="120" rx="14" fill="#f5f0fa" stroke="#8b6bb5" stroke-width="2"/>
+    <text x="484" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#5b3d8a">3. Stabilize</text>
+    <text x="484" y="168" text-anchor="middle" font-size="12" fill="#4b5563">Control volatility</text>
+    <text x="484" y="188" text-anchor="middle" font-size="12" fill="#4b5563">Plans + access + vent</text>
+
+    <rect x="592" y="100" width="160" height="120" rx="14" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="672" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309">4. Optimize</text>
+    <text x="672" y="168" text-anchor="middle" font-size="12" fill="#4b5563">Recovery trajectory</text>
+    <text x="672" y="188" text-anchor="middle" font-size="12" fill="#4b5563">Minimize iatrogenesis</text>
+
+    <rect x="780" y="100" width="152" height="120" rx="14" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+    <text x="856" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#0369a1">5. De-escalate</text>
+    <text x="856" y="168" text-anchor="middle" font-size="12" fill="#4b5563">Wean supports</text>
+    <text x="856" y="188" text-anchor="middle" font-size="12" fill="#4b5563">Narrow + transition</text>
+  </g>
+
+  <!-- Forward arrows (point right: Assess → … → De-escalate) -->
+  <g fill="#9ca3af">
+    <polygon points="192,152 192,168 210,160"/>
+    <polygon points="380,152 380,168 398,160"/>
+    <polygon points="568,152 568,168 586,160"/>
+    <polygon points="756,152 756,168 774,160"/>
+  </g>
+
+  <!-- Inner loop note -->
+  <rect x="120" y="260" width="720" height="120" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="295" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#2a6175">Throughout every phase: Assess → Intervene → Reassess</text>
+  <text x="480" y="325" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#4b5563">Unstable shock: minutes · Stabilizing: hourly · Optimizing / de-escalating: each shift or after major changes</text>
+  <text x="480" y="352" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">Deterioration can move you backward (e.g., Optimize → Resuscitate)</text>
+</svg>

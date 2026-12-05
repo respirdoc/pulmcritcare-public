@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Common Ultrasound Artifacts (Adult Imaging)</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="40" y="90" width="350" height="80" rx="8" fill="#fff" stroke="#94a3b8"/>
+    <text x="55" y="120" font-weight="700" fill="#0f172a">Acoustic shadowing</text>
+    <text x="55" y="145" fill="#475569">Bone, stone, dense calcification → dark band deep</text>
+    <rect x="410" y="90" width="350" height="80" rx="8" fill="#fff" stroke="#94a3b8"/>
+    <text x="425" y="120" font-weight="700" fill="#0f172a">Posterior acoustic enhancement</text>
+    <text x="425" y="145" fill="#475569">Cyst/fluid → brighter deep to fluid</text>
+    <rect x="40" y="185" width="350" height="80" rx="8" fill="#fff" stroke="#94a3b8"/>
+    <text x="55" y="215" font-weight="700" fill="#0f172a">Reverberation (A-lines)</text>
+    <text x="55" y="240" fill="#475569">Horizontal repeats; normal aerated lung</text>
+    <rect x="410" y="185" width="350" height="80" rx="8" fill="#fff" stroke="#94a3b8"/>
+    <text x="425" y="215" font-weight="700" fill="#0f172a">Mirror image</text>
+    <text x="425" y="240" fill="#475569">Diaphragm/pleura mirrors liver or vessels</text>
+    <rect x="40" y="280" width="350" height="80" rx="8" fill="#fff" stroke="#94a3b8"/>
+    <text x="55" y="310" font-weight="700" fill="#0f172a">Edge / refraction shadow</text>
+    <text x="55" y="335" fill="#475569">Curved surfaces (GB, vessels) cast edge shadows</text>
+    <rect x="410" y="280" width="350" height="80" rx="8" fill="#fff" stroke="#94a3b8"/>
+    <text x="425" y="310" font-weight="700" fill="#0f172a">Side-lobe / beam-width</text>
+    <text x="425" y="335" fill="#475569">Spurious echoes inside anechoic fluid</text>
+  </g>
+  <text x="40" y="400" font-family="system-ui,sans-serif" font-size="14" fill="#334155">NP Quick Scan: If a finding vanishes with angle/gain change, suspect artifact before disease.</text>
+
+</svg>

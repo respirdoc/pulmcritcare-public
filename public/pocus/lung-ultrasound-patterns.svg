@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="478" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Lung Ultrasound Patterns (Adult)</text>
+  <g font-family="system-ui,sans-serif" font-size="13">
+    <rect x="40" y="90" width="170" height="200" rx="10" fill="#eff6ff" stroke="#3b82f6"/>
+    <text x="55" y="120" font-weight="700" fill="#1e3a8a">A-profile</text>
+    <line x1="55" y1="150" x2="190" y2="150" stroke="#64748b" stroke-width="2"/>
+    <line x1="55" y1="175" x2="190" y2="175" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="55" y1="200" x2="190" y2="200" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="55" y="240" fill="#1e40af">A-lines + sliding</text>
+    <text x="55" y="265" fill="#1e40af">Normal / PE / asthma</text>
+    <rect x="230" y="90" width="170" height="200" rx="10" fill="#ecfdf5" stroke="#10b981"/>
+    <text x="245" y="120" font-weight="700" fill="#065f46">B-profile</text>
+    <line x1="270" y1="140" x2="270" y2="270" stroke="#059669" stroke-width="2"/>
+    <line x1="300" y1="140" x2="300" y2="270" stroke="#059669" stroke-width="2"/>
+    <line x1="330" y1="140" x2="330" y2="270" stroke="#059669" stroke-width="2"/>
+    <line x1="360" y1="140" x2="360" y2="270" stroke="#059669" stroke-width="2"/>
+    <text x="245" y="250" fill="#047857">≥3 B-lines/zone</text>
+    <text x="245" y="270" fill="#047857">Edema / ILD</text>
+    <rect x="420" y="90" width="170" height="200" rx="10" fill="#fef2f2" stroke="#ef4444"/>
+    <text x="435" y="120" font-weight="700" fill="#7f1d1d">C-profile</text>
+    <rect x="450" y="150" width="110" height="70" fill="#fca5a5" stroke="#b91c1c"/>
+    <text x="460" y="190" fill="#7f1d1d">Consolidation</text>
+    <text x="435" y="250" fill="#991b1b">Tissue-like lung</text>
+    <text x="435" y="270" fill="#991b1b">Pneumonia / atelectasis</text>
+    <rect x="610" y="90" width="150" height="200" rx="10" fill="#f8fafc" stroke="#64748b"/>
+    <text x="625" y="120" font-weight="700" fill="#0f172a">A' (no slide)</text>
+    <line x1="625" y1="160" x2="740" y2="160" stroke="#0f172a" stroke-width="3"/>
+    <text x="625" y="210" fill="#334155">Absent sliding</text>
+    <text x="625" y="235" fill="#334155">± barcode M-mode</text>
+    <text x="625" y="270" fill="#b91c1c">PTX until proven</text>
+  </g>
+  <text x="40" y="340" font-family="system-ui,sans-serif" font-size="14" fill="#334155">Integrate with clinical context—B-lines are not pathognomonic for cardiogenic edema alone.</text>
+  <text x="40" y="370" font-family="system-ui,sans-serif" font-size="14" fill="#334155">BLUE protocol uses anterior/lateral zones to differentiate causes of acute respiratory failure.</text>
+
+</svg>

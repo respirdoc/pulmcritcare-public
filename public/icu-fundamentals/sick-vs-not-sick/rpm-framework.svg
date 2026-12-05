@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="RPM plus Skin Signs Body Position and Index of Suspicion rapid visual assessment framework">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="32" y="36" font-family="system-ui,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#2a6175">Doorway / 30-second look (ICU · RRT · admission)</text>
+  <text x="32" y="60" font-family="system-ui,sans-serif" font-size="13" fill="#6b7280">Observe before touching the patient or opening the flowsheet</text>
+
+  <!-- RPM core row -->
+  <g font-family="system-ui,sans-serif">
+    <rect x="32" y="88" width="288" height="168" rx="16" fill="#eef6f9" stroke="#4396b5" stroke-width="2"/>
+    <circle cx="76" cy="128" r="24" fill="#4396b5"/>
+    <text x="76" y="134" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">R</text>
+    <text x="116" y="122" font-size="16" font-weight="700" fill="#2a6175">Respirations</text>
+    <text x="116" y="144" font-size="13" fill="#4b5563">Work of breathing</text>
+    <text x="52" y="184" font-size="13" fill="#4b5563">• Rate, effort, accessory muscles</text>
+    <text x="52" y="206" font-size="13" fill="#4b5563">• Sentence length, audible sounds</text>
+    <text x="52" y="228" font-size="13" fill="#4b5563">• Tripod / paradoxical motion</text>
+
+    <rect x="336" y="88" width="288" height="168" rx="16" fill="#e8f5ef" stroke="#3d9b74" stroke-width="2"/>
+    <circle cx="380" cy="128" r="24" fill="#3d9b74"/>
+    <text x="380" y="134" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">P</text>
+    <text x="420" y="122" font-size="16" font-weight="700" fill="#1f6b4f">Pulse / Perfusion</text>
+    <text x="420" y="144" font-size="13" fill="#4b5563">Visible quality + skin</text>
+    <text x="356" y="184" font-size="13" fill="#4b5563">• Color, warmth, moisture</text>
+    <text x="356" y="206" font-size="13" fill="#4b5563">• Mottling, cyanosis, pallor</text>
+    <text x="356" y="228" font-size="13" fill="#4b5563">• Cap refill / weak pulses</text>
+
+    <rect x="640" y="88" width="288" height="168" rx="16" fill="#f5f0fa" stroke="#8b6bb5" stroke-width="2"/>
+    <circle cx="684" cy="128" r="24" fill="#8b6bb5"/>
+    <text x="684" y="134" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">M</text>
+    <text x="724" y="122" font-size="16" font-weight="700" fill="#5b3d8a">Mental status</text>
+    <text x="724" y="144" font-size="13" fill="#4b5563">Alertness &amp; interaction</text>
+    <text x="660" y="184" font-size="13" fill="#4b5563">• Eye contact, orientation</text>
+    <text x="660" y="206" font-size="13" fill="#4b5563">• Anxiety, agitation, lethargy</text>
+    <text x="660" y="228" font-size="13" fill="#4b5563">• “Toxic” / obtunded look</text>
+  </g>
+
+  <!-- Plus row -->
+  <g font-family="system-ui,sans-serif">
+    <rect x="32" y="280" width="288" height="120" rx="14" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="176" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#b45309">Skin signs</text>
+    <text x="176" y="344" text-anchor="middle" font-size="13" fill="#4b5563">Pale · mottled · cyanotic</text>
+    <text x="176" y="366" text-anchor="middle" font-size="13" fill="#4b5563">Cool / clammy / diaphoretic</text>
+
+    <rect x="336" y="280" width="288" height="120" rx="14" fill="#fef3c7" stroke="#ca8a04" stroke-width="2"/>
+    <text x="480" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#a16207">Body position</text>
+    <text x="480" y="344" text-anchor="middle" font-size="13" fill="#4b5563">Tripod · orthopnea · slumped</text>
+    <text x="480" y="366" text-anchor="middle" font-size="13" fill="#4b5563">Guarding · restlessness</text>
+
+    <rect x="640" y="280" width="288" height="120" rx="14" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+    <text x="784" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#0369a1">Index of suspicion</text>
+    <text x="784" y="344" text-anchor="middle" font-size="13" fill="#4b5563">Chief complaint + gut feel</text>
+    <text x="784" y="366" text-anchor="middle" font-size="13" fill="#4b5563">Subtle clues still count</text>
+  </g>
+
+  <rect x="32" y="424" width="896" height="72" rx="14" fill="#eef6f9" stroke="#4396b5" stroke-width="1.5"/>
+  <text x="480" y="456" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#2a6175">Sick = unstable now — escalate support / rescue</text>
+  <text x="480" y="480" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#4b5563">Not sick = compensated on the plan — still may need ICU care, not “healthy”</text>
+</svg>

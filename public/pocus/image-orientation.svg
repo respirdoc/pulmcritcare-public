@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#e2e8f0" stroke-width="2" rx="12"/>
+
+  <text x="40" y="48" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Standard Image Orientation (Adult Abdominal)</text>
+  <rect x="80" y="100" width="280" height="320" rx="8" fill="#0f172a"/>
+  <text x="100" y="130" fill="#94a3b8" font-family="system-ui" font-size="12">SCREEN MARKER (left)</text>
+  <circle cx="120" cy="160" r="10" fill="#38bdf8"/>
+  <text x="150" y="200" fill="#e2e8f0" font-family="system-ui" font-size="14">Transverse: patient RIGHT</text>
+  <text x="150" y="230" fill="#e2e8f0" font-family="system-ui" font-size="14">on screen LEFT (marker)</text>
+  <text x="150" y="280" fill="#e2e8f0" font-family="system-ui" font-size="14">Longitudinal: patient HEAD</text>
+  <text x="150" y="310" fill="#e2e8f0" font-family="system-ui" font-size="14">on screen LEFT (marker)</text>
+  <rect x="420" y="100" width="320" height="320" rx="12" fill="#fff" stroke="#94a3b8"/>
+  <text x="440" y="140" font-family="system-ui" font-size="15" font-weight="700" fill="#0f172a">Always verify with anatomy</text>
+  <text x="440" y="180" font-family="system-ui" font-size="14" fill="#334155">• Liver is on patient right</text>
+  <text x="440" y="210" font-family="system-ui" font-size="14" fill="#334155">• Spleen is on patient left</text>
+  <text x="440" y="240" font-family="system-ui" font-size="14" fill="#334155">• Cardiac conventions differ</text>
+  <text x="440" y="270" font-family="system-ui" font-size="14" fill="#334155">• Label side on every still/clip</text>
+  <text x="440" y="320" font-family="system-ui" font-size="13" fill="#64748b">Wrong laterality = wrong procedure site</text>
+
+</svg>
