@@ -8,14 +8,14 @@ const navItems = [
   { to: '/', label: 'Home', end: true },
   { to: '/topics', label: 'Topics', end: true },
   { to: '/topics/simulators', label: 'Simulators', end: false },
-  {
-    to: `/topics/${historyTopicSlug}`,
-    label: 'History and Medicine',
-    end: false,
-  },
   { to: '/reading-list', label: 'Reading List', end: true },
   { to: '/resources', label: 'Resources', end: true },
   { to: '/blog', label: 'Updates', end: true },
+  {
+    to: `/topics/${historyTopicSlug}`,
+    label: 'History',
+    end: false,
+  },
 ]
 
 export function Header() {

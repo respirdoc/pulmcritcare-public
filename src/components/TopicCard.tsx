@@ -26,7 +26,11 @@ export function TopicCard({ topic }: { topic: Topic }) {
       <h3 className="text-xl font-semibold text-gray-900">{topic.title}</h3>
       <p className="mt-3 flex-1 text-sm leading-relaxed text-gray-600">{topic.description}</p>
       <span className="mt-6 text-sm font-semibold text-primary-600">
-        {topic.slug === 'simulators' ? 'Open simulators' : 'Read guide'}
+        {topic.slug === 'simulators'
+          ? 'Open simulators'
+          : topic.slug === 'history-and-medicine'
+            ? 'Read articles'
+            : 'Read guide'}
       </span>
     </Link>
   )

@@ -215,15 +215,8 @@ function App() {
               }
             />
 
-            {/* Live bedside simulation (pulmcritcare-simulation on Vercel) */}
-            <Route
-              path="topics/simulators"
-              element={
-                <SimulatorsSuspense>
-                  <SimulationEmbedPage />
-                </SimulatorsSuspense>
-              }
-            />
+            <Route path="topics/simulators" element={<TopicDetailPage slug="simulators" />} />
+            {/* Lab routes embed the live simulator. */}
             <Route
               path="topics/simulators/*"
               element={

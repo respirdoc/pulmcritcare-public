@@ -1,15 +1,46 @@
 export const suggestedBlogTags = [
-  'Critical Care',
-  'Pulmonology',
-  'Mechanical Ventilation',
-  'Sepsis',
-  'POCUS',
-  'Airway Management',
-  'Hemodynamics',
+  'Site Updates',
   'Literature Review',
-  'Practice Pearl',
-  'Site Update',
+  'Practice Pearls',
+  'Medical Education',
+  'Mechanical Ventilation',
+  'Hemodynamics',
+  'Airway',
+  'Acid-Base',
+  'POCUS',
+  'Pulmonology',
+  'Reading List',
 ] as const
+
+const filterOrder = [...suggestedBlogTags]
+
+/** Duplicate and overlapping labels collapse to one filter. Critical Care is omitted because it applies to everything. */
+const canonicalTagByKey: Record<string, string | null> = {
+  'site update': 'Site Updates',
+  'site updates': 'Site Updates',
+  'literature review': 'Literature Review',
+  'practice pearl': 'Practice Pearls',
+  'practice pearls': 'Practice Pearls',
+  'medical education': 'Medical Education',
+  'mechanical ventilation': 'Mechanical Ventilation',
+  ventilators: 'Mechanical Ventilation',
+  hemodynamics: 'Hemodynamics',
+  airway: 'Airway',
+  'airway management': 'Airway',
+  'acid-base': 'Acid-Base',
+  'acid base': 'Acid-Base',
+  pocus: 'POCUS',
+  pulmonology: 'Pulmonology',
+  'reading list': 'Reading List',
+  'critical care': null,
+}
+
+export function canonicalTag(tag: string): string | null {
+  const normalized = normalizeTag(tag)
+  const mapped = canonicalTagByKey[normalized.toLowerCase()]
+  if (mapped === null) return null
+  return mapped ?? normalized
+}
 
 export function normalizeTag(tag: string): string {
   return tag.trim().replace(/\s+/g, ' ')
@@ -38,12 +69,19 @@ export function collectTagsFromPosts(posts: { tags?: string[] | null }[]): strin
 
   for (const post of posts) {
     for (const tag of post.tags ?? []) {
-      const normalized = normalizeTag(tag)
-      if (normalized) tagSet.add(normalized)
+      const canonical = canonicalTag(tag)
+      if (canonical) tagSet.add(canonical)
     }
   }
 
-  return [...tagSet].sort((a, b) => a.localeCompare(b))
+  return [...tagSet].sort((a, b) => {
+    const aIndex = filterOrder.indexOf(a as (typeof filterOrder)[number])
+    const bIndex = filterOrder.indexOf(b as (typeof filterOrder)[number])
+    if (aIndex === -1 && bIndex === -1) return a.localeCompare(b)
+    if (aIndex === -1) return 1
+    if (bIndex === -1) return -1
+    return aIndex - bIndex
+  })
 }
 
 export function postMatchesTopicFilter(
@@ -52,8 +90,8 @@ export function postMatchesTopicFilter(
   searchQuery: string,
 ): boolean {
   if (selectedTag) {
-    const normalizedSelected = normalizeTag(selectedTag)
-    const hasTag = (post.tags ?? []).some((tag) => normalizeTag(tag) === normalizedSelected)
+    const selected = canonicalTag(selectedTag) ?? normalizeTag(selectedTag)
+    const hasTag = (post.tags ?? []).some((tag) => canonicalTag(tag) === selected)
     if (!hasTag) return false
   }
 

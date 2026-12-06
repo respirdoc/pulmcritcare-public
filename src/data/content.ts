@@ -39,12 +39,16 @@ export interface LearningToolGroup {
 
 export const siteConfig = {
   name: 'PulmCritCare',
-  tagline: 'Pulmonary & Critical Care Medicine',
+  tagline: 'Pulmonary & Critical Care for Residents',
   description:
-    'Information and resources on the latest treatments, technologies, and research in critical care medicine — written for medical residents and new nurse practitioners.',
-  audience: 'Medical residents, new nurse practitioners, and ICU clinicians',
+    'Bedside guides, practice questions, and live simulators that turn critical care into clear next steps — organized in the order you will need them on your rotation.',
+  audience: 'Internal medicine residents on an ICU rotation',
   contactEmail: 'breathe@pulmcritcare.com',
   copyright: '© Copyright 2026 PulmCritCare. All Rights Reserved.',
+  footerSummary:
+    'PulmCritCare — pulmonary and critical care education for residents on their ICU rotation. New nurse practitioners and other ICU learners are welcome.',
+  disclaimer:
+    'For education only. Content does not replace clinical judgment, attending supervision, or your hospital’s protocols. When this site and your unit’s pathway differ, follow your unit.',
 }
 
 export const topics: Topic[] = [
@@ -52,7 +56,7 @@ export const topics: Topic[] = [
     slug: 'icu-fundamentals',
     title: 'ICU Fundamentals',
     description:
-      'Foundational frameworks for ICU thinking—phased management, iterative reassessment, and safe de-escalation across critical illness.',
+      'The framework behind every ICU decision: recognize instability, act in phases, reassess, and de-escalate safely. Start here.',
     weight: 1,
     content: icuFundamentalsTopicContent,
   },
@@ -60,7 +64,7 @@ export const topics: Topic[] = [
     slug: 'acid-base-disorders',
     title: 'Acid-Base Disorders',
     description:
-      'A structured approach to diagnosing and managing acid-base disturbances in the ICU, with compensation formulas and linked practice cases.',
+      'A step-by-step method for any blood gas, with compensation formulas and practice cases.',
     weight: 2,
     content: acidBaseDisordersContent,
   },
@@ -68,7 +72,7 @@ export const topics: Topic[] = [
     slug: 'airway-management',
     title: 'Airway Management',
     description:
-      'Assessment, intubation, and difficult-airway strategies for critically ill patients.',
+      'Airway assessment, intubation preparation, and difficult-airway strategies for critically ill patients.',
     weight: 3,
     content: airwayTopicContent,
     textbookReferences: `## Textbook References
@@ -82,7 +86,7 @@ export const topics: Topic[] = [
     slug: 'pocus',
     title: 'POCUS',
     description:
-      'Adult point-of-care ultrasound: five modules from fundamentals through advanced critical care echo, with thorough lectures and self-assessment. Under construction—content is expanding.',
+      'Five modules of adult point-of-care ultrasound, from basic views to advanced critical care echo.',
     weight: 4,
     content: pocusTopicContent,
     underConstruction: true,
@@ -91,7 +95,7 @@ export const topics: Topic[] = [
     slug: 'respiratory-failure',
     title: 'Respiratory Failure',
     description:
-      'Full ICU respiratory failure curriculum map: pathophysiology, NIV, mechanical ventilation, ARDS, weaning, rescue therapies, and cases. Several guides are under construction.',
+      'Hypoxemia, hypercapnia, noninvasive support, mechanical ventilation, ARDS, weaning, and rescue therapies.',
     weight: 5,
     content: respiratoryFailureTopicContent,
   },
@@ -99,7 +103,7 @@ export const topics: Topic[] = [
     slug: 'shock-hemodynamics',
     title: 'Shock & Hemodynamics',
     description:
-      'Bedside assessment and MICU management of shock and hemodynamics — phenotype recognition, monitoring, and targeted support strategies.',
+      'Recognize the shock type at the bedside, choose monitoring, and target support to the cause.',
     weight: 6,
     content: shockHemodynamicsTopicContent,
   },
@@ -107,7 +111,7 @@ export const topics: Topic[] = [
     slug: 'fluid-resuscitation',
     title: 'Fluid Resuscitation / Volume Management',
     description:
-      'Fluid distribution, resuscitation strategy, and volume management when patients are hypovolemic, overloaded, or both — including interstitial and lymphatic return.',
+      'How fluid moves between compartments, how to resuscitate, and how to remove volume when patients are overloaded.',
     weight: 7,
     content: fluidResuscitationTopicContent,
   },
@@ -115,189 +119,186 @@ export const topics: Topic[] = [
     slug: 'history-and-medicine',
     title: 'History and Medicine',
     description:
-      'Explore the stories, pioneers, and turning points that shaped modern medicine and critical care.',
+      'The people and breakthroughs behind modern critical care.',
     weight: 8,
-    content: `## History and Medicine
+    content: `## Why we do what we do in the ICU
 
-Medicine did not arrive fully formed. Every specialty we practice today — including critical care — emerged from wartime crises, epidemics, technological breakthroughs, and the persistence of clinicians willing to rethink what was possible.
-
-This section collects long-form articles on the history of medicine, with a focus on the people, places, and innovations that shaped how we care for the sickest patients. Each article stands on its own, but together they trace how organized critical care grew from Nightingale’s wards to the modern ICU.
-
-Browse the articles below to begin.`,
+Many ICU tools you use every day began as answers to a war, an epidemic, or a single stubborn clinician. Knowing where they came from makes it easier to understand what they can and cannot tell you. Each article stands on its own. Read together, they trace critical care from Nightingale’s wards to the modern ICU.`,
   },
 
   {
     slug: 'simulators',
     title: 'Simulators',
     description:
-      'Bedside trainers for ECMO, Impella, right-heart catheterization, and mechanical ventilation — live consoles, continuous physiology, and structured debrief. Under construction—cases and features are expanding.',
+      'Live ventilator, ECMO, Impella, and right-heart catheter cases with an attending-style debrief.',
     weight: 9,
-    underConstruction: true,
-    content: `## Simulators
+    content: `Practice the cases you hope not to meet alone at 3 a.m. Each lab runs a live patient: change a setting and the pressures, flows, saturations, and alarms respond. Nothing in the case title gives away the diagnosis. When you close the case, a debrief explains the problem and the moves that mattered.
 
-Live interactive training for ECMO, Impella, right-heart catheterization, and mechanical ventilation. Under construction—the labs are live and still expanding.
+ECMO, Impella, and right-heart catheter cases are mostly managed by attendings and fellows. Use those labs to understand what you are seeing on rounds. If you are new to the simulators, start with the Ventilator lab’s intro case.
 
-### Launch
+### How a case runs
 
-**[Open the simulators →](/topics/simulators)**
+1. Read the handoff. It is written like a night-float signout: setting, numbers, and what you can see.
+2. Assess and act. Adjust the device or treatment and watch the patient respond in real time. The event log explains the effect of each move.
+3. Close the case and read the debrief.
 
-### What's included
+**Level guide.** Intro is a first exposure to the device. Intermediate is a common problem. Advanced is a crisis or combined support.
 
-| Simulator | Focus |
-| --- | --- |
-| **ECMO** | VV, VA, Avalon, and hybrid V-AV / V-VA. Drainage, recirculation, Hoffman-clamp splits, and membrane failure. |
-| **Impella** | P-levels, placement signal, suction, purge, hemolysis, RV unmask, HIT, and ECMELLA. |
-| **RHC** | Swan-Ganz waveforms, CPO and PAPi, pre- versus post-capillary PH, and catheter pitfalls. |
-| **Ventilator** | Modes, airway pressures, waveforms, asynchrony, auto-PEEP, leaks, tension physiology, and abdominal compartment syndrome. |
+For teaching only. These are not manufacturer trainers or institutional protocols. Follow your unit’s pathways.
 `,
   },
 ]
 
-export const resources: Resource[] = [
+export const quickReviewResources: Resource[] = [
   {
     name: 'EMCrit',
     url: 'https://emcrit.org/',
     description:
-      'A leading blog and podcast by Scott Weingart, focusing on ED critical care, including resuscitation, airway management, and trauma.',
+      'Scott Weingart’s blog and podcast on resuscitation, airway management, and critical care starting in the ED.',
   },
   {
     name: 'PulmCCM',
     url: 'https://www.pulmccm.org/',
     description:
-      'Case discussions, literature reviews, and practical advice for pulmonary and critical care.',
+      'Case discussions, literature reviews, and practical advice in pulmonary and critical care.',
   },
   {
     name: 'REBEL EM',
     url: 'https://rebelem.com/',
-    description:
-      'Evidence-based reviews and clinical pearls popular among emergency physicians.',
+    description: 'Evidence-based reviews and clinical pearls from emergency medicine.',
   },
   {
     name: 'ALiEM',
     url: 'https://www.aliem.com/',
     description:
-      'Academic Life in Emergency Medicine offers educational modules with a focus on teaching resources.',
-  },
-  {
-    name: 'Critical Care Reviews',
-    url: 'http://www.criticalcarereviews.com/',
-    description: 'Weekly newsletters summarizing top critical care publications.',
+      'Academic Life in Emergency Medicine — teaching modules and educator resources.',
   },
   {
     name: 'LITFL',
     url: 'http://lifeinthefastlane.com/ccc/',
     description:
-      'Life in the Fast Lane offers a rapid reference for critical care topics in a succinct, outline format.',
-  },
-  {
-    name: 'Surviving Sepsis',
-    url: 'http://www.survivingsepsis.org/',
-    description:
-      'Sepsis guidelines, care bundles, and quality improvement tools, published by SCCM and ESICM.',
-  },
-  {
-    name: 'ARDSNet',
-    url: 'http://www.ardsnet.org/',
-    description:
-      'Dedicated to acute respiratory distress syndrome (ARDS), offering ventilator management protocols.',
+      'Life in the Fast Lane — fast, outline-style reference for critical care topics.',
   },
   {
     name: 'ICU One Pager',
     url: 'https://onepagericu.com/',
     description:
-      'One-page distillations of critical care topics covering ventilator alarms, lobar collapse, ECMO fundamentals, and more.',
+      'One-page summaries on topics such as ventilator alarms, lobar collapse, and ECMO basics. Good for a quick review before rounds.',
   },
   {
-    name: 'Critical Care',
+    name: 'Critical Care Reviews',
+    url: 'http://www.criticalcarereviews.com/',
+    description: 'Weekly newsletter summarizing the most important new critical care studies.',
+  },
+]
+
+export const guidelineResources: Resource[] = [
+  {
+    name: 'Surviving Sepsis Campaign',
+    url: 'http://www.survivingsepsis.org/',
+    description: 'SCCM/ESICM sepsis guidelines, bundles, and quality-improvement tools.',
+  },
+  {
+    name: 'ARDSNet',
+    url: 'http://www.ardsnet.org/',
+    description: 'ARDS resources, including lung-protective ventilation protocols.',
+  },
+]
+
+export const textbookResources: Resource[] = [
+  {
+    name: 'Critical Care (Oropello, Pastores, Kvetan)',
     url: 'https://accessmedicine.mhmedical.com/book.aspx?bookid=1944',
-    description:
-      'Textbook reference: Critical Care — John Oropello, Stephen Pastores, Vladimir Kvetan.',
+    description: 'Comprehensive textbook reference for critical care.',
   },
   {
-    name: 'Principles of Critical Care',
+    name: 'Principles of Critical Care (Hall, Schmidt, Kress)',
     url: 'https://accessmedicine.mhmedical.com/book.aspx?bookid=1340',
-    description:
-      'Textbook reference: Principles of Critical Care — Jesse Hall, Gregory Schmidt, John Kress.',
+    description: 'Classic textbook reference for critical care.',
   },
+]
+
+export const resources: Resource[] = [
+  ...quickReviewResources,
+  ...guidelineResources,
+  ...textbookResources,
 ]
 
 /** Echo, ECG, and bedside teaching tools. Sentences follow each tool's own page. */
 export const learningToolGroups: LearningToolGroup[] = [
   {
     id: 'echo-pocus',
-    title: 'Echo / POCUS',
+    title: 'Echo and POCUS',
     tools: [
       {
         name: 'Intro2Echo',
         url: 'https://intro2echo.com',
         description:
-          'An illustrated, interactive guide to echocardiography, from ultrasound physics and the standard views through cardiac physiology and disease.',
+          'An illustrated, interactive echo guide — physics, standard views, physiology, and disease.',
       },
       {
         name: 'Pulmonary POCUS',
         url: 'https://www.pulmonarypocus.com',
         description:
-          'Free interactive POCUS and critical care echo simulators from the Pulmonary POCUS team, including Doppler labs, M-mode and VExUS practice, and CCEXAM board review.',
+          'Free POCUS and critical care echo simulators, including Doppler, M-mode, and VExUS practice and CCEXAM review.',
       },
       {
         name: 'Phone CP SIM',
         url: 'https://www.pulmonarypocus.com/phone-cp-sim',
         description:
-          'A Pulmonary POCUS echo physics lab for color and spectral Doppler: an apical four-chamber view where color shows direction and speed across an area, and PW and CW turn one line into a velocity-time spectrum.',
+          'A Doppler physics lab (color, PW, and CW) using the apical four-chamber view.',
       },
       {
         name: 'Advanced Cardiac Imaging: Echocardiography',
         url: 'https://www.edx.org/learn/medicine/the-university-of-hong-kong-advanced-cardiac-imaging-echocardiography-echo',
         description:
-          'A University of Hong Kong edX course on echocardiography essentials, taught with short videos, downloadable cases, and web forums.',
+          'University of Hong Kong edX course with short videos and downloadable cases.',
       },
     ],
   },
   {
     id: 'ecg-rhythm',
-    title: 'ECG / rhythm',
+    title: 'ECG and rhythm',
     tools: [
       {
         name: 'Dipole ECG',
         url: 'https://dipoleecg.com/',
         description:
-          'An interactive atlas of the electrocardiogram that shows activation moving through the heart while the twelve leads draw themselves, built by Talal Warsi.',
+          'An interactive ECG atlas that shows activation moving through the heart as each lead is drawn. Built by Talal Warsi.',
       },
       {
         name: 'Perpetua Pulse',
         url: 'https://pulsepoint.perpetuaheart.com/',
         description:
-          'A visual guide to electrophysiology from Adarsh Balaji, MD, with synchronized cardiac activation, ECGs and electrograms, and a generic device interrogation trainer.',
+          'Visual electrophysiology guide with synchronized activation, ECGs, electrograms, and a device-interrogation trainer. By Adarsh Balaji, MD.',
       },
       {
         name: 'Learn PVCs',
         url: 'https://www.learnpvcs.com',
         description:
-          'An interactive lab for premature ventricular contraction localization, with 3D cardiac anatomy, schematic 12-lead ECGs, and scored practice cases, created by Dr. Abhiram Challa.',
+          'Interactive PVC localization with 3D anatomy, 12-lead ECGs, and scored practice cases. By Dr. Abhiram Challa.',
       },
       {
         name: 'SimVT',
         url: 'https://simvt.vercel.app',
         description:
-          'An interactive 3D heart for learning ventricular tachycardia localisation, with 18 origin sites, a simulated wavefront, a synced 12-lead ECG, and guideline-based management, created by Arun Mahtani as a teaching tool and not for clinical use.',
+          'A 3D heart for learning VT localization, with a synced 12-lead ECG and management overview. By Arun Mahtani; for teaching, not clinical use.',
       },
     ],
   },
   {
     id: 'simulators',
-    title: 'Simulators / hemodynamics',
+    title: 'Simulators and hemodynamics',
     tools: [
       {
         name: 'MV-Ed Ventilator Simulator',
         url: 'https://simulator.themvedproject.com/?embed=1&version=v3&scenario=custom&mode=vc&view=curriculum&case=case-33',
-        description:
-          'A ventilator simulator from The MV-Ed Project, whose site describes itself as free mechanical ventilation education.',
+        description: 'Free mechanical ventilation simulator from The MV-Ed Project.',
       },
       {
         name: 'MV-Ed Simulator Tutorials',
         url: 'https://simulator.themvedproject.com/tutorials',
-        description:
-          'Tutorials in the MV-Ed Ventilator Simulator. Patient-Ventilator Interactions covers learning normal waveforms, identifying respiratory effort, a systematic approach, and abnormal interactions.',
+        description: 'Guided tutorials for the MV-Ed simulator.',
       },
       {
         name: 'Vent Lab',

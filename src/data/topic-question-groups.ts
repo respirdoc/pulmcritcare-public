@@ -32,7 +32,7 @@ export interface TopicQuestionGroup {
 export function topicSelfAssessmentHubSlugs(): string[] {
   return [
     ...curriculumTiers.flatMap((tier) => [...tier.slugs]),
-    ...skillsLabSlugs.filter((slug) => slug !== 'simulators'),
+    ...skillsLabSlugs.filter((slug) => !excludedHubs.has(slug)),
   ]
 }
 

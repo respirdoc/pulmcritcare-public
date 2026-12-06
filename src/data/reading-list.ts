@@ -13,21 +13,33 @@ export interface ReadingArticle {
   keyPoints: string[]
 }
 
+export interface ReadingGuideLink {
+  label: string
+  to: string
+}
+
 export interface ReadingWeek {
   week: number
   title: string
   lectureIdeas: string
+  relatedGuides: ReadingGuideLink[]
   articles: ReadingArticle[]
 }
 
-export const readingListTitle = 'IM Resident ICU Rotation Reading List'
+export const readingListTitle = 'ICU Rotation Reading List'
 
 export const readingWeeks: ReadingWeek[] = [
   {
     week: 1,
     title: 'Shock, Sepsis, and Respiratory Failure',
     lectureIdeas:
-      'Approach to undifferentiated shock, sepsis resuscitation bundles, vasopressors/inotropes, acute hypoxemic respiratory failure/ARDS management, and bedside ultrasound for shock and procedures (Parts 1 & 2).',
+      'Undifferentiated shock, sepsis resuscitation, vasopressors and inotropes, acute hypoxemic respiratory failure and ARDS, and bedside ultrasound for shock and procedures.',
+    relatedGuides: [
+      { label: 'Shock & Hemodynamics', to: '/topics/shock-hemodynamics' },
+      { label: 'Sepsis', to: '/topics/sepsis-and-source-control' },
+      { label: 'Respiratory Failure', to: '/topics/respiratory-failure' },
+      { label: 'POCUS', to: '/topics/pocus' },
+    ],
     articles: [
       {
         slug: 'surviving-sepsis-campaign-2026',
@@ -173,7 +185,12 @@ export const readingWeeks: ReadingWeek[] = [
     week: 2,
     title: 'Sedation, Delirium, and Ventilator Weaning',
     lectureIdeas:
-      'ABCDEF bundle, light sedation strategies, delirium screening/prevention, spontaneous breathing trials, safe extubation/weaning protocols, and review of mechanical ventilation basics and graphics.',
+      'The ABCDEF bundle, light sedation, delirium screening and prevention, spontaneous breathing trials, safe extubation, and mechanical ventilation basics and graphics.',
+    relatedGuides: [
+      { label: 'Sedation and Delirium', to: '/topics/sedation-analgesia-and-delirium' },
+      { label: 'Respiratory Failure', to: '/topics/respiratory-failure' },
+      { label: 'Ventilator Simulator', to: '/topics/simulators' },
+    ],
     articles: [
       {
         slug: 'padis-focused-update-2025',
@@ -275,7 +292,12 @@ export const readingWeeks: ReadingWeek[] = [
     week: 3,
     title: 'Hematologic, Endocrine, and GI Emergencies',
     lectureIdeas:
-      'Rapid diagnosis and management of acute bleeding/coagulopathy, endocrine crises, and massive upper/lower GI bleed.',
+      'Acute bleeding and coagulopathy, endocrine crises including DKA/HHS, adrenal crisis, and thyroid emergencies, and massive upper and lower GI bleeding.',
+    relatedGuides: [
+      { label: 'Bleeding and Clots', to: '/topics/bleeding-clots-and-reversal' },
+      { label: 'Endocrine Emergencies', to: '/topics/endocrine-emergencies' },
+      { label: 'GI and Liver', to: '/topics/gi-and-liver' },
+    ],
     articles: [
       {
         slug: 'hematological-emergencies-icu-2025',
@@ -376,9 +398,14 @@ export const readingWeeks: ReadingWeek[] = [
   },
   {
     week: 4,
-    title: 'Neurologic Emergencies, Post-Cardiac Arrest Care, and Acute Kidney Injury',
+    title: 'Neurologic Emergencies, Post-Arrest Care, and AKI',
     lectureIdeas:
-      'Status epilepticus algorithms, targeted temperature management and prognostication after cardiac arrest, and KDIGO-based AKI prevention and renal replacement therapy decisions.',
+      'Status epilepticus, post–cardiac arrest care and neurologic prognosis, and acute kidney injury.',
+    relatedGuides: [
+      { label: 'Neuro Basics', to: '/topics/neuro-basics' },
+      { label: 'Cardiac Emergencies', to: '/topics/cardiac-emergencies' },
+      { label: 'AKI and Electrolytes', to: '/topics/aki-and-electrolytes' },
+    ],
     articles: [
       {
         slug: 'status-epilepticus-icu-2024',

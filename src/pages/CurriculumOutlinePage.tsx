@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowUpRight, Layers } from 'lucide-react'
 import { MarkdownContent } from '../components/MarkdownContent'
 import { TopicSelfAssessmentLink } from '../components/SelfAssessmentLink'
 import { getCurriculumLessons } from '../data/curriculum-lessons'
+import { indexCardDescriptions } from '../data/curriculum-index'
 import { getCurriculumOutline } from '../data/curriculum-outlines'
 
 export function CurriculumOutlinePage({ slug }: { slug: string }) {
@@ -37,7 +38,9 @@ export function CurriculumOutlinePage({ slug }: { slug: string }) {
             Clinical topic
           </p>
           <h1 className="mt-3 text-4xl font-semibold text-gray-900">{topic.title}</h1>
-          <p className="mt-4 text-lg text-gray-600">{topic.description}</p>
+          <p className="mt-4 text-lg text-gray-600">
+            {indexCardDescriptions[topic.slug] ?? topic.description}
+          </p>
         </header>
 
         <TopicSelfAssessmentLink hubSlug={topic.slug} />

@@ -20,6 +20,12 @@ dist-ssr
 !.vscode/extensions.json
 .idea
 .DS_Store
+
+# Agent and local working files
+.grok/
+.cursor/
+.codex/
+scratch/
 *.suo
 *.ntvs*
 *.njsproj
