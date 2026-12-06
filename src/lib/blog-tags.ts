@@ -37,9 +37,14 @@ const canonicalTagByKey: Record<string, string | null> = {
 
 export function canonicalTag(tag: string): string | null {
   const normalized = normalizeTag(tag)
-  const mapped = canonicalTagByKey[normalized.toLowerCase()]
-  if (mapped === null) return null
-  return mapped ?? normalized
+  const key = normalized.toLowerCase()
+  if (!Object.hasOwn(canonicalTagByKey, key)) return normalized
+  return canonicalTagByKey[key]
+}
+
+/** Filter matching keeps a label even when it is omitted from the filter buttons. */
+function tagForMatch(tag: string): string {
+  return canonicalTag(tag) ?? normalizeTag(tag)
 }
 
 export function normalizeTag(tag: string): string {
@@ -90,8 +95,8 @@ export function postMatchesTopicFilter(
   searchQuery: string,
 ): boolean {
   if (selectedTag) {
-    const selected = canonicalTag(selectedTag) ?? normalizeTag(selectedTag)
-    const hasTag = (post.tags ?? []).some((tag) => canonicalTag(tag) === selected)
+    const selected = tagForMatch(selectedTag)
+    const hasTag = (post.tags ?? []).some((tag) => tagForMatch(tag) === selected)
     if (!hasTag) return false
   }
 
