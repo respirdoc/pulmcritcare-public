@@ -162,4 +162,4 @@ The visual design uses:
 
 ## License
 
-© 2026 PulmCritCare. All Rights Reserved.
+This project is released under the [MIT License](LICENSE).
