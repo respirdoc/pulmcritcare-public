@@ -4,9 +4,11 @@ import { Footer } from './Footer'
 
 export function Layout() {
   const { pathname } = useLocation()
-  const isSimulation = pathname === '/topics/simulators' || pathname.startsWith('/topics/simulators/')
+  const path = pathname.replace(/\/+$/, '') || '/'
+  // The hub is a normal page. Only a lab or case fills the screen.
+  const isSimulationEmbed = path.startsWith('/topics/simulators/')
 
-  if (isSimulation) {
+  if (isSimulationEmbed) {
     return <Outlet />
   }
 

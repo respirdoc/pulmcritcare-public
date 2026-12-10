@@ -7,11 +7,76 @@ import type { BlogPostWithAuthor } from '../types/database'
  */
 export const staticSiteBlogPosts: BlogPostWithAuthor[] = [
   {
+    id: 'static-site-update-icu-rotation-2026-12-06',
+    title: 'Site Updates: A Path Through the Rotation',
+    slug: 'site-updates-icu-rotation',
+    excerpt:
+      'The site now opens as an ICU rotation: topics in teaching order, four simulator labs at the top of Simulators, and a four-week reading list. The lesson pages are the same.',
+    content: `## What’s new
+
+The site is organized for a resident on an ICU rotation. The lesson pages are the same. What changed is how you find them.
+
+**[Open Clinical Topics →](/topics)**
+
+### Start from the header
+
+The header is Home, Topics, Simulators, Reading List, Resources, Updates, and History. [Home](/) points at the first days of the rotation. The first guide is [ICU Fundamentals](/topics/icu-fundamentals).
+
+### Topics stay in teaching order
+
+[Clinical Topics](/topics) is grouped, and the groups are labeled:
+
+- **How to think**: who is sick, and what you do in the first minutes.
+- **Resuscitation**: airway, breathing, circulation, volume, and sepsis.
+- **Organ failure**: the organ systems you manage after the first hour.
+- **The rest of the day**: sedation, procedures, prophylaxis, nutrition, and goals of care.
+- **Skills and extras**: [POCUS](/topics/pocus), [Simulators](/topics/simulators), and [History and Medicine](/topics/history-and-medicine).
+
+### The four labs are at the top of Simulators
+
+[Simulators](/topics/simulators) opens with a card for each lab. Pick one from that page.
+
+- **[ECMO](/topics/simulators/ecmo)** — 30 cases. VV, VA, and hybrid circuits.
+- **[Impella](/topics/simulators/impella)** — 16 cases. P-levels, placement, suction, and purge.
+- **[RHC](/topics/simulators/rhc)** — 20 cases. Waveforms, cardiac power, and PAPi.
+- **[Ventilator](/topics/simulators/vent)** — 20 cases. Modes, scalars, and the crises on the vent.
+
+Each case still ends with a debrief. If you are new to the labs, start with the ventilator intro case.
+
+### The reading list is four weeks
+
+The [Reading List](/reading-list) is a four-week ICU rotation. Each week links the guides that go with those papers. Nutrition and goals of care sit under Highly Recommended and can be read in any week.
+
+### Resources and History
+
+[Resources](/resources) opens with quick review, then guidelines, then textbooks. The learning tools that were already on the page are still there.
+
+[History and Medicine](/topics/history-and-medicine) is in teaching order: the specialty first, then the tools you use on rounds.
+
+Questions or content ideas? Use the [contact form](/contact).
+
+---
+
+**Start here:** [Open Clinical Topics →](/topics)
+`,
+    cover_image_url: '/blog/cover-site-updates.jpg',
+    tags: ['Site Updates', 'Critical Care'],
+    published: true,
+    author_id: 'static-site',
+    created_at: '2026-12-06T23:00:00.000Z',
+    updated_at: '2026-12-06T23:00:00.000Z',
+    profiles: {
+      display_name: 'PulmCritCare',
+      email: 'breathe@pulmcritcare.com',
+    },
+    blog_attachments: [],
+  },
+  {
     id: 'static-site-update-bedside-lessons-2026-10-15',
     title: 'Site Updates: The Lessons Teach the Disease',
     slug: 'site-updates-bedside-lessons',
     excerpt:
-      'Bedside lessons now teach how the disease presents, what you do, and who you call. A known lesson address opens the page. Sepsis carries ARISE FLUIDS and de-resuscitation after the first day. Fluid responsiveness has a section on which test to use.',
+      'Bedside lessons now cover how each disease presents, what you do, and who you call. Sepsis adds ARISE FLUIDS and de-resuscitation after day one; fluid responsiveness adds guidance on choosing a test.',
     content: `## What’s new
 
 The lessons teach the disease in front of you. A known address opens the page. Sepsis and the fluid pages now have the trial, the day after, and which test to use.
@@ -65,7 +130,7 @@ Questions or content ideas? Use the [contact form](/contact).
 **Start here:** [Open Clinical Topics →](/topics)
 `,
     cover_image_url: '/blog/cover-site-updates.jpg',
-    tags: ['Site Update', 'Critical Care'],
+    tags: ['Site Updates', 'Critical Care'],
     published: true,
     author_id: 'static-site',
     created_at: '2026-10-15T12:00:00.000Z',
@@ -81,7 +146,7 @@ Questions or content ideas? Use the [contact form](/contact).
     title: 'Site Updates: Every Clinical Topic Now Starts With a Map',
     slug: 'site-updates-topic-maps',
     excerpt:
-      'Clinical Topics now has named groups in teaching order, and every hub from ICU Fundamentals through Goals of Care opens with a map: what the hub is for, when you are there, the lessons, and the first moves. Bedside lessons now say what to say and when to escalate, and self-checks stay hidden behind Reveal answer.',
+      'Topics are grouped in teaching order, and each guide opens with a map: purpose, when you need it, lessons, and first moves. Lessons now include what to say and when to escalate.',
     content: `## What’s new
 
 **[Clinical Topics](/topics)** is still a basics path for residents and new nurse practitioners. The hubs are in the same teaching order. What changed is how much each hub tells you before you start reading.
@@ -143,7 +208,7 @@ Questions or content ideas? Use the [contact form](/contact).
 **Start here:** [Open Clinical Topics →](/topics)
 `,
     cover_image_url: '/blog/cover-site-updates.jpg',
-    tags: ['Site Update', 'Critical Care'],
+    tags: ['Site Updates', 'Critical Care'],
     published: true,
     author_id: 'static-site',
     created_at: '2026-10-07T12:00:00.000Z',
@@ -159,7 +224,7 @@ Questions or content ideas? Use the [contact form](/contact).
     title: 'Site Updates: Clinical Topics',
     slug: 'site-updates-clinical-topics',
     excerpt:
-      'Clinical Topics now reads as a basics path in teaching order, with new bedside pages from the ICU presentation through short ultrasound lessons, and answers that stay hidden until you open them.',
+      'Topics now follow a basics path in teaching order, with new bedside pages from the ICU presentation to short ultrasound lessons. Self-check answers stay hidden until you reveal them.',
     content: `## What’s new
 
 **[Clinical Topics](/topics)** is now a basics path. The hubs stay grouped in teaching order. The page does not put tier labels on those groups.
@@ -196,7 +261,7 @@ Questions or content ideas? Use the [contact form](/contact).
 **Start here:** [Open Clinical Topics →](/topics)
 `,
     cover_image_url: '/blog/cover-site-updates.jpg',
-    tags: ['Site Update', 'Critical Care'],
+    tags: ['Site Updates', 'Critical Care'],
     published: true,
     author_id: 'static-site',
     created_at: '2026-10-05T12:00:00.000Z',
@@ -212,7 +277,7 @@ Questions or content ideas? Use the [contact form](/contact).
     title: 'Site Update: The Simulators Now Look Like the Bedside',
     slug: 'site-update-simulator-bedside-consoles',
     excerpt:
-      'ECMO, ventilator, Impella, and RHC cases — and their intro sessions — now use device-style screens, a shorter header, and a collapsible event log that explains the last move.',
+      'Ventilator, ECMO, Impella, and RHC cases now use device-style screens and a collapsible event log that explains your last move.',
     content: `## What’s new
 
 The **[Simulators](/topics/simulators)** hub still runs the same cases. What changed is the screen you work on. Each lab now opens as a bedside device instead of a stack of web controls, and the intro sessions use that same layout.
@@ -255,7 +320,7 @@ Questions or content ideas? Use the [contact form](/contact).
 **Start here:** [Open the simulators →](/topics/simulators)
 `,
     cover_image_url: '/blog/cover-site-updates.jpg',
-    tags: ['Site Update', 'Critical Care'],
+    tags: ['Site Updates', 'Critical Care'],
     published: true,
     author_id: 'static-site',
     created_at: '2026-09-22T20:30:00.000Z',
@@ -271,7 +336,7 @@ Questions or content ideas? Use the [contact form](/contact).
     title: 'Site Update: The Ventilator Lab Is Live',
     slug: 'site-update-ventilator-lab',
     excerpt:
-      'The simulation hub now includes a full ventilator lab: twenty cases, live scalar and loop graphics, ICU crisis alarms, and a monitor-side event log — without spoiling the diagnosis in the title or handover.',
+      'Twenty ventilator cases with live waveforms and loops, ICU alarms, and an event log. Start with an intro case.',
     content: `## What’s new
 
 The **[Simulators](/topics/simulators)** hub now includes a **ventilator lab** alongside ECMO, Impella, and RHC. Twenty cases run a live console: modes, airway pressures, asynchrony, leaks, auto-PEEP, and crises such as tension physiology and malignant hyperthermia.
@@ -304,7 +369,7 @@ Questions or content ideas? Use the [contact form](/contact).
 **Start here:** [Open the ventilator lab →](/topics/simulators/vent)
 `,
     cover_image_url: '/blog/cover-site-updates.jpg',
-    tags: ['Site Update', 'Critical Care', 'Mechanical Ventilation'],
+    tags: ['Site Updates', 'Critical Care', 'Mechanical Ventilation'],
     published: true,
     author_id: 'static-site',
     created_at: '2026-08-24T22:00:00.000Z',
@@ -320,7 +385,7 @@ Questions or content ideas? Use the [contact form](/contact).
     title: 'Site Update: Bedside Simulation Labs Are Live',
     slug: 'site-update-bedside-simulation-labs',
     excerpt:
-      'The Simulators topic now opens the live PulmCritCare Simulation hub: ECMO, Impella, and RHC labs with continuous physiology, case libraries, and structured debrief.',
+      'ECMO, Impella, and RHC labs with live physiology, case libraries by level, and a debrief after every case.',
     content: `## What’s new
 
 The **[Simulators](/topics/simulators)** topic no longer runs the older prototype consoles. It now opens the live **PulmCritCare Simulation** hub — a three-lab trainer with a shared bedside language, live numbers, and a structured debrief on every case.
@@ -356,7 +421,7 @@ Thanks for learning with us. Questions or content ideas? Use the [contact form](
 **Start here:** [Open the simulators →](/topics/simulators)
 `,
     cover_image_url: '/blog/cover-site-updates.jpg',
-    tags: ['Site Update', 'Critical Care'],
+    tags: ['Site Updates', 'Critical Care'],
     published: true,
     author_id: 'static-site',
     created_at: '2026-08-15T21:40:00.000Z',
@@ -372,7 +437,7 @@ Thanks for learning with us. Questions or content ideas? Use the [contact form](
     title: 'Literature Review: Expert-Level AI for Real-Time Video Consultations',
     slug: 'literature-review-expert-level-ai-video-consultations',
     excerpt:
-      'Google\u2019s AMIE (Video) is the first system to reach expert-level performance in simulated real-time clinical video visits\u2014matching or exceeding PCPs on history, diagnosis, management, and virtual examination. What the OSCE showed, where it still fails, and why it matters for pulmonary and critical care telehealth.',
+      'A summary of Google’s AMIE (Video) study and what it means for clinical practice.',
     content: `## The Consultation Was Never Just Words
 
 A clinician registers labored breathing, accessory-muscle use, cyanosis, tremor, affect, and the quality of a cough while taking a history and building a differential. Text-based medical AI discards most of those signals. A new preprint from Google Research and Google DeepMind, *Towards Expert-level Medical AI for Real-time Video Consultations* (arXiv:2608.09861, 10 August 2026), is the first clear demonstration that a multimodal system can close much of that gap in simulated telehealth.

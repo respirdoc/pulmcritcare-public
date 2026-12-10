@@ -10,8 +10,7 @@ export function Footer() {
           <div>
             <Logo size="lg" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-gray-600">
-              Dedicated to critical care and pulmonary medicine education for healthcare
-              professionals.
+              {siteConfig.footerSummary}
             </p>
           </div>
 
@@ -26,18 +25,28 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/topics/simulators" className="text-gray-600 hover:text-primary-600">
+                  Simulators
+                </Link>
+              </li>
+              <li>
                 <Link to="/resources" className="text-gray-600 hover:text-primary-600">
-                  External Resources
+                  Resources
                 </Link>
               </li>
               <li>
                 <Link to="/reading-list" className="text-gray-600 hover:text-primary-600">
-                  Resident Reading List
+                  Reading List
                 </Link>
               </li>
               <li>
                 <Link to="/blog" className="text-gray-600 hover:text-primary-600">
-                  Updates &amp; Blog
+                  Updates
+                </Link>
+              </li>
+              <li>
+                <Link to="/topics/history-and-medicine" className="text-gray-600 hover:text-primary-600">
+                  History
                 </Link>
               </li>
               <li>
@@ -58,8 +67,8 @@ export function Footer() {
               Contact
             </h4>
             <p className="mt-4 text-sm leading-relaxed text-gray-600">
-              Questions, issues, or content suggestions? Use the contact form and we will get back
-              to you.
+              Spotted an error or want a topic covered? Use the contact form — resident feedback
+              shapes what gets built next.
             </p>
             <Link
               to="/contact"
@@ -70,7 +79,10 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-gray-200 pt-8 text-sm text-gray-500 sm:flex-row sm:items-center sm:justify-between">
+        <p className="mt-12 border-t border-gray-200 pt-8 text-sm leading-relaxed text-gray-500">
+          {siteConfig.disclaimer}
+        </p>
+        <div className="mt-6 flex flex-col gap-3 text-sm text-gray-500 sm:flex-row sm:items-center sm:justify-between">
           <p>{siteConfig.copyright}</p>
           <Link
             to="/admin/login"

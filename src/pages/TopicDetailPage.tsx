@@ -6,6 +6,7 @@ import { MarkdownContent } from '../components/MarkdownContent'
 import { TopicSelfAssessmentLink } from '../components/SelfAssessmentLink'
 import { IcuFundamentalsSubtopicCard } from '../components/IcuFundamentalsSubtopicCard'
 import { ShockSubtopicCard } from '../components/ShockSubtopicCard'
+import { SimulatorLabLinks } from '../components/SimulatorLabLinks'
 import { TopicContent } from '../components/TopicContent'
 import { getAirwayLessons, airwayTopicSlug } from '../data/airway-management'
 import {
@@ -15,7 +16,7 @@ import {
 import { getCurriculumLessons } from '../data/curriculum-lessons'
 import { getTopicBySlug } from '../data/content'
 import {
-  getHistoryArticlesByDate,
+  getHistoryArticlesInTeachingOrder,
   historyTopicSlug,
 } from '../data/history-of-medicine'
 import {
@@ -53,8 +54,9 @@ const collectionTopicSlugs = new Set([
   respiratoryFailureTopicSlug,
 ])
 
-export function TopicDetailPage() {
-  const { slug } = useParams<{ slug: string }>()
+export function TopicDetailPage({ slug: slugProp }: { slug?: string } = {}) {
+  const params = useParams<{ slug: string }>()
+  const slug = slugProp ?? params.slug
   const topic = slug ? getTopicBySlug(slug) : undefined
 
   if (!topic) {
@@ -68,9 +70,13 @@ export function TopicDetailPage() {
     )
   }
 
+  const isSimulators = topic.slug === 'simulators'
+
   return (
-    <article className="bg-white py-16">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <article className={isSimulators ? 'bg-white py-10' : 'bg-white py-16'}>
+      <div
+        className={`mx-auto px-4 sm:px-6 lg:px-8 ${isSimulators ? 'max-w-7xl' : 'max-w-4xl'}`}
+      >
         <Link
           to="/topics"
           className="inline-flex items-center gap-2 text-sm font-medium text-primary-600 hover:text-primary-700"
@@ -79,10 +85,20 @@ export function TopicDetailPage() {
           All topics
         </Link>
 
-        <header className="mt-8 rounded-3xl bg-gradient-to-br from-primary-25 to-violet-25 p-8 sm:p-10">
+        <header
+          className={
+            isSimulators
+              ? 'mt-6 max-w-3xl'
+              : 'mt-8 rounded-3xl bg-gradient-to-br from-primary-25 to-violet-25 p-8 sm:p-10'
+          }
+        >
           <div className="flex flex-wrap items-center gap-2">
             <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
-              {collectionTopicSlugs.has(topic.slug) ? 'Topic Collection' : 'Clinical Topic'}
+              {isSimulators
+                ? 'Simulation labs'
+                : collectionTopicSlugs.has(topic.slug)
+                  ? 'Topic Collection'
+                  : 'Clinical Topic'}
             </p>
             {(topic.underConstruction || topic.slug === pocusTopicSlug) && (
               <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-900">
@@ -90,14 +106,12 @@ export function TopicDetailPage() {
               </span>
             )}
           </div>
-          <h1 className="mt-3 text-4xl font-semibold text-gray-900">
+          <h1
+            className={`mt-3 font-semibold text-gray-900 ${isSimulators ? 'text-3xl sm:text-4xl' : 'text-4xl'}`}
+          >
             {topic.slug === fluidResuscitationTopicSlug ? 'Fluid Resuscitation' : topic.title}
           </h1>
-          <p className="mt-4 text-lg text-gray-600">
-            {topic.slug === respiratoryFailureTopicSlug
-              ? 'Hypoxemia, hypercapnia, noninvasive support, mechanical ventilation, ARDS, weaning, and rescue.'
-              : topic.description}
-          </p>
+          <p className="mt-4 text-lg text-gray-600">{topic.description}</p>
           {topic.slug === pocusTopicSlug && (
             <p className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-relaxed text-amber-950">
               This adult POCUS curriculum is live and still being expanded—lectures, images, and
@@ -106,6 +120,12 @@ export function TopicDetailPage() {
             </p>
           )}
         </header>
+
+        {isSimulators && (
+          <section className="mt-8" aria-label="Simulation labs">
+            <SimulatorLabLinks />
+          </section>
+        )}
 
         <TopicSelfAssessmentLink hubSlug={topic.slug} />
 
@@ -162,7 +182,7 @@ export function TopicDetailPage() {
         )}
 
         {topic.content.trim() !== '' && (
-          <div className="mt-10">
+          <div className={isSimulators ? 'mx-auto mt-12 max-w-3xl' : 'mt-10'}>
             <TopicContent topic={topic} />
           </div>
         )}
@@ -234,14 +254,14 @@ export function TopicDetailPage() {
           </section>
         )}
 
-        {topic.slug === historyTopicSlug && getHistoryArticlesByDate().length > 0 && (
+        {topic.slug === historyTopicSlug && getHistoryArticlesInTeachingOrder().length > 0 && (
           <section className="mt-14">
             <h2 className="text-2xl font-semibold text-gray-900">Articles</h2>
             <p className="mt-2 text-gray-600">
-              In-depth reads on the history of medicine and critical care.
+              Start with how the specialty began, then the tools you use on rounds.
             </p>
             <div className="mt-8 grid gap-6 md:grid-cols-2">
-              {getHistoryArticlesByDate().map((article) => (
+              {getHistoryArticlesInTeachingOrder().map((article) => (
                 <HistoryArticleCard key={article.slug} article={article} />
               ))}
             </div>

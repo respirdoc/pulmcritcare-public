@@ -20,6 +20,26 @@ export function getHistoryArticlesByDate(): HistoryArticle[] {
   )
 }
 
+const historyTeachingOrder = [
+  'history-of-critical-care-specialty',
+  'from-battlefields-to-bedside',
+  'history-of-hemodynamic-monitoring',
+  'evolution-of-the-flexible-bronchoscope',
+  'history-of-pulmonology-specialty',
+] as const
+
+/** Specialty origin first, then the tools, then pulmonary medicine. */
+export function getHistoryArticlesInTeachingOrder(): HistoryArticle[] {
+  const bySlug = new Map(historyArticles.map((article) => [article.slug, article]))
+  return historyTeachingOrder.map((slug) => {
+    const article = bySlug.get(slug)
+    if (!article) {
+      throw new Error(`Missing history article: ${slug}`)
+    }
+    return article
+  })
+}
+
 export const historyTopicSlug = 'history-and-medicine'
 
 export const historyArticles: HistoryArticle[] = [
@@ -27,7 +47,7 @@ export const historyArticles: HistoryArticle[] = [
     slug: 'history-of-critical-care-specialty',
     title: 'The History of Critical Care Specialty',
     description:
-      'From Florence Nightingale\u2019s wartime triage to the Copenhagen polio epidemic, SCCM, and the modern ICU — how critical care became a formal specialty.',
+      'From Florence Nightingale’s wartime triage to the Copenhagen polio epidemic and the founding of SCCM.',
     publishedAt: '2026-04-22',
     content: `Critical care medicine, often synonymous with intensive care, represents one of the most transformative developments in modern medicine. It is a multidisciplinary specialty focused on the diagnosis and management of life-threatening organ dysfunction, typically delivered in dedicated intensive care units (ICUs). Defined by the World Federation of Societies of Intensive and Critical Care Medicine as "an organized system for the provision of care to critically ill patients," it combines advanced monitoring, organ support (such as mechanical ventilation and vasopressors), and interprofessional teamwork to improve survival where once death was nearly certain.
 
@@ -140,7 +160,7 @@ All figures in this article are reproduced with attribution to the original publ
     slug: 'history-of-pulmonology-specialty',
     title: 'The History of Pulmonology Specialty',
     description:
-      'From Ibn al-Nafis and Laennec’s stethoscope to the ATS, bronchoscopy, and modern precision respiratory medicine.',
+      'From Ibn al-Nafis and Laennec’s stethoscope to the ATS and precision respiratory medicine.',
     publishedAt: '2026-05-09',
     content: `Pulmonology—also called pulmonary medicine, respiratory medicine, or chest medicine—is the medical specialty dedicated to the prevention, diagnosis, and treatment of diseases of the respiratory system, including the lungs, airways, and breathing mechanics. It encompasses conditions such as asthma, chronic obstructive pulmonary disease (COPD), pneumonia, tuberculosis (TB), lung cancer, interstitial lung diseases, pulmonary hypertension, sleep-disordered breathing, and acute respiratory failure requiring mechanical ventilation. Often intertwined with critical care, pulmonology is a subspecialty of internal medicine (or pediatrics) that emphasizes physiology, imaging, invasive procedures, and multidisciplinary care.
 
@@ -228,7 +248,7 @@ All figures in this article are reproduced with attribution to the original publ
     slug: 'evolution-of-the-flexible-bronchoscope',
     title: 'The Evolution of the Flexible Bronchoscope',
     description:
-      'From Killian’s rigid bronchoscopy to Ikeda’s fiberoptic breakthrough, biopsy tool refinement, and modern EBUS-guided sampling.',
+      'From Killian’s rigid scope to Ikeda’s flexible fiberoptic bronchoscope, modern biopsy tools, and EBUS.',
     publishedAt: '2026-05-27',
     content: `Flexible bronchoscopy has transformed pulmonary medicine, turning a once-limited, high-risk rigid procedure into a safe, versatile outpatient tool for diagnosis, staging, and therapy. Today, it enables visualization of segmental and subsegmental airways, tissue sampling from central lesions or peripheral nodules, mediastinal staging, infection detection, and interventions like stent placement—all often under conscious sedation. Its history spans rigid foundations in the late 19th century, a revolutionary flexible invention in the 1960s, and decades of biopsy tool refinement that dramatically improved diagnostic yield and safety.
 
@@ -343,7 +363,7 @@ All figures in this article are reproduced with attribution to the original publ
     slug: 'history-of-hemodynamic-monitoring',
     title: 'The History of Hemodynamic Monitoring',
     description:
-      'From Stephen Hales’ arterial pressure experiment to the Swan-Ganz catheter, evidence-based reassessment, and modern AI-powered monitoring.',
+      'From Stephen Hales’ first arterial pressure experiment to the Swan-Ganz catheter, the trials that questioned it, and AI-assisted monitoring.',
     publishedAt: '2026-06-14',
     content: `Hemodynamic monitoring—the continuous or intermittent assessment of cardiovascular performance through measurements of blood pressure (BP), cardiac output (CO), vascular resistance, preload, and tissue perfusion—lies at the heart of critical care, perioperative medicine, and heart failure management. It guides fluid resuscitation, vasoactive therapy, and mechanical support, helping clinicians prevent shock, organ failure, and death. Its evolution spans millennia of observation, centuries of experimentation, and decades of technological leaps and evidence-based reevaluation. This article traces that journey, highlighting pivotal milestones, key innovators, paradigm shifts, and future horizons.
 
@@ -447,7 +467,7 @@ All figures in this article are reproduced with attribution to the original publ
     slug: 'from-battlefields-to-bedside',
     title: 'From Battlefields, Depths, and the Cosmos to the Bedside',
     description:
-      'How capnography, pulse oximetry, ICU telemetry, mechanical ventilation, and POCUS traveled from submarines, cockpits, space, and battlefields into modern critical care.',
+      'How capnography, pulse oximetry, telemetry, mechanical ventilation, and POCUS moved from submarines, cockpits, spaceflight, and battlefields into the ICU.',
     publishedAt: '2026-07-01',
     content: `It started in the most unlikely places—places where people weren't trying to save patients at all. They were trying not to die themselves.
 

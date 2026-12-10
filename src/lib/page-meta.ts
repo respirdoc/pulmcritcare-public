@@ -30,7 +30,7 @@ export function applyPageMeta(input: {
 
   const description =
     input.description?.trim() ||
-    'PulmCritCare — pulmonary and critical care education for medical residents and new nurse practitioners.'
+    'PulmCritCare — pulmonary and critical care education for residents on their ICU rotation.'
   const image = absoluteUrl(input.image || '/logo-square.png')
   const url = input.url ? absoluteUrl(input.url) : `${SITE}${window.location.pathname}`
   const type = input.type ?? 'website'

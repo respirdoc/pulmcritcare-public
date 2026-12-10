@@ -3,8 +3,6 @@ import type { Topic } from '../data/content'
 import { getTopicBySlug } from '../data/content'
 import {
   curriculumTiers,
-  historySection,
-  historySlugs,
   indexCardDescriptions,
   indexCardTitles,
   skillsLabSection,
@@ -64,9 +62,12 @@ export function TopicsPage() {
           <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
             Topics
           </p>
-          <h1 className="mt-3 text-4xl font-semibold text-gray-900">Clinical Topic Guides</h1>
+          <h1 className="mt-3 text-4xl font-semibold text-gray-900">Clinical Topics</h1>
           <p className="mt-4 text-lg leading-relaxed text-gray-600">
-            A basics curriculum for residents and new nurse practitioners.
+            A core ICU curriculum for residents, arranged in the order you will use it. Start at
+            the top if you are new to the unit, or jump to the problem in front of you. Every
+            guide opens with a map: what it covers, when you will need it, the lessons inside, and
+            your first moves.
           </p>
         </div>
 
@@ -80,11 +81,6 @@ export function TopicsPage() {
         <section className="mt-16 rounded-3xl border border-violet-100 bg-violet-25 px-6 py-8 sm:px-8">
           <SectionIntro title={skillsLabSection.title} summary={skillsLabSection.summary} />
           <TopicGrid slugs={skillsLabSlugs} />
-        </section>
-
-        <section className="mt-10 rounded-3xl border border-gray-200 bg-white px-6 py-8 sm:px-8">
-          <SectionIntro title={historySection.title} summary={historySection.summary} />
-          <TopicGrid slugs={historySlugs} />
         </section>
       </div>
     </section>

@@ -4,8 +4,8 @@ import { Search, X } from 'lucide-react'
 import { BlogCard } from '../components/BlogCard'
 import { fetchPublishedPosts } from '../lib/blog'
 import {
+  canonicalTag,
   collectTagsFromPosts,
-  normalizeTag,
   postMatchesTopicFilter,
 } from '../lib/blog-tags'
 import type { BlogPostWithAuthor } from '../types/database'
@@ -49,10 +49,10 @@ export function BlogPage() {
           <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
             Updates
           </p>
-          <h1 className="mt-3 text-4xl font-semibold text-gray-900">Clinical Updates &amp; Blog</h1>
+          <h1 className="mt-3 text-4xl font-semibold text-gray-900">Updates</h1>
           <p className="mt-4 text-lg leading-relaxed text-gray-600">
-            Literature summaries, clinical pearls, and practice updates for pulmonary and critical
-            care clinicians.
+            New lessons, literature summaries, and site changes. Check back during your rotation —
+            content is added regularly.
           </p>
         </div>
 
@@ -88,7 +88,7 @@ export function BlogPage() {
 
             {availableTags.length > 0 && (
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-sm font-medium text-gray-600">Topics:</span>
+                <span className="text-sm font-medium text-gray-600">Filter:</span>
                 <button
                   type="button"
                   onClick={() => selectTag(null)}
@@ -101,7 +101,7 @@ export function BlogPage() {
                   All
                 </button>
                 {availableTags.map((tag) => {
-                  const isActive = selectedTag === tag || normalizeTag(selectedTag ?? '') === tag
+                  const isActive = canonicalTag(selectedTag ?? '') === tag
 
                   return (
                     <button
