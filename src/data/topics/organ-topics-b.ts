@@ -87,6 +87,8 @@ Bleeding that has to be replaced, a clot that has to be treated, and a drug that
 - A hemoglobin, a platelet count, or an INR is being treated as the whole patient.
 - Someone wants a filter instead of anticoagulation.
 - The platelet count falls on heparin and a new clot appears.
+- Platelets are low, red cells are fragmenting, and the kidney is not the main failure.
+- Trauma is bleeding and the blood bank is being called.
 - Bleeding starts during a thrombolytic.
 - A direct oral anticoagulant and a serious bleed arrive together.
 
@@ -98,6 +100,9 @@ Bleeding that has to be replaced, a clot that has to be treated, and a drug that
 | [Procedure holds](/topics/bleeding-clots-and-reversal/procedure-holds) | A neuraxial needle, or a recent stent and an elective case |
 | [Platelets and plasma](/topics/bleeding-clots-and-reversal/platelets-plasma-and-fibrinogen) | A low count and no bleeding, or bleeding with a low fibrinogen |
 | [Bleeding after a thrombolytic](/topics/bleeding-clots-and-reversal/bleeding-after-a-thrombolytic) | The headache or the bleed starts during the infusion |
+| [Thrombotic thrombocytopenic purpura](/topics/bleeding-clots-and-reversal/thrombotic-thrombocytopenic-purpura) | Fragmented red cells and a low platelet count, and the kidney is not the main failure |
+| [Heparin-induced thrombocytopenia](/topics/bleeding-clots-and-reversal/heparin-induced-thrombocytopenia) | The platelet count falls on heparin |
+| [Massive transfusion](/topics/bleeding-clots-and-reversal/massive-transfusion) | Trauma is bleeding faster than a type-and-screen |
 
 ## The first moves
 
@@ -105,7 +110,9 @@ Bleeding that has to be replaced, a clot that has to be treated, and a drug that
 | --- | --- | --- |
 | Stable, no ischemia, hemoglobin below 7 g/dL | Transfuse red cells | Red cells, below |
 | Acute coronary syndrome | AABB 2016 gives no ACS threshold. Its 8 g/dL recommendation is for preexisting cardiovascular disease | Red cells, below |
-| Hypotensive and bleeding | Hospital massive-transfusion ratio, plus calcium and temperature. Do not wait for 7 g/dL | Massive bleeding, below |
+| Hypotensive and bleeding | Activate the hospital massive-transfusion protocol. The lesson has the ABC score, the 1:1:1 comparison, and tranexamic acid | [Massive transfusion](/topics/bleeding-clots-and-reversal/massive-transfusion) |
+| Platelets falling on heparin | Stop every heparin, including flushes. A low 4Ts score does not get a HIT workup | [Heparin-induced thrombocytopenia](/topics/bleeding-clots-and-reversal/heparin-induced-thrombocytopenia) |
+| Fragmented red cells and a very low platelet count | Draw ADAMTS13 before any blood product. Start plasma exchange and corticosteroids if suspicion is high. Do not wait on the result | [Thrombotic thrombocytopenic purpura](/topics/bleeding-clots-and-reversal/thrombotic-thrombocytopenic-purpura) |
 | Serious bleeding on warfarin | Vitamin K 10 mg IV plus four-factor concentrate. The chart sets the concentrate from the INR | Warfarin and the oral anticoagulants, below |
 | Serious bleeding on dabigatran | Idarucizumab 5 g IV | Warfarin and the oral anticoagulants, below |
 | Stable confirmed clot, clearance at least 30 | Enoxaparin 1 mg/kg subcutaneously every 12 hours | [Venous thromboembolism](/topics/bleeding-clots-and-reversal/venous-thromboembolism-treatment) |
@@ -118,7 +125,7 @@ A stable patient without ischemia is transfused at a hemoglobin of 7 g/dL. AABB 
 
 ## Massive bleeding
 
-Replace red cells, plasma, and platelets together. Use the hospital ratio. Add calcium and restore temperature. Do not invent a ratio at the bedside.
+Activate the hospital protocol. An ABC score of 2 or more (penetrating mechanism, a positive FAST, systolic pressure 90 mm Hg or less, heart rate at least 120) predicted massive transfusion with 75% sensitivity and 86% specificity in the derivation cohort. PROPPR compared 1:1:1 with 1:1:2 and did not show a significant mortality difference. The protocol owns the pack contents. Tranexamic acid is 1 g over 10 minutes, then 1 g over 8 hours, and the CRASH-2 timing analysis found harm when it was given more than 3 hours after injury. Calcium is on the AKI calcium lesson. The full steps are on [Massive transfusion](/topics/bleeding-clots-and-reversal/massive-transfusion).
 
 ## Disseminated intravascular coagulation and liver failure
 
@@ -126,7 +133,11 @@ Disseminated intravascular coagulation consumes platelets and fibrinogen because
 
 ## Heparin-induced thrombocytopenia
 
-The 4Ts are thrombocytopenia, timing, thrombosis, and other causes. A score of 0 to 3 makes it unlikely. A score of 4 to 5 is intermediate. A score of 6 to 8 is high. The typical onset is day 5 to 10 of heparin. Stop every heparin, including flushes. If there is thrombosis, or the suspicion is more than low, start a non-heparin anticoagulant. The order set sets that rate.
+The 4Ts score runs from 0 to 8. Scores of 0 to 3, 4 to 5, and 6 to 8 are low, intermediate, and high. A low score has a negative predictive value of 0.998 in the Cuker meta-analysis. ASH recommends the 4Ts score rather than a gestalt, and recommends against HIT testing and empiric treatment when the score is low. Stop every heparin, including flushes, when the score is intermediate or high, and start a non-heparin anticoagulant. The order set owns that rate. Do not start warfarin until the platelet count has recovered, usually to at least 150 × 10⁹/L. The steps are on [Heparin-induced thrombocytopenia](/topics/bleeding-clots-and-reversal/heparin-induced-thrombocytopenia).
+
+## Thrombotic thrombocytopenic purpura
+
+Thrombocytopenia under 100 × 10⁹/L with microangiopathic hemolysis (schistocytes, low haptoglobin, a high lactate dehydrogenase) and a kidney that is relatively spared is the picture. Draw ADAMTS13 before plasma exchange or any blood product. If clinical suspicion is high, start plasma exchange and corticosteroids without waiting for the result. Activity under 10 IU/dL supports the diagnosis. Activity over 20 IU/dL points elsewhere. The steps are on [Thrombotic thrombocytopenic purpura](/topics/bleeding-clots-and-reversal/thrombotic-thrombocytopenic-purpura).
 
 ## Warfarin and the oral anticoagulants
 

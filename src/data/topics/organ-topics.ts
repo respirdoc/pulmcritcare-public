@@ -17,18 +17,20 @@ This is the kidney that has stopped keeping up, and the electrolyte that will hu
 | [Hypokalemia](/topics/aki-and-electrolytes/hypokalemia-and-hypomagnesemia) | The potassium will not stay up |
 | [Sodium, not seizing](/topics/aki-and-electrolytes/sodium-not-seizing) | The sodium is low and the patient is awake |
 | [Obstruction](/topics/aki-and-electrolytes/obstruction-and-the-bland-sediment) | Urine has stopped and the bladder is unchecked |
+| [Hyperkalemia](/topics/aki-and-electrolytes/hyperkalemia) | The potassium or the ECG is the threat |
 | [Renal replacement](/topics/aki-and-electrolytes/when-to-start-renal-replacement) | Someone wants dialysis for a laboratory number |
+| [Continuous renal replacement](/topics/aki-and-electrolytes/continuous-renal-replacement) | The prescription, the citrate, or the effluent dose is the question |
 | [Calcium and transfusion](/topics/aki-and-electrolytes/calcium-magnesium-and-the-transfusion) | The pressure stays down during transfusion |
 
 ## The first moves
 
 | Moment | What you do | Lesson |
 | --- | --- | --- |
-| Wide QRS | Calcium gluconate 1 g intravenously, then regular insulin 10 units intravenously, with 25 g of dextrose if the glucose is not already high | [Renal replacement](/topics/aki-and-electrolytes/when-to-start-renal-replacement) |
+| Wide QRS or other ECG change from potassium | 30 mL of 10% calcium gluconate over 10 minutes, then 10 units of soluble insulin in 25 g of glucose. The hyperkalemia lesson owns the rest | [Hyperkalemia](/topics/aki-and-electrolytes/hyperkalemia) |
 | Seizure from a low sodium | 100 mL of 3 percent saline over 10 minutes, then stop pushing. A high-risk rise is no more than 8 mEq/L in 24 hours | [Sodium, not seizing](/topics/aki-and-electrolytes/sodium-not-seizing) |
 | No urine | Empty the bladder. Stage with KDIGO before a bolus into wet lungs | [Obstruction](/topics/aki-and-electrolytes/obstruction-and-the-bland-sediment) |
 | Rising sodium | Stop unneeded saline. Replace free water. A chronic fall is no faster than 10 mEq/L in 24 hours | [Hypernatremia](/topics/aki-and-electrolytes/hypernatremia-and-free-water) |
-| Dialysis question | A refractory emergency, not the creatinine | [Renal replacement](/topics/aki-and-electrolytes/when-to-start-renal-replacement) |
+| Dialysis question | A refractory emergency, not the creatinine. The effluent dose and the citrate protocol are on the continuous-therapy lesson | [Renal replacement](/topics/aki-and-electrolytes/when-to-start-renal-replacement) |
 
 ## KDIGO stage
 
@@ -44,7 +46,7 @@ A fractional excretion of sodium under 1 percent suggests a prerenal state only 
 
 ## Hyperkalemia
 
-A wide QRS is treated with calcium gluconate 1 g intravenously (10 mL of 10 percent). Repeat it if the QRS stays wide. Calcium does not lower the potassium. Then give 10 units of regular insulin intravenously. Give 25 g of dextrose (50 mL of 50 percent dextrose) when the glucose is not already high. A binder is too slow for a widening QRS.
+Severe hyperkalemia is a potassium of at least 6.5 mmol/L. An urgent 12-lead ECG is for a potassium of at least 6.0 mmol/L. ECG changes, including a peaked T wave, get 30 mL of 10% calcium gluconate over 10 minutes. Calcium chloride, 10 mL of 10% over 5 minutes, is for resuscitation. Then 10 units of soluble insulin in 25 g of glucose. If the glucose is under 7.0 mmol/L, follow with 10% glucose at 50 mL/hour for 5 hours. Nebulized salbutamol 10 to 20 mg is an adjunct, not the only drug. The steps, the binder, and the dialysis call are on [Hyperkalemia](/topics/aki-and-electrolytes/hyperkalemia).
 
 ## Hyponatremia with seizures
 

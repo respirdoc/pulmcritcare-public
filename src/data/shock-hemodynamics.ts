@@ -125,6 +125,8 @@ Perfusion is failing. The decision is which kind of shock this is, what you do i
 | [Cardiogenic shock before mechanical support](/topics/shock-hemodynamics/cardiogenic-shock-before-mechanical-support) | The left heart is failing and a device is not here yet |
 | [Perfusion, not the blood pressure](/topics/shock-hemodynamics/perfusion-not-the-blood-pressure) | The number and the patient disagree |
 | [Anaphylaxis](/topics/shock-hemodynamics/anaphylaxis) | A trigger just caused flush, wheeze, or collapse |
+| [Clinical ECMO](/topics/shock-hemodynamics/clinical-ecmo) | The lung or the circulation has failed conventional care and an ECMO circuit is the question |
+| [Mechanical circulatory support](/topics/shock-hemodynamics/mechanical-circulatory-support) | Cardiogenic shock may need a balloon, a microaxial pump, or VA-ECMO |
 
 ## The first moves
 

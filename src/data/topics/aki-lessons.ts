@@ -439,15 +439,15 @@ export const akiLessons = [
     5,
     {
       bedside:
-        'Start renal replacement for a refractory emergency: acid you cannot ventilate away, hyperkalemia you cannot shift, volume you cannot move with diuretics, a uremic complication such as pericarditis or encephalopathy, or a selected intoxication. A creatinine number is not an indication. If the QRS is wide, give calcium gluconate 1 g intravenously before a binder, and shift with 10 units of regular insulin intravenously plus 25 g of dextrose when the glucose is not already high. Choose intermittent hemodialysis when the blood pressure can tolerate a fast shift. Choose continuous therapy when it cannot. Dialysis does not treat the cause.',
+        'Start renal replacement for a refractory emergency: acid you cannot ventilate away, hyperkalemia you cannot shift, volume you cannot move with diuretics, a uremic complication such as pericarditis or encephalopathy, or a selected intoxication. A creatinine number is not an indication. If the QRS is wide, stabilize and shift on the hyperkalemia lesson before a binder. Choose intermittent hemodialysis when the blood pressure can tolerate a fast shift. Choose continuous therapy when it cannot. Dialysis does not treat the cause.',
       rounds:
-        '“Potassium 6.9, QRS wide, no urine, lungs wet. Calcium gluconate 1 g is in. Insulin 10 units is in with dextrose. This is a dialysis indication if the ECG stays wide, because the kidney will not clear it. Continuous therapy, because the pressure falls with any shift. Not for the creatinine.”',
+        '“Potassium 6.9, QRS wide, no urine, lungs wet. Calcium and insulin are on the hyperkalemia lesson. This is a dialysis indication if the ECG stays wide, because the kidney will not clear it. Continuous therapy, because the pressure falls with any shift. Not for the creatinine.”',
       mechanism:
         'Dialysis replaces filtration for a while. It removes potassium, acid, some drugs, and volume. It does not heal tubules or open a blocked ureter. Accelerating the start in the absence of an emergency has not been shown to save lives, which is why a rising creatinine alone is a trajectory conversation. A fast treatment drops the pressure in a patient who cannot spare it. Calcium stabilizes the cardiac membrane within minutes and does not lower the potassium. Insulin shifts potassium into cells. Dextrose keeps the glucose up. A binder is too slow for a widening QRS.',
       algorithm: [
         'Name a refractory emergency or say this is a later conversation. The emergencies are acid, hyperkalemia, volume, uremia, and selected intoxications.',
         'Do not start for a creatinine alone.',
-        'If the QRS is wide, give calcium gluconate 1 g intravenously. Give 10 units of regular insulin intravenously, with 25 g of dextrose if the glucose is not already high.',
+        'If the QRS is wide, follow the hyperkalemia lesson for calcium and insulin. A binder is not the only action.',
         'Choose intermittent hemodialysis if the blood pressure tolerates a fast shift. Choose continuous therapy if it does not.',
         'Drain the bladder before you call oliguria a dialysis emergency. Say the cause. Dialysis does not treat it.',
       ],
@@ -455,7 +455,7 @@ export const akiLessons = [
         caption: 'Why the machine is being asked for',
         headers: ['Situation', 'Decision', 'Not the decision'],
         rows: [
-          ['Wide QRS from hyperkalemia', 'Calcium gluconate 1 g, then insulin 10 units, and dialysis if it will not clear', 'A binder as the only action'],
+          ['Wide QRS from hyperkalemia', 'Calcium and insulin from the hyperkalemia lesson, then dialysis if it will not clear', 'A binder as the only action'],
           ['Acid you cannot ventilate away', 'Renal replacement', 'A creatinine threshold'],
           ['Wet lungs, diuretic already failed', 'Renal replacement for volume', 'Another creatinine check'],
           ['Pressure falls with any fluid shift', 'Continuous therapy', 'The fastest intermittent run'],
@@ -469,11 +469,11 @@ export const akiLessons = [
         },
         {
           heading: 'Pathophysiology',
-          body: `Filtration removes solute and water. It does not reverse the disease that stopped the kidney. Membrane stabilization is immediate and temporary. Insulin shifts potassium and can drop the glucose, which is why 25 g of dextrose goes with 10 units when the glucose is not high.`,
+          body: `Filtration removes solute and water. It does not reverse the disease that stopped the kidney. Membrane stabilization is immediate and temporary. The hyperkalemia lesson owns the calcium and insulin doses, including the glucose that goes with the insulin.`,
         },
         {
           heading: 'First actions',
-          body: `If the QRS is wide, give calcium gluconate 1 g intravenously and 10 units of regular insulin with 25 g of dextrose when needed. Call for dialysis if the kidney will not clear a refractory emergency. Pick continuous therapy when the blood pressure will not tolerate a fast shift. Do not start for creatinine alone.`,
+          body: `If the QRS is wide, use the hyperkalemia lesson for calcium and insulin. Call for dialysis if the kidney will not clear a refractory emergency. Pick continuous therapy when the blood pressure will not tolerate a fast shift. The dose and the citrate protocol are on the continuous-therapy lesson. Do not start for creatinine alone.`,
         },
         {
           heading: 'The error',
@@ -492,24 +492,24 @@ export const akiLessons = [
         {
           prompt: 'Which patient needs renal replacement now?',
           choices: [
-            'A wide QRS from hyperkalemia that the kidney will not clear, after calcium and insulin.',
+            'A wide QRS from hyperkalemia that the kidney will not clear, after the calcium and insulin on the hyperkalemia lesson.',
             'Any doubling of creatinine with a normal ECG and controlled volume.',
             'A full bladder that has not been drained.',
             'A stable chronic creatinine with no new threat.',
           ],
           answer: 'A',
-          why: 'The emergencies are refractory acid, hyperkalemia, volume, uremic complications, and selected intoxications. Calcium gluconate 1 g and 10 units of insulin come before a binder. Creatinine alone is not an indication.',
+          why: 'The emergencies are refractory acid, hyperkalemia, volume, uremic complications, and selected intoxications. Calcium and insulin come before a binder. Creatinine alone is not an indication.',
         },
         {
           prompt: 'Potassium is 7.0 and the QRS is wide. Glucose is 110 mg/dL. The immediate drugs are:',
           choices: [
-            'Calcium gluconate 1 g intravenously, then 10 units of regular insulin with 25 g of dextrose.',
+            'The calcium and insulin doses on the hyperkalemia lesson, not a binder alone.',
             'A potassium binder alone.',
             'Insulin without glucose, because the glucose is normal.',
             'No treatment until the morning laboratory redraw.',
           ],
           answer: 'A',
-          why: 'Calcium stabilizes the membrane. Ten units of regular insulin shifts potassium. At a glucose of 110, 25 g of dextrose is given so the shift does not cause hypoglycemia.',
+          why: 'Membrane stabilization and the insulin shift are on the hyperkalemia lesson. A binder does not treat a wide QRS. A normal glucose still needs glucose with the insulin.',
         },
         {
           prompt: 'Blood pressure falls whenever fluid is removed. Which modality fits?',
@@ -525,7 +525,7 @@ export const akiLessons = [
       ],
       pearls: [
         'Say the indication in one line before you ask for a machine.',
-        'Calcium gluconate 1 g is for the wide QRS. It does not lower the potassium.',
+        'The hyperkalemia lesson owns the calcium and insulin doses. Calcium does not lower the potassium.',
         'Drain the bladder before you call oliguria a dialysis emergency.',
       ],
       pitfalls: [
@@ -536,6 +536,8 @@ export const akiLessons = [
       related: [
         { href: '/topics/aki-and-electrolytes', label: 'AKI and Electrolytes' },
         { href: '/topics/icu-procedures/dialysis-catheter', label: 'Dialysis catheter' },
+        { href: '/topics/aki-and-electrolytes/hyperkalemia', label: 'Hyperkalemia' },
+        { href: '/topics/aki-and-electrolytes/continuous-renal-replacement', label: 'Continuous renal replacement' },
         { href: '/topics/aki-and-electrolytes/obstruction-and-the-bland-sediment', label: 'Obstruction' },
       ],
     },
@@ -644,6 +646,221 @@ export const akiLessons = [
         { href: '/topics/aki-and-electrolytes', label: 'AKI and Electrolytes' },
         { href: '/topics/bleeding-clots-and-reversal', label: 'Bleeding and Clots' },
         { href: '/topics/aki-and-electrolytes/hypokalemia-and-hypomagnesemia', label: 'Hypokalemia' },
+      ],
+    },
+  ),
+  teachingLesson(
+    'hyperkalemia',
+    'Hyperkalemia',
+    'A high potassium that can stop the heart. Stabilize the membrane, shift the potassium, then remove it.',
+    7,
+    {
+      bedside:
+        'Severe hyperkalemia is a potassium of at least 6.5 mmol/L. Mild is 5.5 to 5.9. Moderate is 6.0 to 6.4. Get a 12-lead ECG at 6.0 or above. ECG changes, including a peaked T wave alone, get intravenous calcium. Then shift with insulin and glucose. Nebulized salbutamol is an adjunct, never the only drug. A binder and dialysis remove potassium. They do not replace the first two steps when the ECG has changed.',
+      rounds:
+        '“Potassium 6.8, peaked T waves, glucose 6.2. Thirty milliliters of 10% calcium gluconate over 10 minutes. Then 10 units of soluble insulin in 25 g of glucose. Glucose was under 7, so 10% glucose at 50 mL per hour for 5 hours follows. Salbutamol 10 mg because of known coronary disease, with the insulin, not instead of it. Recheck the potassium. If the ECG stays changed or the potassium will not fall, nephrology for dialysis.”',
+      mechanism:
+        'Potassium narrows the gap between the resting membrane and the threshold, so conduction slows. The usual sequence is peaked T waves, a longer PR interval, smaller P waves, a widening QRS, a sine wave, then ventricular fibrillation or asystole. A normal ECG does not prove the potassium is safe, and a peaked T wave is present in only about a third of moderate or severe cases. Calcium antagonizes that membrane effect and does not lower the potassium. Insulin and a beta-agonist drive potassium into cells. The kidney, the gut, and dialysis are what remove it. A fist, a small needle, or a hemolyzed tube can raise the reported value without raising the patient’s potassium.',
+      algorithm: [
+        'Send a potassium. In an emergency, use a blood gas while the laboratory sample is running. If pseudohyperkalemia is suspected, send paired lithium-heparin and clotted samples from a large vein, drawn gently.',
+        'At 6.0 mmol/L or above, record a 12-lead ECG. At 6.5 or above, or if the ECG has changed, or if the patient is unwell at 6.0 to 6.4, keep a continuous ECG.',
+        'If the ECG has changed, including an isolated peaked T wave, give 30 mL of 10% calcium gluconate over 10 minutes. In cardiac arrest or peri-arrest, give 10 mL of 10% calcium chloride over 5 minutes. Repeat calcium if the ECG changes persist after 5 minutes or come back. Do not give calcium for a normal ECG.',
+        'For potassium at least 6.5, give 10 units of soluble insulin in 25 g of glucose by intravenous infusion. The same infusion is a suggestion for 6.0 to 6.4. If the glucose before treatment is under 7.0 mmol/L, follow with 10% glucose at 50 mL per hour for 5 hours. Check glucose at 0, 30, 60, 90, 120, 180, 240, 300, and 360 minutes. The local protocol owns the pump if its insulin-glucose schedule differs.',
+        'Add nebulized salbutamol 10 to 20 mg. Use 10 mg when there is ischemic heart disease. Do not use salbutamol alone. Do not use intravenous bicarbonate as routine treatment. Remove potassium with sodium zirconium cyclosilicate when the potassium is at least 6.5, 10 g three times daily for up to 72 hours, and call for dialysis if the ECG stays changed or the potassium stays above 6.',
+      ],
+      table: {
+        caption: 'The five steps, in order',
+        headers: ['Step', 'What you give', 'What it does not do'],
+        rows: [
+          ['Protect the heart', '30 mL of 10% calcium gluconate over 10 minutes if the ECG has changed', 'It does not lower the potassium'],
+          ['Shift', '10 units of soluble insulin in 25 g of glucose', 'It is not a binder, and it can cause hypoglycemia'],
+          ['Shift, adjunct', 'Nebulized salbutamol 10 to 20 mg', 'It is not monotherapy'],
+          ['Remove', 'Sodium zirconium cyclosilicate 10 g three times daily for up to 72 hours when potassium is at least 6.5', 'It does not replace calcium and insulin when the ECG has changed'],
+          ['Remove, if medical treatment fails', 'Dialysis', 'A creatinine number is not the indication'],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'The defining finding is a potassium at or above 5.5 mmol/L that is not a known chronic value, or ECG changes of hyperkalemia before the laboratory returns. Severe disease is at least 6.5 mmol/L. Risk rises from there, and a high value that sits untreated can move from peaked T waves to fibrillation or asystole. Causes include kidney failure, potassium-sparing drugs, and a shift out of cells. The KDIGO controversies conference suggests sending an outpatient with a potassium above 6.0 mmol/L, or any new ECG change, to a place that can monitor the heart.',
+        },
+        {
+          heading: 'First actions',
+          body: 'ECG, then calcium if it has changed, then insulin with glucose, then salbutamol as an adjunct. The UK Kidney Association recommends the 30 mL gluconate dose and the 10-unit insulin dose. It recommends against salbutamol alone in severe hyperkalemia, and it suggests against routine intravenous bicarbonate. Sodium zirconium cyclosilicate is recommended for emergency severe hyperkalemia. Calcium resonium is no longer routine acute treatment. A loop diuretic can be considered if the patient is making urine and is not severely volume-depleted. The KDIGO conference says evidence that binders or loop diuretics work in the acute hour is lacking, so they do not replace calcium and insulin.',
+        },
+        {
+          heading: 'The error',
+          body: 'Insulin without a plan for hypoglycemia. A glucose under 7.0 mmol/L before treatment needs the 5-hour 10% glucose infusion, and the glucose is checked for 6 hours. Treating a hemolyzed or fist-clenched sample as if it were the patient. Waiting on a binder while the QRS is wide. Salbutamol as the only drug. Calcium for a normal ECG. Delaying dialysis when the potassium stays above 6 mmol/L or the ECG does not respond.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call a nephrologist or the critical care clinician who starts renal replacement when the potassium stays above 6 mmol/L or the ECG does not respond, because the decision to dialyze is theirs.',
+        },
+        {
+          heading: 'Source',
+          body: 'Alfonzo A, et al. UK Kidney Association clinical practice guideline: management of hyperkalaemia in adults. October 2023. Clase CM, Carrero JJ, Ellison DH, et al. Potassium homeostasis and management of dyskalemia in kidney diseases: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference. Kidney International. 2020;97:42–61. doi: [10.1016/j.kint.2019.09.018](https://doi.org/10.1016/j.kint.2019.09.018).',
+        },
+      ],
+      caseStem:
+        'A patient with acute kidney injury has a potassium of 6.7 mmol/L. The 12-lead ECG shows peaked T waves and a wider QRS. Glucose is 5.8 mmol/L. Someone orders sodium zirconium cyclosilicate and a repeat laboratory test in the morning, and holds the insulin because the glucose is not high.',
+      caseMove:
+        'Give 30 mL of 10% calcium gluconate over 10 minutes. Give 10 units of soluble insulin in 25 g of glucose. Because the glucose is under 7.0 mmol/L, start 10% glucose at 50 mL per hour for 5 hours and check the glucose on the schedule. Salbutamol can be added. The binder does not replace those steps. If the ECG stays changed, call for dialysis.',
+      questions: [
+        {
+          prompt: 'Peaked T waves and a potassium of 6.7 mmol/L. What calcium do you give if this is not a cardiac arrest?',
+          choices: [
+            '30 mL of 10% calcium gluconate over 10 minutes.',
+            'No calcium, because a peaked T wave alone does not count.',
+            '10 mL of 10% calcium chloride through a small peripheral vein as the default.',
+            'Calcium only after the potassium has been lowered by a binder.',
+          ],
+          answer: 'A',
+          why: 'The UK Kidney Association recommends 30 mL of 10% calcium gluconate over 10 minutes for ECG changes, including an isolated peaked T wave. Calcium chloride is for resuscitation. Grade 1C for the dose and the choice of salt.',
+        },
+        {
+          prompt: 'Glucose is 5.8 mmol/L before 10 units of insulin in 25 g of glucose. What follows?',
+          choices: [
+            '10% glucose at 50 mL per hour for 5 hours, and glucose checks through 6 hours.',
+            'No further glucose, because 25 g was already given.',
+            'Stop the insulin because the glucose is under 7.',
+            'A single glucose check the next morning.',
+          ],
+          answer: 'A',
+          why: 'If the pre-treatment glucose is under 7.0 mmol/L, the UK Kidney Association recommends 10% glucose at 50 mL per hour for 5 hours after the insulin-glucose infusion. Glucose is checked at set times through 360 minutes. The follow-on infusion is grade 2B. The check schedule is grade 1C.',
+        },
+        {
+          prompt: 'The potassium is 6.9 on a hemolyzed sample and the ECG is normal. What is the next laboratory step if pseudohyperkalemia is suspected?',
+          choices: [
+            'Paired lithium-heparin and clotted samples from a large vein, drawn gently.',
+            'Treat with calcium because every potassium over 6.5 needs it.',
+            'Nebulized salbutamol alone.',
+            'Ignore a repeat and start dialysis for the hemolyzed value.',
+          ],
+          answer: 'A',
+          why: 'The UK Kidney Association recommends paired samples when pseudohyperkalemia is suspected, grade 1A. Calcium is for ECG changes, not for a normal ECG. The KDIGO conference also says to repeat the potassium to rule out pseudohyperkalemia.',
+        },
+      ],
+      pearls: [
+        'Calcium for ECG changes. Insulin with glucose to shift. A binder or dialysis to remove.',
+        'Salbutamol 10 to 20 mg is an adjunct. Use 10 mg if there is ischemic heart disease. Never alone in severe hyperkalemia.',
+        'A potassium that stays above 6 mmol/L, or an ECG that does not respond, is a dialysis call.',
+      ],
+      pitfalls: [
+        'Hypoglycemia after insulin because the 5-hour glucose infusion was skipped.',
+        'Treating a hemolyzed sample, or delaying dialysis while the ECG is still changing.',
+        'Salbutamol or a binder as the only treatment of severe hyperkalemia.',
+      ],
+      related: [
+        { href: '/topics/aki-and-electrolytes/when-to-start-renal-replacement', label: 'Renal replacement' },
+        { href: '/topics/aki-and-electrolytes/continuous-renal-replacement', label: 'Continuous renal replacement' },
+        { href: '/topics/aki-and-electrolytes', label: 'AKI and Electrolytes' },
+      ],
+    },
+  ),
+  teachingLesson(
+    'continuous-renal-replacement',
+    'Continuous renal replacement',
+    'The effluent dose, the fluid you remove, and citrate versus heparin. Early starts have not lowered mortality.',
+    8,
+    {
+      bedside:
+        'Continuous therapy is for the patient who cannot tolerate a fast shift. Deliver an effluent of 20 to 25 mL/kg per hour. That usually means prescribing more, because clotting and interruptions cut what arrives. Regional citrate is the first anticoagulant when it is not contraindicated. Heparin is the alternative. The citrate protocol owns the infusion rate. Do not start the machine early just because the creatinine rose.',
+      rounds:
+        '“Stage 3 acute kidney injury, on a ventilator and norepinephrine, potassium controlled, no pulmonary edema. This is not an early-start indication. If we start because the pressure will not tolerate intermittent dialysis, I want a delivered effluent of 20 to 25 mL/kg per hour. Citrate if there is no shock-related contraindication and no severe liver failure, and the unit has a citrate protocol. Total calcium over ionized calcium if I am worried about accumulation. Pharmacy owns the drug doses.”',
+      mechanism:
+        'Continuous venovenous hemofiltration clears by replacement fluid. Hemodialysis clears by dialysate. Hemodiafiltration uses both. The effluent is the fluid that leaves across the membrane. KDIGO doses that effluent, not a creatinine. Predilution, clotting, and time off the machine make the delivered dose smaller than the prescription. Citrate binds calcium in the circuit so the filter does not clot, then the liver turns citrate into bicarbonate. When the liver cannot keep up, citrate accumulates and the ratio of total calcium to ionized calcium rises. Heparin anticoagulates the patient as well as the circuit.',
+      algorithm: [
+        'Start for a refractory emergency, or after the standard wait described in the timing trials. Do not start within 12 hours of meeting severe-injury criteria merely to be early.',
+        'Choose a continuous mode when the blood pressure will not tolerate intermittent dialysis. Name hemofiltration, hemodialysis, or hemodiafiltration. The prescription includes the fluid-removal goal. The nephrology protocol owns the hourly removal rate.',
+        'Deliver 20 to 25 mL/kg per hour of effluent. Prescribe higher than that target, and check what was actually delivered. A higher dose did not lower mortality in the RENAL or ATN trials.',
+        'Use regional citrate rather than heparin when citrate is not contraindicated and the unit has a protocol. KDIGO’s rationale limits that practice to patients without shock or severe liver failure. If citrate is contraindicated, use unfractionated or low-molecular-weight heparin.',
+        'If citrate may be accumulating, check the ratio of total calcium to ionized calcium. KDIGO cites an optimal cutoff of 2.1. A clotted filter cuts the delivered dose. Call to replace it. Recheck phosphate and potassium. Ask pharmacy to dose drugs to the effluent.',
+      ],
+      table: {
+        caption: 'What the dose trials compared',
+        headers: ['Trial', 'Comparison', 'Death'],
+        rows: [
+          ['RENAL, 90 days', 'Postdilution hemodiafiltration at 40 versus 25 mL/kg per hour', '44.7% in each group. Odds ratio 1.00. P=0.99'],
+          ['ATN, 60 days', 'Intensive support, including hemodiafiltration at 35 mL/kg per hour, versus less intensive, including 20 mL/kg per hour', '53.6% versus 51.5%. Odds ratio 1.09. P=0.47'],
+          ['STARRT-AKI, 90 days', 'Start within 12 hours versus a standard strategy', '43.9% versus 43.7%. Relative risk 1.00. P=0.92'],
+          ['AKIKI, 60 days', 'Immediate start versus a delayed strategy in ventilated or vasopressor-treated stage 3 injury without a life-threatening complication', '48.5% versus 49.7%. P=0.79'],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'The defining finding for an urgent start is still a refractory emergency: acid, potassium, volume, a uremic complication, or a selected intoxication. STARRT-AKI enrolled severe acute kidney injury and discouraged renal replacement in the standard arm unless a conventional indication appeared or the injury lasted more than 72 hours. AKIKI enrolled KDIGO stage 3 injury plus ventilation or catecholamines, and delayed therapy until severe hyperkalemia, metabolic acidosis, pulmonary edema, a blood urea nitrogen above 112 mg/dL, or oliguria for more than 72 hours. A creatinine rise alone is not the finding.',
+        },
+        {
+          heading: 'First actions',
+          body: 'Say why the machine is starting. If the reason is timing rather than an emergency, the trials do not show a mortality benefit for starting early, and STARRT-AKI found more ongoing dependence among survivors (10.4% versus 6.0%) and more adverse events (23.0% versus 16.5%) with the accelerated strategy. AKIKI found more catheter bloodstream infections with the early strategy (10% versus 5%), and 49% of the delayed group never received therapy. Once continuous therapy is chosen, set the effluent so that 20 to 25 mL/kg per hour is delivered. RENAL compared 40 with 25 mL/kg per hour of postdilution hemodiafiltration and found the same 90-day mortality, with more hypophosphatemia at the higher dose (65% versus 54%). ATN’s less-intensive continuous dose was 20 mL/kg per hour. Prescribe above the delivered target because clotting and downtime steal dose. Choose citrate when the protocol exists and citrate is not contraindicated. Heparin is the alternative.',
+        },
+        {
+          heading: 'The error',
+          body: 'Starting overnight for a creatinine while potassium, acid, and volume are controlled. Prescribing 20 mL/kg per hour and assuming that number was delivered after hours off the filter. Running citrate in severe liver failure or without a protocol. Missing citrate accumulation because only the ionized calcium was checked. Forgetting phosphate. Leaving antibiotic doses unchanged while the effluent is high.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call the nephrologist or the critical care clinician who prescribes renal replacement, because the modality, the citrate protocol, and the timing are theirs.',
+        },
+        {
+          heading: 'Source',
+          body: 'Kidney Disease: Improving Global Outcomes. KDIGO clinical practice guideline for acute kidney injury. Kidney International Supplements. 2012;2. Recommendations 5.3.2.2 (2B), 5.3.2.3 (2C), 5.8.3 (1A), and 5.8.4 (1A). STARRT-AKI Investigators. Timing of initiation of renal-replacement therapy in acute kidney injury. New England Journal of Medicine. 2020. doi: [10.1056/NEJMoa2000741](https://doi.org/10.1056/NEJMoa2000741). Gaudry S, et al. Initiation strategies for renal-replacement therapy in the intensive care unit. New England Journal of Medicine. 2016. doi: [10.1056/NEJMoa1603017](https://doi.org/10.1056/NEJMoa1603017). RENAL Replacement Therapy Study Investigators. Intensity of continuous renal-replacement therapy in critically ill patients. New England Journal of Medicine. 2009;361:1627–1638. doi: [10.1056/NEJMoa0902413](https://doi.org/10.1056/NEJMoa0902413). VA/NIH Acute Renal Failure Trial Network. Intensity of renal support in critically ill patients with acute kidney injury. New England Journal of Medicine. 2008. doi: [10.1056/NEJMoa0802639](https://doi.org/10.1056/NEJMoa0802639).',
+        },
+      ],
+      caseStem:
+        'A patient on norepinephrine has a creatinine that has tripled, urine output under 0.3 mL/kg per hour for a day, potassium 4.9, pH 7.32, and clear lungs. Someone orders continuous therapy now at a prescribed effluent of 20 mL/kg per hour with heparin, and leaves the antibiotic doses unchanged. There is no citrate protocol in the unit.',
+      caseMove:
+        'This is severe injury without a life-threatening renal complication. The timing trials do not show a mortality benefit for starting now. If therapy does start because of the trajectory, prescribe enough effluent that 20 to 25 mL/kg per hour is delivered, and expect clotting to cut that number. Heparin is acceptable here because the unit has no citrate protocol. Ask pharmacy to review drug doses. Check phosphate.',
+      questions: [
+        {
+          prompt: 'What effluent dose does KDIGO say to deliver for continuous therapy in acute kidney injury?',
+          choices: [
+            '20 to 25 mL/kg per hour delivered, which usually means prescribing more than that.',
+            '40 mL/kg per hour, because the higher RENAL dose lowered mortality.',
+            'Whatever volume was written, even if the filter was off for hours.',
+            'A Kt/V of 3.9 per week is the continuous-therapy target.',
+          ],
+          answer: 'A',
+          why: 'Recommendation 5.8.4 is grade 1A: deliver 20 to 25 mL/kg per hour. The same statement says this usually requires a higher prescription. The Kt/V of 3.9 per week is the intermittent target, recommendation 5.8.3, also 1A. RENAL did not lower mortality at 40 versus 25 mL/kg per hour.',
+        },
+        {
+          prompt: 'Severe acute kidney injury, no conventional emergency, and a proposal to start within 12 hours. What did STARRT-AKI show at 90 days?',
+          choices: [
+            'Death in 43.9% with the accelerated strategy versus 43.7% with the standard strategy. The difference was not significant.',
+            'A clear mortality benefit for starting within 12 hours.',
+            'Fewer adverse events with the accelerated strategy.',
+            'Every patient in the standard arm received renal replacement.',
+          ],
+          answer: 'A',
+          why: 'Relative risk 1.00, 95% confidence interval 0.93 to 1.09, P=0.92. Adverse events were more common with the accelerated strategy, 23.0% versus 16.5%. Renal replacement was performed in 61.8% of the standard group.',
+        },
+        {
+          prompt: 'Which anticoagulant does KDIGO suggest first for continuous therapy, and what ratio warns of citrate accumulation?',
+          choices: [
+            'Regional citrate rather than heparin when citrate is not contraindicated. A total-to-ionized calcium ratio, with a cited cutoff of 2.1.',
+            'Heparin for every patient, including those who can receive citrate.',
+            'Citrate in severe liver failure because the protocol is optional.',
+            'No anticoagulant, and no calcium checks.',
+          ],
+          answer: 'A',
+          why: 'Recommendation 5.3.2.2 is grade 2B. If citrate is contraindicated, recommendation 5.3.2.3 suggests unfractionated or low-molecular-weight heparin, grade 2C. The rationale says citrate is for patients without shock or severe liver failure, in a center with a protocol, and cites a total-to-ionized calcium cutoff of 2.1.',
+        },
+      ],
+      pearls: [
+        'Deliver 20 to 25 mL/kg per hour. Check the delivered dose, not only the prescription.',
+        'Citrate first when it is allowed and a protocol exists. Heparin when citrate is contraindicated.',
+        'Early start did not lower death in STARRT-AKI or AKIKI.',
+      ],
+      pitfalls: [
+        'A clotted filter and a prescription that was never delivered.',
+        'Citrate accumulation missed because ionized calcium was the only calcium checked.',
+        'Drug doses left unchanged, and phosphate left unchecked, at a high effluent.',
+      ],
+      related: [
+        { href: '/topics/aki-and-electrolytes/when-to-start-renal-replacement', label: 'When to start renal replacement' },
+        { href: '/topics/aki-and-electrolytes/hyperkalemia', label: 'Hyperkalemia' },
+        { href: '/topics/icu-procedures/dialysis-catheter', label: 'Dialysis catheter' },
       ],
     },
   ),

@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
 import { MarkdownContent } from '../components/MarkdownContent'
-import { SelfAssessmentLink, TopicSelfAssessmentLink } from '../components/SelfAssessmentLink'
+import { SelfAssessmentLink } from '../components/SelfAssessmentLink'
 import { YouTubeEmbed } from '../components/YouTubeEmbed'
 import { getTopicBySlug } from '../data/content'
 import {
@@ -10,6 +10,7 @@ import {
   pocusTopicSlug,
 } from '../data/pocus'
 import { getQuestionsForPocusSubtopic } from '../data/pocus-questions'
+import { topicQuestionCount } from '../data/topic-question-groups'
 
 export function PocusSubtopicPage() {
   const { subtopicSlug } = useParams<{ subtopicSlug: string }>()
@@ -17,7 +18,8 @@ export function PocusSubtopicPage() {
   const topic = getTopicBySlug(pocusTopicSlug)
   const module = subtopic ? getPocusModuleById(subtopic.module) : undefined
   const questions = subtopic ? getQuestionsForPocusSubtopic(subtopic.slug) : []
-  const hasQuestions = questions.length > 0
+  const teachingCount = subtopic ? topicQuestionCount(pocusTopicSlug, subtopic.slug) : 0
+  const hasQuestions = questions.length > 0 && teachingCount === 0
   const videos = subtopic?.videos ?? []
 
   if (!subtopic) {
@@ -79,8 +81,6 @@ export function PocusSubtopicPage() {
           />
         )}
 
-        <TopicSelfAssessmentLink hubSlug={pocusTopicSlug} groupId={subtopic.slug} />
-
         {videos.length > 0 && (
           <section className="mt-10" aria-label="Educational videos">
             <h2 className="text-2xl font-semibold text-gray-900">Videos</h2>
@@ -101,7 +101,7 @@ export function PocusSubtopicPage() {
         )}
 
         <div className="mt-10">
-          <MarkdownContent content={subtopic.content} omitSelfAssessment />
+          <MarkdownContent content={subtopic.content} omitSelfAssessment={teachingCount === 0} />
         </div>
 
         {subtopic.textbookReferences && (

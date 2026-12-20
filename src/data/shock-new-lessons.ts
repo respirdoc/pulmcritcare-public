@@ -429,4 +429,242 @@ export const shockNewLessons = [
       ],
     },
   ),
+  teachingLesson(
+    'clinical-ecmo',
+    'Clinical ECMO',
+    'VV when the lung has failed conventional care. VA when the circulation has failed. The ECMO team owns the cannulas and the heparin target.',
+    9,
+    {
+      bedside:
+        'Venovenous ECMO oxygenates blood and removes carbon dioxide when the lung cannot, and the heart still circulates that blood. Venoarterial ECMO takes over circulation when the heart cannot. Sweep gas clears carbon dioxide. Pump flow is the blood flow. The ECMO protocol owns the later rates.',
+      rounds:
+        '“PaO2/FiO2 is still under 80 after lung-protective ventilation and a prone trial. I am calling the ECMO team for venovenous support, not raising the tidal volume. If this were femoral venoarterial support, I would read the right radial gas for Harlequin physiology. The heparin target is the ECMO protocol, not a number I invent.”',
+      mechanism:
+        'A circuit is drainage cannula, pump, membrane lung, and return cannula. Sweep gas flow across the membrane removes carbon dioxide. Pump flow is how much blood is oxygenated. In venovenous support the oxygenated blood returns to the right heart and mixes with venous blood the circuit did not capture, so arterial saturation is usually less than 100%. In peripheral venoarterial support, femoral arterial return raises left-ventricular afterload. A recovering left ventricle that ejects through failed lungs can send hypoxemic blood to the coronary arteries, the right arm, and the brain while the lower body is oxygenated by the circuit.',
+      algorithm: [
+        'For hypoxemic respiratory failure, use lung-protective ventilation first. If prone positioning is not contraindicated, try it before ECMO. ELSO lists venovenous ECMO for PaO2/FiO2 under 80 mm Hg after that care, for pH under 7.25 with a respiratory rate of 35 and a plateau pressure of 30 cm of water or less, or as a bridge to lung transplant.',
+        'EOLIA enrolled very severe ARDS with one of three findings: PaO2/FiO2 under 50 mm Hg for more than 3 hours, PaO2/FiO2 under 80 mm Hg for more than 6 hours, or pH under 7.25 with PaCO2 at least 60 mm Hg for more than 6 hours. Immediate venovenous ECMO was compared with conventional ventilation that allowed rescue ECMO.',
+        'On the circuit, ELSO says it is reasonable to start sweep at 2 L/min and blood flow at 2 L/min, then titrate so PaCO2 and pH change slowly. A rapid fall in carbon dioxide is associated with neurologic injury. The ECMO protocol owns the later sweep and flow.',
+        'Anticoagulation prevents circuit clot in most patients, and bleeding is the common harm. ELSO lists suggested anti-Xa goal ranges of 0.3 to 0.5, 0.4 to 0.6, and 0.5 to 0.7 units/ml. The center’s protocol chooses the range and the heparin rate. An aPTT of 1.5 to 2.5 times baseline comes from a 1972 study that was not done in ECMO patients and was not validated for ECMO.',
+        'On femoral venoarterial ECMO, read a right radial arterial gas and a right-hand saturation. Pulmonary edema, a pulse pressure under 5 to 10 mm Hg, left-ventricular smoke, or a closed aortic valve with a distended left ventricle is left-ventricular distension. Call the ECMO team to unload it.',
+      ],
+      table: {
+        caption: 'What the two modes are for',
+        headers: ['Mode', 'Who gets it', 'The finding that defines it'],
+        rows: [
+          [
+            'Venovenous',
+            'Severe reversible respiratory failure after optimal care, including prone positioning when it is not contraindicated',
+            'PaO2/FiO2 under 80 mm Hg, or pH under 7.25 despite a rate of 35 and a plateau of 30 cm of water or less',
+          ],
+          [
+            'Venoarterial',
+            'Cardiogenic shock unresponsive to optimal treatment, including severe biventricular failure or malignant arrhythmia',
+            'The ELSO interim guideline characterizes it as systolic pressure under 90 mm Hg, urine output under 30 mL/hour, lactate over 2, SvO2 under 60%, and an altered conscious state for 6 hours, unresponsive to optimal treatment',
+          ],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'Venovenous support is for severe acute reversible respiratory failure that has not responded to optimal medical care. ELSO’s only absolute contraindication is anticipated nonrecovery with no plan for a viable decannulation. Relative contraindications include central nervous system hemorrhage, systemic bleeding, a contraindication to anticoagulation, and more than 7 days of ventilation with plateau pressure over 30 cm of water and FiO2 over 90%. Venoarterial support is a bridge to recovery, transplant, a durable device, or withdrawal. Common situations in the ELSO interim guideline include myocardial infarction, fulminant myocarditis, cardiotoxic drugs, hypothermia with refractory instability, massive pulmonary embolism, and postsurgical shock. Severe aortic regurgitation is listed among the situations where recovery or a durable device is unlikely to be the plan.',
+        },
+        {
+          heading: 'First actions',
+          body: 'Do not call for venovenous ECMO instead of a correct tidal volume. The respiratory-failure lessons own 6 ml/kg predicted body weight and the plateau limit. Prone positioning comes before ECMO when it is not contraindicated, because ELSO lists that trial inside the hypoxemic indication. Then call the ECMO team. EOLIA did not show a significant drop in 60-day mortality with immediate venovenous ECMO: 44 of 124 patients (35%) died, versus 57 of 125 (46%) with conventional care that allowed rescue ECMO (relative risk 0.76; 95% confidence interval 0.55 to 1.04; P=0.09). Thirty-five of 125 control patients (28%) crossed over, a mean of 6.5 days later, and 20 of those 35 (57%) died. Bleeding that led to transfusion was more common with ECMO (46% versus 28%). On venoarterial support, sample the right arm. If ventilation does not fix upper-body hypoxemia, the team may add a venous return cannula. The [ECMO simulator](/topics/simulators/ecmo) is where sweep, blood flow, and VV versus VA are on a console.',
+        },
+        {
+          heading: 'The error',
+          body: 'A larger tidal volume instead of a prone trial and an ECMO call. A heparin rate that is not the ECMO protocol. Ignoring a low right-radial PaO2 on femoral venoarterial support while the feet look well oxygenated. Leaving a closed aortic valve and a distended left ventricle because the arterial pressure from the circuit looks acceptable. Dropping carbon dioxide in one step at initiation.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call the ECMO team for cannulation, the circuit, unloading, and the anticoagulation target, because those decisions are theirs and bleeding and vascular injury are the harms.',
+        },
+        {
+          heading: 'Weaning',
+          body: 'ELSO’s venovenous weaning trial, for an intubated patient, waits until FiO2 is consistently 60% or less, PEEP is 10 cm of water or less, PaO2 is at least 70 mm Hg, tidal volume is 6 ml/kg predicted body weight or less, plateau pressure is 28 cm of water or less, and the respiratory rate is 28 or less, with an acceptable pH and PaCO2. Oxygenation can be tested by lowering ECMO flow to 1 to 1.5 L/min, or by weaning the oxygen in the sweep. Ventilation is tested with sweep under 2 L/min. The venoarterial figure uses low-dose inotrope or vasopressor, ejection fraction over 30%, and mean arterial pressure over 60 mm Hg at a flow of 1 to 1.5 L/min for hours before a weaning trial. A successful trial on that figure is mean arterial pressure over 60 mm Hg, cardiac index over 2.2, and central venous pressure under 18. The protocol owns the exact inotrope rate.',
+        },
+        {
+          heading: 'Source',
+          body: 'Tonna JE, Abrams D, Brodie D, et al. Management of adult patients supported with venovenous extracorporeal membrane oxygenation: guideline from the Extracorporeal Life Support Organization. ASAIO Journal. 2021. Lorusso R, Shekar K, MacLaren G, et al. ELSO interim guidelines for venoarterial extracorporeal membrane oxygenation in adult cardiac patients. ASAIO Journal. 2021. McMichael ABV, Ryerson LM, Ratano D, Fan E, Faraoni D, Annich GM. 2021 ELSO adult and pediatric anticoagulation guidelines. ASAIO Journal. 2022;68:303-310. Combes A, et al. Extracorporeal membrane oxygenation for severe acute respiratory distress syndrome. New England Journal of Medicine. 2018. doi: [10.1056/NEJMoa1800385](https://doi.org/10.1056/NEJMoa1800385).',
+        },
+      ],
+      caseStem:
+        'A patient with ARDS has PaO2/FiO2 70 after 6 ml/kg and a plateau under 30. He has not been proned. Someone asks for venovenous ECMO now and a tidal volume of 8 ml/kg. A second patient is on femoral venoarterial ECMO. The feet are pink. The right hand is duskier than the left.',
+      caseMove:
+        'Prone the first patient if nothing contraindicates it, and do not raise the tidal volume. Call for ECMO if he still meets the ELSO hypoxemic indication after that. On the second patient, send a right radial blood gas. Upper-body hypoxemia with a recovering left ventricle and failed lungs is Harlequin physiology. The ECMO team decides on ventilation, flow, or an added venous return cannula, and on whether the left ventricle needs unloading.',
+      questions: [
+        {
+          prompt: 'Which finding matches the ELSO hypoxemic indication for venovenous ECMO?',
+          choices: [
+            'PaO2/FiO2 under 80 mm Hg after optimal care, including a prone trial when prone positioning is not contraindicated.',
+            'Any patient with a cough and a normal PaO2/FiO2.',
+            'A plateau pressure of 18 cm of water on room air.',
+            'A request for ECMO before the tidal volume is set.',
+          ],
+          answer: 'A',
+          why: 'ELSO lists PaO2/FiO2 under 80 mm Hg after optimal medical management, and the hypoxemic line includes a prone trial when it is not contraindicated. Tonna and colleagues, ASAIO Journal, 2021.',
+        },
+        {
+          prompt: 'Femoral venoarterial ECMO. The right hand is darker than the feet. What do you check, and what is the problem?',
+          choices: [
+            'A right radial blood gas. Recovering left-ventricular ejection through failed lungs can leave the upper body hypoxemic.',
+            'Only a left-foot saturation, because the circuit oxygenates the whole body equally.',
+            'Stop heparin without a protocol.',
+            'Raise the tidal volume to 12 ml/kg.',
+          ],
+          answer: 'A',
+          why: 'ELSO says the coronaries, right arm, and brain can receive hypoxemic blood in that pattern, and the right arm is where the gas is sampled. Lorusso and colleagues, ASAIO Journal, 2021.',
+        },
+        {
+          prompt: 'What did EOLIA show for 60-day mortality?',
+          choices: [
+            '35% with immediate venovenous ECMO versus 46% with conventional care that allowed rescue ECMO. The difference was not significant (P=0.09).',
+            'A significant halving of 60-day mortality.',
+            'No crossover was allowed.',
+            'Bleeding was less common with ECMO.',
+          ],
+          answer: 'A',
+          why: '44 of 124 versus 57 of 125. Relative risk 0.76, 95% confidence interval 0.55 to 1.04, P=0.09. Bleeding that led to transfusion was more common with ECMO. Combes and colleagues, New England Journal of Medicine, 2018.',
+        },
+      ],
+      pearls: [
+        'Sweep clears carbon dioxide. Start low and move it slowly. The protocol owns the later rate.',
+        'ELSO’s suggested anti-Xa ranges are 0.3 to 0.5, 0.4 to 0.6, or 0.5 to 0.7 units/ml. The protocol picks one.',
+        'Pulse pressure under 5 to 10 mm Hg, pulmonary edema, or a closed aortic valve with a distended left ventricle is a call to unload.',
+      ],
+      pitfalls: [
+        'ECMO as a substitute for 6 ml/kg and a prone trial.',
+        'A heparin rate that is not the ECMO protocol.',
+        'A right radial gas that nobody sends on femoral venoarterial support.',
+      ],
+      related: [
+        { href: '/topics/shock-hemodynamics/mechanical-circulatory-support', label: 'Mechanical circulatory support' },
+        { href: '/topics/shock-hemodynamics/cardiogenic-shock-before-mechanical-support', label: 'Cardiogenic shock before a device' },
+        { href: '/topics/respiratory-failure', label: 'Respiratory failure' },
+        { href: '/topics/simulators/ecmo', label: 'ECMO simulator' },
+      ],
+    },
+  ),
+  teachingLesson(
+    'mechanical-circulatory-support',
+    'Mechanical circulatory support',
+    'A balloon, a microaxial pump, and VA-ECMO do different jobs. SCAI stage names how deep the shock is.',
+    10,
+    {
+      bedside:
+        'Cardiogenic shock is a pump that is not perfusing the body. The SCAI stage says whether the patient is only at risk, unstable with intact perfusion, hypoperfused, failing the first support, or in collapse. The shock team chooses a balloon, a microaxial pump, or venoarterial ECMO. The order set owns the vasopressor rate.',
+      rounds:
+        '“STEMI, cold, lactate rising, one vasopressor just started. That is SCAI C until time shows the first drug has failed. Revascularization is the infarct treatment. I am calling the shock team before this is collapse. DanGer is the microaxial-pump trial. ECLS-SHOCK did not lower 30-day death with early ECMO in infarct shock. I am not hanging a liter.”',
+      mechanism:
+        'Stage is about perfusion and trajectory, not a single blood-pressure cutoff. A balloon counterpulsation may help unload the left ventricle when an inotrope is also running, and the data for that practice are limited. A microaxial pump pulls blood from the left ventricle and ejects it into the aorta. Venoarterial ECMO supports the circulation from outside the heart and can carry both ventricles and a malignant rhythm, at the cost of afterload on the left ventricle. None of these devices opens a coronary artery.',
+      algorithm: [
+        'Name the SCAI stage. A is at risk and not yet unstable. B is hypotension or a compensatory tachycardia, or clearly abnormal filling pressures, with perfusion still intact. C is hypoperfusion, before treatment or already needing a drug or a device. D is failure of that first support over time. E is collapse or ongoing cardiopulmonary resuscitation.',
+        'If the first hour needs two vasopressors, that can still be stage C. Stage D needs time after the first therapy has failed, or escalation of the dose or the device.',
+        'Open the artery when the shock is an infarct. That revascularization is the cardiac-emergencies problem. Do not give a fluid bolus to a wet patient.',
+        'Support the pressure from the order set. The order set owns the vasopressor rate and any inotrope rate.',
+        'Call the shock team for the device. An intra-aortic balloon is an unloading adjunct with limited data. Impella CP is the pump studied in DanGer Shock. Venoarterial ECMO is the circuit for severe biventricular failure or malignant arrhythmia, and ECLS-SHOCK is the infarct-shock trial.',
+      ],
+      table: {
+        caption: 'What each support is for',
+        headers: ['Support', 'The job', 'What the trial showed'],
+        rows: [
+          [
+            'Intra-aortic balloon',
+            'May assist left-ventricular unloading when an inotrope is also running',
+            'ELSO says the data are limited, although the practice is widespread',
+          ],
+          [
+            'Impella CP',
+            'Microaxial pump from the left ventricle to the aorta, in the shock team’s hands',
+            'DanGer Shock: lower 180-day death in STEMI cardiogenic shock, with more adverse events',
+          ],
+          [
+            'Venoarterial ECMO',
+            'Circulation for severe biventricular failure or malignant arrhythmia',
+            'ECLS-SHOCK: 30-day death was not lower in infarct shock with planned revascularization, and bleeding was higher',
+          ],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'The defining finding of cardiogenic shock at SCAI stage C is hypoperfusion, not a low number with warm skin and intact perfusion. That earlier picture is stage B. Stage A is an acute cardiac diagnosis that only puts the patient at risk. Stage E is cardiovascular collapse or ongoing resuscitation. The patient in front of you is usually an infarct, a failing chronic heart, or a rhythm, cold and oliguric, with a rising lactate.',
+        },
+        {
+          heading: 'First actions',
+          body: 'Revascularize an infarct. Hold the pressure with the vasopressor on the order set. Do not flood a congested patient. Call the shock team while the stage is still C, not after the first therapy has already failed and the patient is in collapse. DanGer Shock assigned patients with STEMI and cardiogenic shock to Impella CP plus standard care or standard care alone. Death at 180 days occurred in 82 of 179 patients (45.8%) with the pump and in 103 of 176 (58.5%) with standard care (hazard ratio 0.74; 95% confidence interval 0.55 to 0.99; P=0.04). A composite of severe bleeding, limb ischemia, hemolysis, device failure, or worsening aortic regurgitation occurred in 24.0% versus 6.2% (relative risk 4.74; 95% confidence interval 2.36 to 9.55). Renal-replacement therapy was used in 41.9% versus 26.7%. ECLS-SHOCK assigned patients with infarct-related cardiogenic shock and planned early revascularization to early extracorporeal life support plus usual care or usual care alone. Death at 30 days occurred in 100 of 209 (47.8%) and 102 of 208 (49.0%) (relative risk 0.98; 95% confidence interval 0.80 to 1.19; P=0.81). Moderate or severe bleeding occurred in 23.4% versus 9.6%. Peripheral vascular complications that needed a procedure occurred in 11.0% versus 3.8%. The [Impella simulator](/topics/simulators/impella) and the [ECMO simulator](/topics/simulators/ecmo) show the consoles. The shock team sets the device.',
+        },
+        {
+          heading: 'The error',
+          body: 'A balloon treated as if it were a full circulatory pump. Impella placed because a trial exists, without the shock team, and without telling the room that the safety composite was higher. Venoarterial ECMO as an automatic next step in every infarct shock, which is the strategy ECLS-SHOCK did not show a mortality benefit for. A liter into wet lungs while the device conversation is happening.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call the shock team for the device and the access vessel, and the clinician who can open the artery if the shock is an infarct, because the device choice and the reperfusion are what change the outcome.',
+        },
+        {
+          heading: 'Source',
+          body: 'Naidu SS, Baran DA, et al. SCAI SHOCK stage classification expert consensus update. Journal of the American College of Cardiology. 2022;79:933-946. Also published in the Journal of the Society for Cardiovascular Angiography and Interventions. 2022. doi: [10.1016/j.jacc.2022.01.018](https://doi.org/10.1016/j.jacc.2022.01.018). Lorusso R, Shekar K, MacLaren G, et al. ELSO interim guidelines for venoarterial extracorporeal membrane oxygenation in adult cardiac patients. ASAIO Journal. 2021. Møller JE, Engstrøm T, Jensen LO, et al. Microaxial flow pump or standard care in infarct-related cardiogenic shock. New England Journal of Medicine. 2024;390:1382-1393. doi: [10.1056/NEJMoa2312572](https://doi.org/10.1056/NEJMoa2312572). Thiele H, et al. Extracorporeal life support in infarct-related cardiogenic shock. New England Journal of Medicine. 2023. doi: [10.1056/NEJMoa2307227](https://doi.org/10.1056/NEJMoa2307227).',
+        },
+      ],
+      caseStem:
+        'A man with an anterior ST-elevation infarct is cold, oliguric, and on one vasopressor that was started 20 minutes ago. Lactate is 4. The artery is not yet open. A colleague asks for venoarterial ECMO immediately, a fluid bolus, and no call to the shock team because “the ECMO trial was negative.”',
+      caseMove:
+        'This is hypoperfusion on the first drug, which is SCAI stage C, not yet stage D, because time has not shown that the first support failed. Open the artery. Do not give the liter. Call the shock team. ECLS-SHOCK did not lower 30-day death with early extracorporeal support in infarct shock, and bleeding was higher, so ECMO is not an automatic next step. DanGer Shock is the trial that lowered 180-day death with Impella CP in STEMI cardiogenic shock, with a higher rate of serious device complications. The team chooses.',
+      questions: [
+        {
+          prompt: 'A patient is hypoperfused and has been on one vasopressor for 20 minutes. Which SCAI stage is that?',
+          choices: [
+            'Stage C. Stage D requires time after the first support has failed.',
+            'Stage A, because a drug is running.',
+            'Stage E, because any vasopressor is collapse.',
+            'Stage B, because hypoperfusion is still called preshock.',
+          ],
+          answer: 'A',
+          why: 'Stage C is hypoperfusion, untreated or needing support. More than one drug in the first minutes can still be stage C. Stage D is failure of the initial support over time. Naidu and colleagues, Journal of the American College of Cardiology, 2022.',
+        },
+        {
+          prompt: 'What did DanGer Shock show at 180 days?',
+          choices: [
+            'Death in 45.8% with Impella CP plus standard care versus 58.5% with standard care, and a higher composite of adverse events with the pump.',
+            'No difference in death, and fewer complications with the pump.',
+            'A balloon pump was the device under study.',
+            'The trial excluded ST-elevation infarcts.',
+          ],
+          answer: 'A',
+          why: '82 of 179 versus 103 of 176. Hazard ratio 0.74, 95% confidence interval 0.55 to 0.99, P=0.04. The safety composite was 24.0% versus 6.2%. Møller and colleagues, New England Journal of Medicine, 2024.',
+        },
+        {
+          prompt: 'What did ECLS-SHOCK show at 30 days in infarct-related cardiogenic shock?',
+          choices: [
+            'Death was 47.8% with early extracorporeal support versus 49.0% with usual care. The difference was not significant, and bleeding was more common with support.',
+            'A large mortality benefit for routine early ECMO.',
+            'Revascularization was withheld in both arms.',
+            'Vascular complications were less common with ECMO.',
+          ],
+          answer: 'A',
+          why: '100 of 209 versus 102 of 208. Relative risk 0.98, 95% confidence interval 0.80 to 1.19, P=0.81. Moderate or severe bleeding was 23.4% versus 9.6%. Thiele and colleagues, New England Journal of Medicine, 2023.',
+        },
+      ],
+      pearls: [
+        'Stage C is hypoperfusion. Stage D is the first support failing over time. Stage E is collapse.',
+        'DanGer lowered 180-day death and raised device complications. ECLS-SHOCK did not lower 30-day death.',
+        'The order set owns the vasopressor rate. The shock team owns the device.',
+      ],
+      pitfalls: [
+        'A fluid bolus in a wet, cold patient while the device is being discussed.',
+        'Reading ECLS-SHOCK as a reason never to call the shock team.',
+        'Reading DanGer as permission to place Impella without the team.',
+      ],
+      related: [
+        { href: '/topics/shock-hemodynamics/clinical-ecmo', label: 'Clinical ECMO' },
+        { href: '/topics/shock-hemodynamics/cardiogenic-shock-before-mechanical-support', label: 'Cardiogenic shock before a device' },
+        { href: '/topics/cardiac-emergencies/acute-coronary-syndrome', label: 'Acute coronary syndrome' },
+        { href: '/topics/simulators/impella', label: 'Impella simulator' },
+        { href: '/topics/simulators/ecmo', label: 'ECMO simulator' },
+      ],
+    },
+  ),
 ]
