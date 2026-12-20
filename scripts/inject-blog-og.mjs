@@ -13,6 +13,28 @@ copyFileSync(join(dist, 'index.html'), join(dist, '404.html'))
 
 const posts = [
   {
+    slug: 'site-updates-december-20',
+    title: 'Site Updates: The Four Labs Sweep Like a Monitor',
+    description:
+      'Ventilator, RHC, Impella, and ECMO now draw live traces the way a bedside monitor does. Pressure, flow, and the device signals follow the patient and the settings.',
+    image: '/blog/cover-site-updates.jpg',
+    imageAlt: 'Site Updates wordmark on a light PulmCritCare background',
+    imageType: 'image/jpeg',
+    imageWidth: '1248',
+    imageHeight: '832',
+  },
+  {
+    slug: 'site-updates-december-15',
+    title: 'Site Updates: Devices, the Kidney, and the Bleed',
+    description:
+      'New lessons for ECMO, mechanical support, hyperkalemia, continuous renal replacement, TTP, HIT, and massive transfusion. The acid-base pages now share one Winter range. AxialSprint is on Resources.',
+    image: '/blog/cover-site-updates.jpg',
+    imageAlt: 'Site Updates wordmark on a light PulmCritCare background',
+    imageType: 'image/jpeg',
+    imageWidth: '1248',
+    imageHeight: '832',
+  },
+  {
     slug: 'site-updates-bedside-lessons',
     title: 'Site Updates: The Lessons Teach the Disease',
     description:

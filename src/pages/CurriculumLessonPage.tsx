@@ -6,6 +6,19 @@ import { getCurriculumLesson } from '../data/curriculum-lessons'
 import { getCurriculumOutline } from '../data/curriculum-outlines'
 import { getTopicBySlug } from '../data/content'
 
+/** Hubs whose lesson questions are on the lesson page, not behind the hub index. */
+const inlineQuestionHubs = new Set([
+  'endocrine-emergencies',
+  'gi-and-liver',
+  'neuro-basics',
+  'aki-and-electrolytes',
+  'acid-base-disorders',
+  'bleeding-clots-and-reversal',
+  'cardiac-emergencies',
+  'oncologic-emergencies',
+  'toxicology',
+])
+
 export function CurriculumLessonPage({ hubSlug }: { hubSlug: string }) {
   const { lessonSlug } = useParams<{ lessonSlug: string }>()
   const hub = getCurriculumOutline(hubSlug)
@@ -43,20 +56,14 @@ export function CurriculumLessonPage({ hubSlug }: { hubSlug: string }) {
           <p className="mt-4 text-lg text-gray-600">{lesson.description}</p>
         </header>
 
-        {hubSlug !== 'endocrine-emergencies' &&
-          hubSlug !== 'gi-and-liver' &&
-          hubSlug !== 'neuro-basics' && (
+        {!inlineQuestionHubs.has(hubSlug) && (
           <TopicSelfAssessmentLink hubSlug={hubSlug} groupId={lesson.slug} />
         )}
 
         <div className="mt-10">
           <MarkdownContent
             content={lesson.content}
-            omitSelfAssessment={
-              hubSlug !== 'endocrine-emergencies' &&
-              hubSlug !== 'gi-and-liver' &&
-              hubSlug !== 'neuro-basics'
-            }
+            omitSelfAssessment={!inlineQuestionHubs.has(hubSlug)}
           />
         </div>
       </div>

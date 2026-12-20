@@ -7,6 +7,178 @@ import type { BlogPostWithAuthor } from '../types/database'
  */
 export const staticSiteBlogPosts: BlogPostWithAuthor[] = [
   {
+    id: 'static-site-update-december-20-2026',
+    title: 'Site Updates: The Four Labs Sweep Like a Monitor',
+    slug: 'site-updates-december-20',
+    excerpt:
+      'Ventilator, RHC, Impella, and ECMO now draw live traces the way a bedside monitor does. Pressure, flow, and the device signals follow the patient and the settings.',
+    content: `## What’s new
+
+The four labs still run the same cases. What changed is the screen you watch, and the physiology behind the traces.
+
+**[Open the simulators →](/topics/simulators)**
+
+### The traces stay put
+
+[Ventilator](/topics/simulators/vent), [RHC](/topics/simulators/rhc), [Impella](/topics/simulators/impella), and [ECMO](/topics/simulators/ecmo) now paint live waveforms into a stationary sweep buffer. A vertical writing head moves left to right. A short erase gap sits immediately ahead of the cursor. A peak that is already drawn stays in place until the next pass overwrites it.
+
+If your browser asks for reduced motion, the sweep holds still and the traces stay readable.
+
+### Ventilator
+
+The [ventilator lab](/topics/simulators/vent) now builds pressure, flow, and volume from a time-stepped lung-mechanics model. The curves move with compliance, resistance, PEEP, and the settings on the ventilator. The same stationary sweep draws the live scalars.
+
+### Right heart catheterization
+
+The [RHC lab](/topics/simulators/rhc) now runs an ECG-clocked hemodynamic engine in mmHg. RA, RV, PA, and wedge sit with a simultaneous ECG. Catheter-transducer damping, respiratory swing, and the pathology already on the case are on the tracing. The sweep is the same bedside pattern.
+
+### Impella
+
+The [Impella lab](/topics/simulators/impella) now sets flow from a beat-level LV and aorta model coupled to an H–Q pump curve, with \`ΔP = AoP − LVP\`, across P0–P9.
+
+Raising support unloads the LV, so PCWP falls. Pulse pressure narrows, and at higher P-levels the aortic trace uncouples. The aortic signal has an upstroke, a dicrotic dip, and Windkessel runoff. Motor current follows \`ΔP\`, and it flattens when both sensors sit in the same chamber.
+
+The live console can show \`Position in Aorta\`, afterload, ECMELLA, and motor failure. The AIC traces use the stationary sweep.
+
+### ECMO
+
+On [VA-ECMO](/topics/simulators/ecmo), arterial pulse pressure, systolic and diastolic aortic pressure, and PCWP now move with RPM and flow, native cardiac output and contractility, SVR, and LV unloading.
+
+North–South (Harlequin) saturations follow the mixing cloud between retrograde ECMO flow and antegrade native output, plus gas exchange in the native lung.
+
+Membrane \`ΔP = Part − Pint\` stays consistent in every state, including thrombosis and oxygenator failure. VV recirculation saturation follows effective oxygen delivery from the recirculation fraction. Venous drainage chatter is erratic and oscillatory on \`Pven\` and pump flow.
+
+The console draws live arterial line (ABP), CVP, drainage pressure (\`Pven\`), and pump-flow traces on the same stationary sweep.
+
+Cases, scoring, and the handovers are unchanged. The lesson pages and **[History and Medicine](/topics/history-and-medicine)** are unchanged.
+
+> **Educational only.** These trainers are for bedside teaching — not manufacturer product trainers or institutional protocols. Follow your unit’s pathways.
+
+Questions or content ideas? Use the [contact form](/contact).
+
+---
+
+**Start here:** [Open the simulators →](/topics/simulators)
+`,
+    cover_image_url: '/blog/cover-site-updates.jpg',
+    tags: ['Site Updates', 'Critical Care'],
+    published: true,
+    author_id: 'static-site',
+    created_at: '2026-12-20T22:00:00.000Z',
+    updated_at: '2026-12-20T22:00:00.000Z',
+    profiles: {
+      display_name: 'PulmCritCare',
+      email: 'breathe@pulmcritcare.com',
+    },
+    blog_attachments: [],
+  },
+  {
+    id: 'static-site-update-december-15-2026',
+    title: 'Site Updates: Devices, the Kidney, and the Bleed',
+    slug: 'site-updates-december-15',
+    excerpt:
+      'New lessons for ECMO, mechanical support, hyperkalemia, continuous renal replacement, TTP, HIT, and massive transfusion. The acid-base pages now share one Winter range. AxialSprint is on Resources.',
+    content: `## What’s new
+
+New lessons for the diseases you call about overnight. The acid-base pages that use Winter’s formula now use one range. Resources has one new link.
+
+**[Open Clinical Topics →](/topics)**
+
+### AxialSprint
+
+[Resources](/resources), in Simulators and hemodynamics, now links [AxialSprint](https://axialsprint.com/). It is a free browser game for learning CT anatomy, by Olivier Lachance, ICU physician.
+
+### One Winter range
+
+The acid-base pages that teach Winter’s formula now use the same range, ±2. [Severe metabolic acidemia](/topics/acid-base-disorders/severe-metabolic-acidemia) was the page that differed. [Acid-Base](/topics/acid-base-disorders) is the hub.
+
+Questions that used to sit only on the hub index now sit on the lesson for [AKI and Electrolytes](/topics/aki-and-electrolytes), [Acid-Base](/topics/acid-base-disorders), [Bleeding and Clots](/topics/bleeding-clots-and-reversal), [Cardiac Emergencies](/topics/cardiac-emergencies), [Oncologic Emergencies](/topics/oncologic-emergencies), and [Toxicology](/topics/toxicology).
+
+The same is true for the short lectures in [POCUS Module 4](/topics/pocus/modules/4): [diaphragm](/topics/pocus/diaphragm-ultrasound), [airway](/topics/pocus/airway-ultrasound), [gastric](/topics/pocus/gastric-ultrasound), and [a repeat scan after an intervention](/topics/pocus/repeat-scan-after-the-intervention).
+
+### ECMO and mechanical support
+
+[Clinical ECMO](/topics/shock-hemodynamics/clinical-ecmo) and [mechanical circulatory support](/topics/shock-hemodynamics/mechanical-circulatory-support) are on [Shock & Hemodynamics](/topics/shock-hemodynamics). The lessons link the ECMO and Impella labs that were already on [Simulators](/topics/simulators).
+
+The ECMO lesson cites the ELSO adult venovenous and venoarterial guidelines, the 2021 ELSO anticoagulation guideline, and EOLIA. The support lesson cites the 2022 SCAI shock-stage update, DanGer Shock, and ECLS-SHOCK.
+
+Combes A, et al. N Engl J Med. 2018. doi:10.1056/NEJMoa1800385.
+
+Tonna JE, et al. ASAIO J. 2021. Lorusso R, et al. ASAIO J. 2021. McMichael ABV, et al. ASAIO J. 2022;68:303-310.
+
+Naidu SS, Baran DA, et al. J Am Coll Cardiol. 2022;79:933-946.
+
+Møller JE, et al. N Engl J Med. 2024;390:1382-1393. doi:10.1056/NEJMoa2312572.
+
+Thiele H, et al. N Engl J Med. 2023. doi:10.1056/NEJMoa2307227.
+
+### Hyperkalemia and continuous renal replacement
+
+[Hyperkalemia](/topics/aki-and-electrolytes/hyperkalemia) and [continuous renal replacement](/topics/aki-and-electrolytes/continuous-renal-replacement) are on [AKI and Electrolytes](/topics/aki-and-electrolytes).
+
+Hyperkalemia follows the UK Kidney Association guideline of October 2023 and the 2020 KDIGO controversies conference on potassium. Continuous therapy follows the 2012 KDIGO AKI guideline. The timing section cites STARRT-AKI and AKIKI. The dose section cites RENAL and the ATN trial.
+
+Alfonzo A, et al. UK Kidney Association clinical practice guideline: management of hyperkalaemia in adults. October 2023.
+
+Clase CM, et al. Kidney Int. 2020;97:42-61. doi:10.1016/j.kint.2019.09.018.
+
+KDIGO clinical practice guideline for acute kidney injury. Kidney Int Suppl. 2012;2.
+
+STARRT-AKI Investigators. N Engl J Med. 2020. doi:10.1056/NEJMoa2000741.
+
+Gaudry S, et al. N Engl J Med. 2016. doi:10.1056/NEJMoa1603017.
+
+RENAL Replacement Therapy Study Investigators. N Engl J Med. 2009;361:1627-1638. doi:10.1056/NEJMoa0902413.
+
+VA/NIH Acute Renal Failure Trial Network. N Engl J Med. 2008. doi:10.1056/NEJMoa0802639.
+
+### TTP, HIT, and massive transfusion
+
+Three lessons on [Bleeding and Clots](/topics/bleeding-clots-and-reversal).
+
+[Thrombotic thrombocytopenic purpura](/topics/bleeding-clots-and-reversal/thrombotic-thrombocytopenic-purpura) follows the 2020 ISTH diagnosis and treatment guidelines.
+
+[Heparin-induced thrombocytopenia](/topics/bleeding-clots-and-reversal/heparin-induced-thrombocytopenia) follows the ASH 2018 guideline. The 4Ts score on the page is the one in the Cuker meta-analysis.
+
+[Massive transfusion](/topics/bleeding-clots-and-reversal/massive-transfusion) uses the ABC score, PROPPR, and CRASH-2, including the timing analysis. The hospital protocol still owns the ratio.
+
+Zheng XL, et al. J Thromb Haemost. 2020;18:2486-2495. doi:10.1111/jth.15006.
+
+Zheng XL, et al. J Thromb Haemost. 2020. doi:10.1111/jth.15010.
+
+Cuker A, et al. Blood Adv. 2018;2(22). doi:10.1182/bloodadvances.2018024489.
+
+Cuker A, et al. Blood. 2012;120:4160-4167. doi:10.1182/blood-2012-07-443051.
+
+Nunez TC, et al. J Trauma. 2009. doi:10.1097/TA.0b013e3181961c35.
+
+Holcomb JB, et al. JAMA. 2015. doi:10.1001/jama.2015.12.
+
+CRASH-2 trial collaborators. Lancet. 2010. doi:10.1016/S0140-6736(10)60835-5.
+
+CRASH-2 collaborators. Lancet. 2011. doi:10.1016/S0140-6736(11)60278-X.
+
+**[Simulators](/topics/simulators)** and **[History and Medicine](/topics/history-and-medicine)** are unchanged.
+
+Questions or content ideas? Use the [contact form](/contact).
+
+---
+
+**Start here:** [Open Clinical Topics →](/topics)
+`,
+    cover_image_url: '/blog/cover-site-updates.jpg',
+    tags: ['Site Updates', 'Critical Care'],
+    published: true,
+    author_id: 'static-site',
+    created_at: '2026-12-15T12:00:00.000Z',
+    updated_at: '2026-12-15T12:00:00.000Z',
+    profiles: {
+      display_name: 'PulmCritCare',
+      email: 'breathe@pulmcritcare.com',
+    },
+    blog_attachments: [],
+  },
+  {
     id: 'static-site-update-icu-rotation-2026-12-06',
     title: 'Site Updates: A Path Through the Rotation',
     slug: 'site-updates-icu-rotation',

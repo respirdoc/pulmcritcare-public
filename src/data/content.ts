@@ -330,6 +330,12 @@ export const learningToolGroups: LearningToolGroup[] = [
         description:
           'Free 3D virtual bronchoscopy simulator. Advance, withdraw, torque, and flex the scope through 14 stops down to the segmental bronchi, with a rotatable bronchial tree model and labeled segments. No account needed.',
       },
+      {
+        name: 'AxialSprint',
+        url: 'https://axialsprint.com/',
+        description:
+          'A free browser game for learning CT anatomy, by Olivier Lachance, ICU physician. Scroll axial slices and find the named structure; accuracy streaks multiply the score, speed adds a bonus, and misses are reviewed. Chest and abdomen levels are coming.',
+      },
     ],
   },
   {

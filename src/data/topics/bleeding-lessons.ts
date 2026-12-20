@@ -432,4 +432,323 @@ export const bleedingLessons = [
       ],
     },
   ),
+  teachingLesson(
+    'thrombotic-thrombocytopenic-purpura',
+    'Thrombotic thrombocytopenic purpura',
+    'Fragmented red cells and a very low platelet count. Plasma exchange starts before the ADAMTS13 result when suspicion is high.',
+    5,
+    {
+      bedside:
+        'Immune TTP is a platelet count under 100 × 10⁹/L with microangiopathic hemolysis and a kidney that is relatively spared. Draw ADAMTS13 before plasma exchange or any blood product. If suspicion is high, start plasma exchange and corticosteroids without waiting. Caplacizumab and rituximab are added on the ISTH conditions. The order set owns the corticosteroid dose. Platelets are not the treatment of the count.',
+      rounds:
+        '“Platelets 12, schistocytes, LDH high, haptoglobin gone, creatinine only mildly up. I am drawing ADAMTS13 now, before any product. Suspicion is high, so plasma exchange and corticosteroids start without the result. Caplacizumab can start before the result in that setting and stops if activity comes back over 20. Hematology is on the way. I am not transfusing platelets to fix the number.”',
+      mechanism:
+        'ADAMTS13 cuts large von Willebrand multimers. When activity is severely deficient, platelets stick to those multimers and plug small vessels. More than 95% of cases are immune, from an autoantibody. Inherited deficiency is under 5% overall, and more of the cases in young children and pregnancy. The plug shears red cells, so the smear shows schistocytes, haptoglobin falls, and lactate dehydrogenase rises. The platelet count falls because platelets are consumed in those plugs. Giving platelets to chase the number does not replace the missing enzyme.',
+      algorithm: [
+        'Name the picture: platelets under 100 × 10⁹/L, microangiopathic hemolysis, and a kidney that is not the dominant failure. Incidence is about 2 to 6 per million.',
+        'Estimate pretest probability. ISTH names the PLASMIC score or the French score and did not grade either one. High suspicion in their pathway is about a 90% pretest probability.',
+        'Draw ADAMTS13 activity, and an inhibitor or antibody, before plasma exchange or any blood product.',
+        'If suspicion is high, start therapeutic plasma exchange and corticosteroids without waiting. ISTH makes a strong recommendation for adding corticosteroids to plasma exchange and does not specify the steroid dose. The order set owns that dose. Consider caplacizumab before the result, and add rituximab once activity is under 10 IU/dL.',
+        'If activity is over 20 IU/dL, stop caplacizumab and look for another diagnosis. Between 10 and 20, the hematologist decides. If suspicion is intermediate or low, do not start caplacizumab until activity is under 10 with an inhibitor or antibody.',
+      ],
+      table: {
+        caption: 'What ISTH says to add, and how sure they were',
+        headers: ['Treatment', 'Recommendation', 'Certainty'],
+        rows: [
+          ['Corticosteroids added to plasma exchange', 'Strong, for a first episode and for relapse', 'Very low certainty evidence'],
+          ['Rituximab added to corticosteroids and plasma exchange', 'Conditional', 'Very low certainty evidence'],
+          ['Caplacizumab for an acute episode', 'Conditional', 'Moderate certainty evidence'],
+          ['Caplacizumab when suspicion is not high', 'Wait for ADAMTS13 under 10 IU/dL', 'Conditional, low certainty, in the diagnosis guideline'],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'The defining finding is thrombocytopenia with microangiopathic hemolysis: hemoglobin below the reference range, low haptoglobin, a high lactate dehydrogenase, and schistocytes, with renal function relatively preserved. Severe ADAMTS13 deficiency is activity under 10 IU/dL, or under 10% of normal. Activity over 20 IU/dL is a negative result in the ISTH pathway. Caplacizumab blocks the platelet–von Willebrand interaction. It does not replace ADAMTS13 and it does not remove the antibody. Stopping it after the platelet count recovers, while activity is still under 10 IU/dL, can bring the disease back. It is given with the guidance of a clinician who has used it.',
+        },
+        {
+          heading: 'First actions',
+          body: 'Draw the sample. Call hematology or the apheresis service. Start plasma exchange and corticosteroids when suspicion is high. Do not wait on the laboratory to begin those two. Add caplacizumab early only in that high-suspicion path, and only where ADAMTS13 testing will come back. Add rituximab when the result confirms severe deficiency. If there is no access to ADAMTS13 testing, ISTH suggests not using caplacizumab.',
+        },
+        {
+          heading: 'The error',
+          body: 'A platelet transfusion as the treatment of the count, before plasma exchange. Waiting for ADAMTS13 before starting plasma exchange when the picture is already TTP. Starting caplacizumab when suspicion is low and the activity is still unknown. Stopping caplacizumab because the platelet count normalized while ADAMTS13 is still under 10. A steroid dose invented at the bedside instead of the order set.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call hematology or the apheresis clinician now, because plasma exchange and caplacizumab are their procedure and their drug.',
+        },
+        {
+          heading: 'Source',
+          body: 'Zheng XL, Vesely SK, Cataland SR, et al. ISTH guidelines for the diagnosis of thrombotic thrombocytopenic purpura. Journal of Thrombosis and Haemostasis. 2020;18:2486–2495. doi: [10.1111/jth.15006](https://doi.org/10.1111/jth.15006). Zheng XL, Vesely SK, Cataland SR, et al. ISTH guidelines for treatment of thrombotic thrombocytopenic purpura. Journal of Thrombosis and Haemostasis. 2020. doi: [10.1111/jth.15010](https://doi.org/10.1111/jth.15010).',
+        },
+      ],
+      caseStem:
+        'A woman has platelets of 15 × 10⁹/L, schistocytes, a lactate dehydrogenase of several times normal, and a creatinine of 1.3 mg/dL. She is confused. Someone orders a unit of platelets for the morning procedure and says to wait for ADAMTS13 before calling apheresis.',
+      caseMove:
+        'Draw ADAMTS13 before any blood product. Start plasma exchange and corticosteroids now. Do not transfuse platelets to fix the count. Caplacizumab can be considered before the result because suspicion is high, and it stops if activity is over 20. Call hematology.',
+      questions: [
+        {
+          prompt: 'Suspicion of TTP is high. ADAMTS13 will not return for a day. What starts now?',
+          choices: [
+            'Plasma exchange and corticosteroids, after the ADAMTS13 sample is drawn.',
+            'Nothing until the activity result is back.',
+            'A platelet transfusion to raise the count above 50.',
+            'Caplacizumab alone, with no plasma exchange.',
+          ],
+          answer: 'A',
+          why: 'The ISTH diagnosis pathway says to draw ADAMTS13 before plasma exchange or any blood product, then start plasma exchange and corticosteroids without waiting when suspicion is high. Adding corticosteroids to plasma exchange is a strong recommendation, very low certainty evidence.',
+        },
+        {
+          prompt: 'ADAMTS13 activity returns at 8 IU/dL. What does that result mean for caplacizumab in the ISTH pathway?',
+          choices: [
+            'It is a positive result, under 10 IU/dL. Caplacizumab continues if it was started, and rituximab is considered.',
+            'It is negative. Stop everything.',
+            'It is equivocal, between 10 and 20, so the result is ignored.',
+            'Caplacizumab replaces plasma exchange once the number is known.',
+          ],
+          answer: 'A',
+          why: 'Under 10 IU/dL, or under 10% of normal, is a positive result. Over 20 is negative and caplacizumab stops. Between 10 and 20 needs judgment. Caplacizumab does not correct ADAMTS13 deficiency.',
+        },
+        {
+          prompt: 'Which statement matches the ISTH caplacizumab recommendation?',
+          choices: [
+            'Conditional, moderate certainty, for an acute episode, and only with a clinician who knows the drug.',
+            'Strong, high certainty, for every thrombocytopenia.',
+            'A bedside dose that replaces corticosteroids.',
+            'Use it when ADAMTS13 testing will never be available.',
+          ],
+          answer: 'A',
+          why: 'The treatment guideline suggests caplacizumab, a conditional recommendation with moderate certainty evidence, under an experienced clinician. If ADAMTS13 testing cannot be obtained, the diagnosis guideline suggests not using it.',
+        },
+      ],
+      pearls: [
+        'Draw ADAMTS13 before plasma exchange or any blood product.',
+        'High suspicion: plasma exchange and corticosteroids now. The order set owns the steroid dose.',
+        'Activity under 10 continues the TTP plan. Activity over 20 looks for another disease.',
+      ],
+      pitfalls: [
+        'Platelets to fix the count while plasma exchange waits.',
+        'Caplacizumab with low suspicion and no activity result.',
+        'Stopping caplacizumab because the count recovered while activity is still under 10.',
+      ],
+      related: [
+        { href: '/topics/bleeding-clots-and-reversal', label: 'Bleeding and Clots' },
+        { href: '/topics/aki-and-electrolytes', label: 'AKI and Electrolytes' },
+        { href: '/topics/bleeding-clots-and-reversal/heparin-induced-thrombocytopenia', label: 'Heparin-induced thrombocytopenia' },
+      ],
+    },
+  ),
+  teachingLesson(
+    'heparin-induced-thrombocytopenia',
+    'Heparin-induced thrombocytopenia',
+    'The platelet count falls on heparin. A low 4Ts score rules it out. Everyone else stops heparin.',
+    6,
+    {
+      bedside:
+        'HIT is a platelet-activating antibody against platelet factor 4 and heparin. The 4Ts score is 0 to 8. Zero to 3 is low, 4 to 5 is intermediate, and 6 to 8 is high. A low score does not get a HIT laboratory test or empiric treatment. Intermediate or high: stop every heparin, including flushes, and start a non-heparin anticoagulant if the score is high, or if there is another reason for therapeutic anticoagulation. The order set owns that rate. Do not start warfarin until the platelets recover.',
+      rounds:
+        '“Platelets fell by half on day 7 of heparin, new clot, no other cause. That is a high 4Ts score. All heparin is stopped, including the flush. Argatroban or bivalirudin from the order set, because he is critically ill. Immunoassay now, functional assay if it is positive. No warfarin until the platelets are at least 150. No routine platelet transfusion.”',
+      mechanism:
+        'Immunoglobulin G against platelet factor 4–heparin complexes activates platelets and generates thrombin. The count falls and new thrombosis appears. Unfractionated heparin and low-molecular-weight heparin both do this. The incidence among heparin-exposed inpatients ranges from under 0.1% to 7%, depending on the heparin, the duration, and whether the patient is surgical or medical. A low 4Ts score misses almost no true cases. An intermediate or high score still needs a laboratory test, because most of those patients do not have HIT.',
+      algorithm: [
+        'Score the 4Ts: thrombocytopenia, timing, thrombosis, and other causes. Zero to 3 is low, 4 to 5 is intermediate, and 6 to 8 is high. If data are missing, score toward the higher possibility and recalculate when the story changes.',
+        'A low score: do not send HIT tests and do not start empiric HIT treatment. ASH makes that a strong recommendation.',
+        'Intermediate or high: stop all heparin, including flushes. Send an immunoassay. If it is positive and a functional assay can be sent, send it.',
+        'A high score starts a non-heparin anticoagulant at therapeutic intensity even before the laboratory returns. An intermediate score starts one when there is another reason for therapeutic anticoagulation. The choices ASH lists are argatroban, bivalirudin, danaparoid, fondaparinux, and a direct oral anticoagulant. In critical illness, argatroban or bivalirudin may be preferred because the effect is shorter. The order set owns the rate.',
+        'Do not start warfarin until the platelet count has recovered, usually to at least 150 × 10⁹/L. If warfarin is already on, stop it and give intravenous vitamin K with the non-heparin anticoagulant. Do not transfuse platelets routinely.',
+      ],
+      table: {
+        caption: 'What the 4Ts score changes',
+        headers: ['Score', 'Class', 'What ASH says'],
+        rows: [
+          ['0 to 3', 'Low', 'Do not test and do not treat empirically. Strong recommendation, moderate certainty'],
+          ['4 to 5', 'Intermediate', 'Stop heparin. Immunoassay. A non-heparin anticoagulant if therapeutic anticoagulation is otherwise needed'],
+          ['6 to 8', 'High', 'Stop heparin and start a non-heparin anticoagulant at therapeutic intensity. Strong recommendation, moderate certainty'],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'The defining finding is a fall in the platelet count on heparin, scored with timing, thrombosis, and the absence of another cause. In the Cuker meta-analysis, a low score had a negative predictive value of 0.998 (95% confidence interval 0.970 to 1.000). The positive predictive value was 0.14 (0.09 to 0.22) for an intermediate score and 0.64 (0.40 to 0.82) for a high score. Lo and colleagues found that a low score rarely confirmed as HIT, and that an intermediate or high score meant different things in different hospitals.',
+        },
+        {
+          heading: 'First actions',
+          body: 'Stop heparin. That includes line flushes and heparin-coated circuits if they are the exposure. Start a non-heparin anticoagulant when the recommendation above says to. Send the immunoassay, then a functional assay such as a serotonin-release assay if the immunoassay is positive and the assay is available. A negative immunoassay at an intermediate score lets you stop the non-heparin drug and resume heparin if heparin is still indicated. That resumption is a strong recommendation, moderate certainty.',
+        },
+        {
+          heading: 'The error',
+          body: 'A HIT workup and a non-heparin drip for a low 4Ts score. Leaving a heparin flush running. Starting warfarin while the platelets are still low, which ASH recommends against. A routine platelet transfusion. An inferior vena cava filter, which ASH recommends against. A drug rate that is not on the order set.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call hematology, because the anticoagulant choice and the functional assay are theirs.',
+        },
+        {
+          heading: 'Source',
+          body: 'Cuker A, Arepally GM, Chong BH, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia. Blood Advances. 2018;2(22). doi: [10.1182/bloodadvances.2018024489](https://doi.org/10.1182/bloodadvances.2018024489). Cuker A, Gimotty PA, Crowther MA, Warkentin TE. Predictive value of the 4Ts scoring system for heparin-induced thrombocytopenia: a systematic review and meta-analysis. Blood. 2012;120:4160–4167. doi: [10.1182/blood-2012-07-443051](https://doi.org/10.1182/blood-2012-07-443051). Lo GK, Juhl D, Warkentin TE, Sigouin CS, Eichler P, Greinacher A. Evaluation of pretest clinical score (4 T’s) for the diagnosis of heparin-induced thrombocytopenia in two clinical settings. Journal of Thrombosis and Haemostasis. 2006;4:759–765. doi: [10.1111/j.1538-7836.2006.01787.x](https://doi.org/10.1111/j.1538-7836.2006.01787.x).',
+        },
+      ],
+      caseStem:
+        'On day 2 of a heparin infusion the platelets are 140 × 10⁹/L, down from 160. There is no clot. Another cause is obvious. The 4Ts score is 2. Someone stops heparin, sends a HIT panel, and starts argatroban.',
+      caseMove:
+        'This is a low score. Do not send the panel and do not start argatroban for HIT. Resume heparin if anticoagulation is still needed. Recalculate the score if the story changes.',
+      questions: [
+        {
+          prompt: 'A 4Ts score is 2. What does ASH recommend?',
+          choices: [
+            'Do not send HIT tests and do not start empiric HIT treatment.',
+            'Stop all heparin and start argatroban.',
+            'Send a functional assay first.',
+            'Start warfarin the same day.',
+          ],
+          answer: 'A',
+          why: 'A score of 0 to 3 is low. ASH strongly recommends against laboratory testing and empiric treatment at a low probability, moderate certainty. A low score had a negative predictive value of 0.998 in the Cuker meta-analysis.',
+        },
+        {
+          prompt: 'The 4Ts score is 7 and the immunoassay is not back. Which anticoagulant plan matches ASH?',
+          choices: [
+            'Stop all heparin, including flushes, and start a non-heparin anticoagulant at therapeutic intensity. The order set owns the rate.',
+            'Continue heparin until the functional assay returns.',
+            'Start warfarin tonight and stop heparin in the morning.',
+            'Transfuse platelets to a normal count, then choose a drug.',
+          ],
+          answer: 'A',
+          why: 'A high score prompts a strong recommendation, moderate certainty, to stop heparin and start a non-heparin anticoagulant. ASH suggests argatroban, bivalirudin, danaparoid, fondaparinux, or a direct oral anticoagulant, a conditional recommendation with very low certainty. Warfarin waits until the platelets recover, usually to at least 150 × 10⁹/L.',
+        },
+        {
+          prompt: 'Acute HIT, no bleeding, average bleeding risk. What about platelets?',
+          choices: [
+            'ASH suggests against a routine platelet transfusion.',
+            'Transfuse to a count above 50 as a standing order.',
+            'Transfuse only after warfarin is started.',
+            'Platelets replace the need for a non-heparin anticoagulant.',
+          ],
+          answer: 'A',
+          why: 'That suggestion is conditional, with low certainty. Transfusion may still be an option if the patient is bleeding or at high risk of bleeding.',
+        },
+      ],
+      pearls: [
+        'Low score: stop the HIT workup. Intermediate or high: stop every heparin.',
+        'Immunoassay first. Functional assay if the immunoassay is positive and the assay can be sent.',
+        'Warfarin waits for a platelet count that has recovered, usually at least 150 × 10⁹/L.',
+      ],
+      pitfalls: [
+        'A heparin flush left running.',
+        'Warfarin while the platelets are still falling.',
+        'A routine platelet transfusion, or a HIT drip for a score of 2.',
+      ],
+      related: [
+        { href: '/topics/bleeding-clots-and-reversal/venous-thromboembolism-treatment', label: 'Venous thromboembolism' },
+        { href: '/topics/bleeding-clots-and-reversal', label: 'Bleeding and Clots' },
+        { href: '/topics/bleeding-clots-and-reversal/thrombotic-thrombocytopenic-purpura', label: 'Thrombotic thrombocytopenic purpura' },
+      ],
+    },
+  ),
+  teachingLesson(
+    'massive-transfusion',
+    'Massive transfusion',
+    'Activate the protocol. The ratio, tranexamic acid, and calcium are the first moves. The protocol owns the packs.',
+    7,
+    {
+      bedside:
+        'Massive transfusion is bleeding that will outrun a type-and-screen. The ABC score uses four bedside items: a penetrating mechanism, a positive FAST, systolic pressure of 90 mm Hg or less, and a heart rate of at least 120. Two or more predicted massive transfusion. Give blood products in the hospital ratio, not a crystalloid bolus in place of plasma. Tranexamic acid is 1 g over 10 minutes, then 1 g over 8 hours, and it is for the first 3 hours after injury. Check ionized calcium. The protocol owns the pack contents, the temperature target, and any viscoelastic trigger.',
+      rounds:
+        '“Penetrating trauma, FAST positive, pressure 80, heart rate 130. ABC score 4. Protocol is open. First cooler is the hospital 1:1:1 pack, not saline as the volume plan. Tranexamic acid 1 g over 10 minutes, then 1 g over 8 hours, because we are inside 3 hours. Ionized calcium is being sent. I am not waiting for a hemoglobin of 7.”',
+      mechanism:
+        'Hemorrhage consumes red cells, clotting factors, and platelets together, and it cools the patient. Citrate in the products binds ionized calcium, so the heart loses contractility while the hemoglobin is still being replaced. A crystalloid bolus replaces volume without replacing clot. Tranexamic acid inhibits fibrinolysis. Given early, it reduces death from bleeding. Given after 3 hours, the same drug was associated with more death from bleeding. Viscoelastic tests can show which part of the clot is missing, and the hospital protocol sets the cutoff that changes the next pack.',
+      algorithm: [
+        'Score ABC if the patient is a trauma arrival: penetrating mechanism, positive FAST, systolic pressure 90 mm Hg or less, heart rate at least 120. Two or more is the published prediction threshold. Activate the hospital protocol. Do not wait for a hemoglobin of 7 g/dL.',
+        'Transfuse plasma, platelets, and red cells together. PROPPR compared 1:1:1 with 1:1:2. Mortality was not significantly different. The protocol owns which ratio and which pack is on the cooler.',
+        'Give tranexamic acid 1 g intravenously over 10 minutes, then 1 g over 8 hours, if the patient is a bleeding trauma patient and the injury was within 3 hours. Do not start it after 3 hours.',
+        'Send an ionized calcium and replace it. The calcium lesson has the peripheral gluconate dose and the common floor. The protocol owns the product and the rate.',
+        'Warm the patient. If the protocol uses a viscoelastic test, follow its trigger for more plasma, platelets, or fibrinogen. Do not invent that cutoff.',
+      ],
+      table: {
+        caption: 'What the trials actually found',
+        headers: ['Trial', 'Comparison', 'Result'],
+        rows: [
+          ['PROPPR', '1:1:1 versus 1:1:2', '24-hour death 12.7% versus 17.0%, P=.12. 30-day death 22.4% versus 26.1%, P=.26. Exsanguination by 24 hours 9.2% versus 14.6%, P=.03'],
+          ['CRASH-2', 'Tranexamic acid versus placebo, assigned within 8 hours', 'All-cause death 14.5% versus 16.0%, relative risk 0.91. Death from bleeding 4.9% versus 5.7%'],
+          ['CRASH-2 timing', 'Same dose, split by hours since injury', 'Death from bleeding fell at or before 1 hour and between 1 and 3 hours, and rose after 3 hours'],
+        ],
+      },
+      sections: [
+        {
+          heading: 'Who this is',
+          body: 'The defining finding is hemorrhage that will require a massive transfusion, not a stable anemia. In the ABC cohort, massive transfusion occurred in 12.4% of the analyzed level I arrivals, and the authors noted that it occurs in about 3% of civilian trauma patients. An ABC score of 2 or greater was 75% sensitive and 86% specific and correctly classified 85%. The area under the curve was 0.842, similar to two laboratory scores.',
+        },
+        {
+          heading: 'First actions',
+          body: 'Open the protocol. PROPPR randomized 680 patients, 338 to 1:1:1 and 342 to 1:1:2, on top of local care. More patients in the 1:1:1 group achieved hemostasis (86% versus 78%, P=.006). They received more plasma (median 7 versus 5 units) and more platelets (12 versus 6 units) and the same red cells (9 units) over 24 hours, without more of the prespecified complications. CRASH-2 randomized 20,211 adults. The dose is 1 g over 10 minutes, then 1 g over 8 hours. The timing analysis found death from bleeding in 5.3% versus 7.7% when treatment was at or before 1 hour (relative risk 0.68, 95% confidence interval 0.57 to 0.82), 4.8% versus 6.1% between 1 and 3 hours (relative risk 0.79, 0.64 to 0.97), and 4.4% versus 3.1% after 3 hours (relative risk 1.44, 1.12 to 1.84).',
+        },
+        {
+          heading: 'The error',
+          body: 'Waiting for a hemoglobin of 7 g/dL while the patient is exsanguinating. A crystalloid bolus used as the substitute for plasma. Tranexamic acid started after 3 hours. No ionized calcium during a fast transfusion. A ratio invented at the bedside instead of the protocol. A viscoelastic cutoff that the protocol does not use.',
+        },
+        {
+          heading: 'Who to call',
+          body: 'Call the clinician who runs the massive-transfusion protocol, because the pack contents, the ratio, and the viscoelastic triggers are theirs.',
+        },
+        {
+          heading: 'Source',
+          body: 'Nunez TC, et al. Early prediction of massive transfusion in trauma: simple as ABC (assessment of blood consumption)? Journal of Trauma. 2009. doi: [10.1097/TA.0b013e3181961c35](https://doi.org/10.1097/TA.0b013e3181961c35). Holcomb JB, et al. Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio and mortality in patients with severe trauma: the PROPPR randomized clinical trial. JAMA. 2015. doi: [10.1001/jama.2015.12](https://doi.org/10.1001/jama.2015.12). CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2): a randomised, placebo-controlled trial. Lancet. 2010. doi: [10.1016/S0140-6736(10)60835-5](https://doi.org/10.1016/S0140-6736(10)60835-5). CRASH-2 collaborators. The importance of early treatment with tranexamic acid in bleeding trauma patients: an exploratory analysis of the CRASH-2 randomised controlled trial. Lancet. 2011. doi: [10.1016/S0140-6736(11)60278-X](https://doi.org/10.1016/S0140-6736(11)60278-X).',
+        },
+      ],
+      caseStem:
+        'A patient arrives 4 hours after a crash. Pressure is 85, heart rate is 130, FAST is positive, and the mechanism is blunt. Hemoglobin is 9 g/dL. Someone orders two liters of saline, tranexamic acid, and a platelet pack “because the ratio should be 1:1:1,” and does not send an ionized calcium.',
+      caseMove:
+        'Open the hospital protocol rather than inventing the cooler. Do not start tranexamic acid: the injury was more than 3 hours ago, and that window was associated with more death from bleeding. Saline is not the substitute for plasma. Send an ionized calcium. The protocol, not a bedside guess, chooses the packs.',
+      questions: [
+        {
+          prompt: 'Which ABC findings predict massive transfusion, and what threshold was published?',
+          choices: [
+            'Penetrating mechanism, positive FAST, systolic pressure 90 mm Hg or less, and heart rate at least 120. A score of 2 or more.',
+            'Hemoglobin under 7 g/dL alone.',
+            'A blunt mechanism and a normal FAST.',
+            'Heart rate over 100, with no other item.',
+          ],
+          answer: 'A',
+          why: 'Those are the four unweighted ABC items. A score of 2 or greater was 75% sensitive and 86% specific in the Nunez cohort.',
+        },
+        {
+          prompt: 'What did PROPPR show for 24-hour and 30-day mortality with 1:1:1 versus 1:1:2?',
+          choices: [
+            'No significant mortality difference at either time. Exsanguination by 24 hours was lower with 1:1:1, and more patients achieved hemostasis.',
+            'A significant reduction in 30-day mortality with 1:1:1.',
+            'More complications with 1:1:1, so 1:1:2 is required.',
+            'The trial did not give platelets.',
+          ],
+          answer: 'A',
+          why: '24-hour death 12.7% versus 17.0%, P=.12. 30-day death 22.4% versus 26.1%, P=.26. Exsanguination 9.2% versus 14.6%, P=.03. Hemostasis 86% versus 78%, P=.006. The hospital protocol still owns the pack.',
+        },
+        {
+          prompt: 'A bleeding trauma patient is 4 hours from injury. What does the CRASH-2 timing analysis say about tranexamic acid?',
+          choices: [
+            'Do not start it. After 3 hours, death from bleeding was higher with tranexamic acid.',
+            'Give 1 g over 10 minutes, then 1 g over 8 hours, because the benefit grows with time.',
+            'Give it only if the hemoglobin is under 7.',
+            'The primary trial forbade any dose inside 3 hours.',
+          ],
+          answer: 'A',
+          why: 'After 3 hours, death from bleeding was 4.4% versus 3.1%, relative risk 1.44 (95% confidence interval 1.12 to 1.84). At or before 1 hour, and between 1 and 3 hours, that death fell. The dose in the trial was 1 g over 10 minutes, then 1 g over 8 hours.',
+        },
+      ],
+      pearls: [
+        'ABC of 2 or more is a reason to open the protocol, not a reason to wait for hemoglobin.',
+        'Tranexamic acid 1 g, then 1 g, inside 3 hours. Not after.',
+        'The protocol owns the ratio, the packs, and any viscoelastic cutoff. Check ionized calcium.',
+      ],
+      pitfalls: [
+        'Crystalloid in place of plasma.',
+        'Tranexamic acid after 3 hours.',
+        'A bedside ratio that is not the hospital protocol.',
+      ],
+      related: [
+        { href: '/topics/aki-and-electrolytes/calcium-magnesium-and-the-transfusion', label: 'Calcium during transfusion' },
+        { href: '/topics/bleeding-clots-and-reversal', label: 'Bleeding and Clots' },
+        { href: '/topics/shock-hemodynamics', label: 'Shock and Hemodynamics' },
+      ],
+    },
+  ),
 ]
