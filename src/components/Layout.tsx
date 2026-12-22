@@ -5,7 +5,7 @@ import { Footer } from './Footer'
 export function Layout() {
   const { pathname } = useLocation()
   const path = pathname.replace(/\/+$/, '') || '/'
-  // The hub is a normal page. Only a lab or case fills the screen.
+  // The hub is a normal page. Only a lab, case, or patient-education visual fills the screen.
   const isSimulationEmbed = path.startsWith('/topics/simulators/')
 
   if (isSimulationEmbed) {

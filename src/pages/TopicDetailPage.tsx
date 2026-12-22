@@ -6,6 +6,7 @@ import { MarkdownContent } from '../components/MarkdownContent'
 import { TopicSelfAssessmentLink } from '../components/SelfAssessmentLink'
 import { IcuFundamentalsSubtopicCard } from '../components/IcuFundamentalsSubtopicCard'
 import { ShockSubtopicCard } from '../components/ShockSubtopicCard'
+import { PatientEducationLinks } from '../components/PatientEducationLinks'
 import { SimulatorLabLinks } from '../components/SimulatorLabLinks'
 import { TopicContent } from '../components/TopicContent'
 import { getAirwayLessons, airwayTopicSlug } from '../data/airway-management'
@@ -182,8 +183,14 @@ export function TopicDetailPage({ slug: slugProp }: { slug?: string } = {}) {
         )}
 
         {topic.content.trim() !== '' && (
-          <div className={isSimulators ? 'mx-auto mt-12 max-w-3xl' : 'mt-10'}>
+          <div className="mt-10">
             <TopicContent topic={topic} />
+          </div>
+        )}
+
+        {isSimulators && (
+          <div className="mt-12">
+            <PatientEducationLinks />
           </div>
         )}
 

@@ -201,6 +201,20 @@ function buildClinicalTopics(): SiteMapNode {
           path: '/topics/simulators/vent',
           description: 'Modes, waveforms, asynchrony, and crisis cases',
         },
+        {
+          id: 'simulators-patient-education',
+          title: 'Patient Education',
+          path: '/topics/simulators/patient-education',
+          description: 'Plain-language visuals for clinic and bedside conversations',
+          children: [
+            {
+              id: 'simulators-patient-education-ph',
+              title: 'Pulmonary Hypertension',
+              path: '/topics/simulators/patient-education/pulmonary-hypertension',
+              description: 'Pre-capillary, post-capillary, and combined PH on the full circuit',
+            },
+          ],
+        },
       ],
     })
   }
