@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 
-/** Clinic Conversations card, sized like one ICU simulator lab card. */
+/** Clinic Conversations cards, sized like one ICU simulator lab card. */
 export function PatientEducationLinks() {
   return (
     <section aria-label="Clinic Conversations">
@@ -35,6 +35,28 @@ export function PatientEducationLinks() {
             </p>
             <span className="mt-4 text-sm font-semibold text-primary-600 sm:mt-6">
               See the circuit
+            </span>
+          </Link>
+        </li>
+        <li>
+          <Link
+            to="/topics/simulators/patient-education/dyspnea-hyperinflation"
+            className="group flex h-full flex-col rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:border-primary-200 hover:shadow-lg hover:shadow-primary-50 sm:p-6"
+          >
+            <p className="text-xs font-semibold uppercase tracking-wider text-primary-700">
+              Bedside visual
+            </p>
+            <h3 className="mt-2 text-xl font-semibold tracking-tight text-gray-900 group-hover:text-primary-700 sm:text-2xl">
+              Dyspnea & Hyperinflation
+            </h3>
+            <p className="mt-2 text-sm font-medium text-gray-900">
+              Why trapped air makes exertion feel harder.
+            </p>
+            <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-gray-600 sm:line-clamp-none">
+              Watch air trapping, breath stacking, and shrinking breathing room as breathing speeds up.
+            </p>
+            <span className="mt-4 text-sm font-semibold text-primary-600 sm:mt-6">
+              See air trapping
             </span>
           </Link>
         </li>

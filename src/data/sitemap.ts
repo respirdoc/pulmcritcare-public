@@ -213,6 +213,12 @@ function buildClinicalTopics(): SiteMapNode {
               path: '/topics/simulators/patient-education/pulmonary-hypertension',
               description: 'Pre-capillary, post-capillary, and combined PH on the full circuit',
             },
+            {
+              id: 'simulators-patient-education-hyperinflation',
+              title: 'Dyspnea & Pulmonary Hyperinflation',
+              path: '/topics/simulators/patient-education/dyspnea-hyperinflation',
+              description: 'Why shortness of breath worsens with exertion when lungs trap air',
+            },
           ],
         },
       ],

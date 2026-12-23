@@ -7,6 +7,7 @@ export const SIMULATION_LABS = ['ecmo', 'impella', 'rhc', 'vent'] as const
 export const SIMULATION_PATIENT_EDUCATION_PATHS = [
   'patient-education',
   'patient-education/pulmonary-hypertension',
+  'patient-education/dyspnea-hyperinflation',
 ] as const
 
 const LABS = new Set<string>(SIMULATION_LABS)
@@ -26,6 +27,8 @@ const LABS = new Set<string>(SIMULATION_LABS)
  *     → /patient-education
  *   /topics/simulators/patient-education/pulmonary-hypertension
  *     → /patient-education/pulmonary-hypertension
+ *   /topics/simulators/patient-education/dyspnea-hyperinflation
+ *     → /patient-education/dyspnea-hyperinflation
  */
 export function simulationPathFromSiteSplat(splat?: string): string {
   const parts = (splat ?? '').split('/').filter(Boolean)
