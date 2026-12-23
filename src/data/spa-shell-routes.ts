@@ -16,7 +16,7 @@ import { getAllReadingArticles } from './reading-list'
 import { getRespiratoryFailureSubtopics } from './respiratory-failure'
 import { getShockSubtopics } from './shock-hemodynamics'
 import { getStaticPublishedPosts } from './site-blog-posts'
-import { SIMULATION_LABS } from '../lib/simulation'
+import { SIMULATION_LABS, SIMULATION_PATIENT_EDUCATION_PATHS } from '../lib/simulation'
 import { topicSelfAssessmentHubSlugs } from './topic-question-groups'
 import { getVentilatorSubtopics } from './ventilators'
 
@@ -121,6 +121,10 @@ export function spaShellPaths(): string[] {
     paths.add(`/topics/simulators/${lab}`)
     paths.add(`/topics/simulators/${lab}/intro`)
     paths.add(`/topics/simulators/${lab}/principles`)
+  }
+
+  for (const path of SIMULATION_PATIENT_EDUCATION_PATHS) {
+    paths.add(`/topics/simulators/${path}`)
   }
 
   for (const subtopic of getVentilatorSubtopics()) {

@@ -132,20 +132,7 @@ Many ICU tools you use every day began as answers to a war, an epidemic, or a si
     description:
       'Live ventilator, ECMO, Impella, and right-heart catheter cases with an attending-style debrief.',
     weight: 9,
-    content: `Practice the cases you hope not to meet alone at 3 a.m. Each lab runs a live patient: change a setting and the pressures, flows, saturations, and alarms respond. Nothing in the case title gives away the diagnosis. When you close the case, a debrief explains the problem and the moves that mattered.
-
-ECMO, Impella, and right-heart catheter cases are mostly managed by attendings and fellows. Use those labs to understand what you are seeing on rounds. If you are new to the simulators, start with the Ventilator lab’s intro case.
-
-### How a case runs
-
-1. Read the handoff. It is written like a night-float signout: setting, numbers, and what you can see.
-2. Assess and act. Adjust the device or treatment and watch the patient respond in real time. The event log explains the effect of each move.
-3. Close the case and read the debrief.
-
-**Level guide.** Intro is a first exposure to the device. Intermediate is a common problem. Advanced is a crisis or combined support.
-
-For teaching only. These are not manufacturer trainers or institutional protocols. Follow your unit’s pathways.
-`,
+    content: '',
   },
 ]
 

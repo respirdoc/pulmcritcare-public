@@ -3,6 +3,12 @@ export const SIMULATION_ORIGIN = 'https://pulmcritcare-simulation.vercel.app'
 
 export const SIMULATION_LABS = ['ecmo', 'impella', 'rhc', 'vent'] as const
 
+/** Patient-education routes hosted on the same simulation app. */
+export const SIMULATION_PATIENT_EDUCATION_PATHS = [
+  'patient-education',
+  'patient-education/pulmonary-hypertension',
+] as const
+
 const LABS = new Set<string>(SIMULATION_LABS)
 
 /**
@@ -16,6 +22,10 @@ const LABS = new Set<string>(SIMULATION_LABS)
  *   /topics/simulators/impella/:id  → /impella/:id
  *   /topics/simulators/rhc/:id      → /rhc/:id
  *   /topics/simulators/vent/:id     → /vent/:id
+ *   /topics/simulators/patient-education
+ *     → /patient-education
+ *   /topics/simulators/patient-education/pulmonary-hypertension
+ *     → /patient-education/pulmonary-hypertension
  */
 export function simulationPathFromSiteSplat(splat?: string): string {
   const parts = (splat ?? '').split('/').filter(Boolean)

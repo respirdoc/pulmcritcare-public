@@ -5,6 +5,7 @@ import { simulationUrlFromSiteSplat } from '../../lib/simulation'
 export function SimulationEmbedPage() {
   const { '*': splat } = useParams()
   const src = simulationUrlFromSiteSplat(splat)
+  const isPatientEducation = (splat ?? '').startsWith('patient-education')
 
   return (
     <div className="flex h-dvh flex-col bg-white">
@@ -30,7 +31,11 @@ export function SimulationEmbedPage() {
         </a>
       </div>
       <iframe
-        title="PulmCritCare Simulation"
+        title={
+          isPatientEducation
+            ? 'PulmCritCare Patient Education'
+            : 'PulmCritCare Simulation'
+        }
         src={src}
         className="min-h-0 w-full flex-1 border-0"
         allow="fullscreen"
