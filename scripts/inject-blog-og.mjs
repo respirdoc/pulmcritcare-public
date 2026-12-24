@@ -13,6 +13,17 @@ copyFileSync(join(dist, 'index.html'), join(dist, '404.html'))
 
 const posts = [
   {
+    slug: 'site-updates-december-24',
+    title: 'Site Updates: The Chambers and the Inhaler',
+    description:
+      'The pulmonary hypertension visual now draws narrowed capillaries and the chamber changes in each pattern. The dyspnea visual has a No inhaler / Inhaler toggle for the bronchodilator talk at the bedside.',
+    image: '/blog/cover-site-updates.jpg',
+    imageAlt: 'Site Updates wordmark on a light PulmCritCare background',
+    imageType: 'image/jpeg',
+    imageWidth: '1248',
+    imageHeight: '832',
+  },
+  {
     slug: 'site-updates-december-23',
     title: 'Site Updates: Clinic Conversations for the Exam Room',
     description:
