@@ -7,6 +7,56 @@ import type { BlogPostWithAuthor } from '../types/database'
  */
 export const staticSiteBlogPosts: BlogPostWithAuthor[] = [
   {
+    id: 'static-site-update-december-24-2026',
+    title: 'Site Updates: The Chambers and the Inhaler',
+    slug: 'site-updates-december-24',
+    excerpt:
+      'The pulmonary hypertension visual now draws narrowed capillaries and the chamber changes in each pattern. The dyspnea visual has a No inhaler / Inhaler toggle for the bronchodilator talk at the bedside.',
+    content: `## What’s new
+
+[Clinic Conversations](/topics/simulators/patient-education) still sits under the four ICU labs on [Simulators](/topics/simulators). Two of those pictures now show more of what you point at in the room.
+
+**[Open Clinic Conversations →](/topics/simulators/patient-education)**
+
+### Pulmonary hypertension
+
+[Pulmonary Hypertension](/topics/simulators/patient-education/pulmonary-hypertension) still walks the full heart–lung–body circuit, then pre-capillary, post-capillary, and combined pulmonary hypertension.
+
+The narrowed lung vessel lanes now show concentric capillary narrowing. A narrowed capillary is drawn apart from a distended, backed-up vessel in post-capillary PH, and from a closed lane.
+
+The chambers now change size with the pattern, and with exertion. In pre-capillary PH the right ventricle is larger and thicker-walled, the septum bows left, and the left ventricle is compressed. In post-capillary PH the left atrium is enlarged and the left ventricle is stiffer. In combined PH both the right ventricle and the left atrium enlarge.
+
+### Dyspnea and air trapping
+
+[Dyspnea & Pulmonary Hyperinflation](/topics/simulators/patient-education/dyspnea-hyperinflation) still shows air trapping as breathing speeds up.
+
+A **No inhaler / Inhaler** toggle is on the page. With the inhaler, the small airways stay wider on exhalation. During heavy exertion the trapped-air baseline falls from 5.2 L to 3.4 L. The diaphragm recovers its dome, and the room left for the next breath rises from 0.8 L to 2.6 L. The toggle sits with pursed-lip breathing and the exertion presets.
+
+### Built for the visit
+
+Open the page, turn the screen, and point. The picture is there so the explanation stays short and the visit stays on time.
+
+> **Educational only.** These pages are for patient education and bedside discussion. They are not individualized medical advice.
+
+Questions or content ideas? Use the [contact form](/contact).
+
+---
+
+**Start here:** [Open Clinic Conversations →](/topics/simulators/patient-education)
+`,
+    cover_image_url: '/blog/cover-site-updates.jpg',
+    tags: ['Site Updates', 'Critical Care'],
+    published: true,
+    author_id: 'static-site',
+    created_at: '2026-12-24T18:00:00.000Z',
+    updated_at: '2026-12-24T18:00:00.000Z',
+    profiles: {
+      display_name: 'PulmCritCare',
+      email: 'breathe@pulmcritcare.com',
+    },
+    blog_attachments: [],
+  },
+  {
     id: 'static-site-update-december-23-2026',
     title: 'Site Updates: Clinic Conversations for the Exam Room',
     slug: 'site-updates-december-23',
