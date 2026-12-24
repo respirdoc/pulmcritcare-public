@@ -7,6 +7,60 @@ import type { BlogPostWithAuthor } from '../types/database'
  */
 export const staticSiteBlogPosts: BlogPostWithAuthor[] = [
   {
+    id: 'static-site-update-december-23-2026',
+    title: 'Site Updates: Clinic Conversations for the Exam Room',
+    slug: 'site-updates-december-23',
+    excerpt:
+      'Clinic Conversations is on Simulators, with visuals for dyspnea and air trapping, and for pulmonary hypertension. They are built to pull up and show a patient without adding time to the visit.',
+    content: `## What’s new
+
+[Simulators](/topics/simulators) still opens with the four ICU labs. Under them is **Clinic Conversations**, a Patient Education section for the talk you have with a patient in the room.
+
+The goal is a picture simple enough to pull up and show quickly. It should fit the visit you already have.
+
+**[Open Clinic Conversations →](/topics/simulators/patient-education)**
+
+### Where they sit
+
+[ECMO](/topics/simulators/ecmo), [Impella](/topics/simulators/impella), [RHC](/topics/simulators/rhc), and [Ventilator](/topics/simulators/vent) are unchanged. Clinic Conversations sits with them on [Simulators](/topics/simulators). The [Patient Education hub](/topics/simulators/patient-education) lists the same two visuals.
+
+### Dyspnea and pulmonary hyperinflation
+
+[Dyspnea & Pulmonary Hyperinflation](/topics/simulators/patient-education/dyspnea-hyperinflation) is the newest bedside visual. It is for shortness of breath and air trapping during exertion.
+
+You can show what happens as breathing speeds up when the small airways are narrowed. Retained air stacks, breath by breath. The diaphragm flattens, and the room left to breathe shrinks. Slowing down with pursed-lip breathing helps the lungs empty again.
+
+### Pulmonary hypertension
+
+[Pulmonary Hypertension](/topics/simulators/patient-education/pulmonary-hypertension) is in the same section. It walks the patient through the full heart–lung–body circuit, then pre-capillary, post-capillary, and combined pulmonary hypertension.
+
+### Built for the visit
+
+Open the page, turn the screen, and point. The picture is there so the explanation stays short and the visit stays on time.
+
+I plan to keep building Clinic Conversations. If there is another topic you would want to show a patient, send it through the [contact form](/contact).
+
+> **Educational only.** These pages are for patient education and bedside discussion. They are not individualized medical advice.
+
+Questions or content ideas? Use the [contact form](/contact).
+
+---
+
+**Start here:** [Open Clinic Conversations →](/topics/simulators/patient-education)
+`,
+    cover_image_url: '/blog/cover-site-updates.jpg',
+    tags: ['Site Updates', 'Critical Care'],
+    published: true,
+    author_id: 'static-site',
+    created_at: '2026-12-23T18:00:00.000Z',
+    updated_at: '2026-12-23T18:00:00.000Z',
+    profiles: {
+      display_name: 'PulmCritCare',
+      email: 'breathe@pulmcritcare.com',
+    },
+    blog_attachments: [],
+  },
+  {
     id: 'static-site-update-december-20-2026',
     title: 'Site Updates: The Four Labs Sweep Like a Monitor',
     slug: 'site-updates-december-20',

@@ -13,6 +13,17 @@ copyFileSync(join(dist, 'index.html'), join(dist, '404.html'))
 
 const posts = [
   {
+    slug: 'site-updates-december-23',
+    title: 'Site Updates: Clinic Conversations for the Exam Room',
+    description:
+      'Clinic Conversations is on Simulators, with visuals for dyspnea and air trapping, and for pulmonary hypertension. They are built to pull up and show a patient without adding time to the visit.',
+    image: '/blog/cover-site-updates.jpg',
+    imageAlt: 'Site Updates wordmark on a light PulmCritCare background',
+    imageType: 'image/jpeg',
+    imageWidth: '1248',
+    imageHeight: '832',
+  },
+  {
     slug: 'site-updates-december-20',
     title: 'Site Updates: The Four Labs Sweep Like a Monitor',
     description:
