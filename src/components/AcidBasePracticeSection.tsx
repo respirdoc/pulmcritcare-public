@@ -3,6 +3,7 @@ import {
   acidBaseEquationCases,
   type AcidBasePracticeCase,
 } from '../data/acid-base-practice'
+import { AnswerReveal } from './AnswerReveal'
 
 function PracticeCaseList({
   cases,
@@ -19,25 +20,19 @@ function PracticeCaseList({
       <p className="mt-2 text-gray-600">{description}</p>
       <div className="mt-6 space-y-4">
         {cases.map((practiceCase) => (
-          <details
+          <AnswerReveal
             key={practiceCase.id}
-            className="group rounded-2xl border border-gray-100 bg-surface open:bg-white open:shadow-sm"
+            summary={
+              <>
+                <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
+                  {practiceCase.title}
+                </p>
+                <pre className="mt-2 whitespace-pre-wrap font-mono text-sm leading-relaxed text-gray-700">
+                  {practiceCase.labs}
+                </pre>
+              </>
+            }
           >
-            <summary className="cursor-pointer list-none rounded-2xl px-5 py-4 marker:content-none">
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
-                    {practiceCase.title}
-                  </p>
-                  <pre className="mt-2 whitespace-pre-wrap font-mono text-sm leading-relaxed text-gray-700">
-                    {practiceCase.labs}
-                  </pre>
-                </div>
-                <span className="shrink-0 rounded-full bg-primary-25 px-3 py-1 text-xs font-semibold text-primary-700 transition group-open:bg-primary-600 group-open:text-white">
-                  Reveal answer
-                </span>
-              </div>
-            </summary>
             <div className="space-y-4 border-t border-gray-100 px-5 py-4">
               <div>
                 <p className="text-sm font-semibold text-gray-900">Answer</p>
@@ -52,7 +47,7 @@ function PracticeCaseList({
                 </div>
               </div>
             </div>
-          </details>
+          </AnswerReveal>
         ))}
       </div>
     </section>
