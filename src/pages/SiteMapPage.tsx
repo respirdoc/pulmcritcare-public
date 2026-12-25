@@ -137,15 +137,15 @@ export function SiteMapPage() {
             <Link
               key={`glance-${node.id}`}
               to={node.path}
-              className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary-200 hover:shadow-md"
+              className="cursor-pointer rounded-2xl border border-gray-200 bg-white p-4 hover:border-gray-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600"
             >
               <p className="text-sm font-semibold text-gray-900">{node.title}</p>
-              <p className="mt-1 line-clamp-2 text-xs text-gray-500">
+              <p className="mt-2 text-xs leading-snug text-gray-500">
                 {node.description ?? node.path}
               </p>
               {node.children?.length ? (
                 <p className="mt-2 text-[11px] font-medium text-primary-600">
-                  {node.children.length} sections inside →
+                  {node.children.length} sections
                 </p>
               ) : (
                 <p className="mt-2 text-[11px] text-gray-400">{node.path}</p>

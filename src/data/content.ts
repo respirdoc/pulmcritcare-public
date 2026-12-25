@@ -130,7 +130,7 @@ Many ICU tools you use every day began as answers to a war, an epidemic, or a si
     slug: 'simulators',
     title: 'Simulators',
     description:
-      'Live ventilator, ECMO, Impella, and right-heart catheter cases with an attending-style debrief.',
+      'ICU simulator cases and clinic conversation visuals.',
     weight: 9,
     content: '',
   },

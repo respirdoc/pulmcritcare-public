@@ -1,10 +1,15 @@
 import { Link } from 'react-router-dom'
-import { ArrowLeft, ArrowUpRight, Layers } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { MarkdownContent } from '../components/MarkdownContent'
 import { TopicSelfAssessmentLink } from '../components/SelfAssessmentLink'
 import { getCurriculumLessons } from '../data/curriculum-lessons'
 import { indexCardDescriptions } from '../data/curriculum-index'
 import { getCurriculumOutline } from '../data/curriculum-outlines'
+import {
+  CLICKABLE_CARD_BODY_CLASS,
+  CLICKABLE_CARD_CLASS,
+  CLICKABLE_CARD_TITLE_CLASS,
+} from '../lib/clickable-card'
 
 export function CurriculumOutlinePage({ slug }: { slug: string }) {
   const topic = getCurriculumOutline(slug)
@@ -53,19 +58,10 @@ export function CurriculumOutlinePage({ slug }: { slug: string }) {
                 <Link
                   key={lesson.slug}
                   to={`/topics/${topic.slug}/${lesson.slug}`}
-                  className="group flex h-full flex-col rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-primary-200 hover:shadow-lg hover:shadow-primary-50"
+                  className={CLICKABLE_CARD_CLASS}
                 >
-                  <div className="mb-3 flex items-start justify-between gap-3">
-                    <Layers className="h-5 w-5 shrink-0 text-primary-400" />
-                    <ArrowUpRight className="h-4 w-4 text-gray-300 transition group-hover:text-primary-600" />
-                  </div>
-                  <h3 className="text-lg font-semibold leading-snug text-gray-900 group-hover:text-primary-700">
-                    {lesson.title}
-                  </h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-gray-600 line-clamp-4">
-                    {lesson.description}
-                  </p>
-                  <span className="mt-4 text-sm font-semibold text-primary-600">Open guide</span>
+                  <h3 className={CLICKABLE_CARD_TITLE_CLASS}>{lesson.title}</h3>
+                  <p className={CLICKABLE_CARD_BODY_CLASS}>{lesson.description}</p>
                 </Link>
               ))}
             </div>

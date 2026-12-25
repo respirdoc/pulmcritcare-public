@@ -5,7 +5,6 @@ const sizeClasses = {
   md: 'h-10',
   lg: 'h-16',
   xl: 'h-24',
-  hero: 'h-28 sm:h-32',
 } as const
 
 interface LogoProps {
