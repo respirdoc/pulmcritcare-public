@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpen, Sparkles } from 'lucide-react'
-import { Logo } from './Logo'
 import { getQuestionCount, getTopicPageCount } from '../lib/site-stats'
 
 export function Hero() {
@@ -53,30 +52,23 @@ export function Hero() {
           </div>
 
           <div className="relative">
-            <div className="rounded-3xl border border-primary-100 bg-white p-8 shadow-xl shadow-primary-100/50">
-              <div className="mb-6 flex justify-center sm:justify-start">
-                <Logo size="hero" />
-              </div>
-              <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
-                On your rotation
-              </p>
-              <h2 className="mt-3 text-2xl font-semibold text-gray-900">
+            <div className="rounded-3xl border border-primary-100 bg-white p-5 shadow-xl shadow-primary-100/50 sm:p-6">
+              <p className="text-sm font-medium text-primary-700">On your rotation</p>
+              <h2 className="mt-2 text-2xl font-semibold text-gray-900">
                 A path through the ICU, not a library.
               </h2>
-              <p className="mt-4 text-gray-600">
+              <p className="mt-2 text-gray-600">
                 Start with the core guides, then open the problem in front of you.
               </p>
 
-              <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              <div className="mt-4 grid grid-cols-2 gap-2">
                 {stats.map((stat) => (
                   <div
                     key={stat.label}
-                    className="rounded-2xl bg-primary-25 px-4 py-4 text-center"
+                    className="rounded-2xl bg-primary-25 px-3 py-3 text-center"
                   >
-                    <p className="text-2xl font-semibold text-primary-700">{stat.value}</p>
-                    <p className="text-xs font-medium uppercase tracking-wide text-gray-500">
-                      {stat.label}
-                    </p>
+                    <p className="text-xl font-semibold text-primary-700">{stat.value}</p>
+                    <p className="mt-1 text-sm text-gray-600">{stat.label}</p>
                   </div>
                 ))}
               </div>

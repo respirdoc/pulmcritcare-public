@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, ArrowRight, ClipboardList } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { MarkdownContent } from '../components/MarkdownContent'
 import { getTopicBySlug } from '../data/content'
 import {
@@ -7,6 +7,11 @@ import {
   ventilatorsTopicSlug,
 } from '../data/ventilators'
 import { getQuestionsForVentilatorSubtopic } from '../data/ventilators-questions'
+import {
+  CLICKABLE_CARD_BODY_CLASS,
+  CLICKABLE_CARD_CLASS,
+  CLICKABLE_CARD_TITLE_CLASS,
+} from '../lib/clickable-card'
 
 export function VentilatorSubtopicPage() {
   const { subtopicSlug } = useParams<{ subtopicSlug: string }>()
@@ -52,22 +57,12 @@ export function VentilatorSubtopicPage() {
           <div className="mt-8">
             <Link
               to={`/topics/${ventilatorsTopicSlug}/${subtopic.slug}/questions`}
-              className="group flex items-center justify-between gap-4 rounded-2xl border border-primary-100 bg-white px-5 py-4 shadow-sm transition hover:border-primary-200 hover:shadow-md"
+              className={CLICKABLE_CARD_CLASS}
             >
-              <div className="flex items-start gap-3">
-                <span className="mt-0.5 rounded-xl bg-primary-25 p-2 text-primary-700">
-                  <ClipboardList className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="font-semibold text-gray-900 group-hover:text-primary-700">
-                    Self-assessment questions
-                  </p>
-                  <p className="mt-1 text-sm text-gray-600">
-                    {questions.length} multiple-choice self-assessment questions for this guide
-                  </p>
-                </div>
-              </div>
-              <ArrowRight className="h-5 w-5 shrink-0 text-primary-600 transition group-hover:translate-x-0.5" />
+              <p className={CLICKABLE_CARD_TITLE_CLASS}>Self-assessment questions</p>
+              <p className={CLICKABLE_CARD_BODY_CLASS}>
+                {questions.length} multiple-choice self-assessment questions for this guide
+              </p>
             </Link>
           </div>
         )}
