@@ -241,6 +241,12 @@ export const learningToolGroups: LearningToolGroup[] = [
         description:
           'University of Hong Kong edX course with short videos and downloadable cases.',
       },
+      {
+        name: 'HibbertMed Whole-Body POCUS Simulator',
+        url: 'https://pocus.hibbertmed.com',
+        description:
+          'Interactive whole-body ultrasound simulator with cardiac views, 3D heart wall-motion cases, M-mode, PW Doppler and LVOT VTI, lung (BLUE protocol), IVC, FAST, and vascular/ocular scanning.',
+      },
     ],
   },
   {
