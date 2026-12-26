@@ -132,7 +132,7 @@ export function HomePage() {
             {rotationSteps.map((step, index) => (
               <li
                 key={step.title}
-                className="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm"
+                className="rounded-2xl border border-gray-100 bg-white p-5 shadow-[0_1px_2px_rgb(15_23_42_/_0.04),0_8px_20px_rgb(29_68_84_/_0.05)]"
               >
                 <p className="text-sm font-semibold uppercase tracking-wide text-primary-600">
                   {index + 1}
@@ -161,7 +161,7 @@ export function HomePage() {
             </div>
             <Link
               to="/topics"
-              className="hidden items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700 sm:inline-flex"
+              className="pressable hidden items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700 sm:inline-flex"
             >
               See all topics
               <ArrowRight className="h-4 w-4" />
@@ -178,7 +178,7 @@ export function HomePage() {
           </div>
           <Link
             to="/topics"
-            className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700 sm:hidden"
+            className="pressable mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700 sm:hidden"
           >
             See all topics
             <ArrowRight className="h-4 w-4" />
@@ -202,7 +202,7 @@ export function HomePage() {
             </p>
             <Link
               to="/topics/simulators"
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-primary-700"
+              className="pressable mt-8 inline-flex items-center gap-2 rounded-full bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-primary-700"
             >
               Open the simulators
               <ArrowRight className="h-4 w-4" />
@@ -225,7 +225,7 @@ export function HomePage() {
             </div>
             <Link
               to="/blog"
-              className="hidden items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700 sm:inline-flex"
+              className="pressable hidden items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700 sm:inline-flex"
             >
               View all updates
               <ArrowRight className="h-4 w-4" />
@@ -267,7 +267,7 @@ export function HomePage() {
           </div>
           <Link
             to="/topics/icu-fundamentals"
-            className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-primary-700 transition hover:bg-primary-25"
+            className="pressable inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-primary-700 hover:bg-primary-25"
           >
             Start here: ICU Fundamentals
             <ArrowRight className="h-4 w-4" />

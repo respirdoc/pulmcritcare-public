@@ -89,6 +89,17 @@ export function collectTagsFromPosts(posts: { tags?: string[] | null }[]): strin
   })
 }
 
+/** Fold case, accents, punctuation, and extra spaces so search stays forgiving. */
+export function normalizeSearchText(value: string): string {
+  return value
+    .normalize('NFKD')
+    .replace(/\p{M}+/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .replace(/\s+/g, ' ')
+}
+
 export function postMatchesTopicFilter(
   post: { title: string; excerpt?: string | null; tags?: string[] | null },
   selectedTag: string | null,
@@ -100,16 +111,12 @@ export function postMatchesTopicFilter(
     if (!hasTag) return false
   }
 
-  const query = searchQuery.trim().toLowerCase()
+  const query = normalizeSearchText(searchQuery)
   if (!query) return true
 
-  const searchable = [
-    post.title,
-    post.excerpt ?? '',
-    ...(post.tags ?? []),
-  ]
-    .join(' ')
-    .toLowerCase()
+  const searchable = normalizeSearchText(
+    [post.title, post.excerpt ?? '', ...(post.tags ?? [])].join(' '),
+  )
 
   return searchable.includes(query)
 }

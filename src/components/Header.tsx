@@ -122,7 +122,7 @@ export function Header() {
                 to={item.to}
                 end={item.end}
                 className={({ isActive }) =>
-                  `rounded-full px-4 py-2 text-sm font-medium transition ${
+                  `pressable rounded-full px-4 py-2 text-sm font-medium ${
                     isActive
                       ? 'bg-primary-25 text-primary-700'
                       : 'text-gray-600 hover:bg-gray-50 hover:text-primary-700'
@@ -137,7 +137,7 @@ export function Header() {
           <button
             ref={toggleRef}
             type="button"
-            className={`mobile-nav-toggle rounded-lg p-2 text-gray-600 hover:bg-gray-50 md:hidden ${
+            className={`mobile-nav-toggle pressable rounded-lg p-2 text-gray-600 hover:bg-gray-50 md:hidden ${
               open ? 'is-open' : ''
             }`}
             onClick={() => setOpen((value) => !value)}
@@ -168,7 +168,7 @@ export function Header() {
                 end={item.end}
                 onClick={() => setOpen(false)}
                 className={({ isActive }) =>
-                  `mobile-nav-link rounded-lg px-4 py-3 text-sm font-medium ${
+                  `mobile-nav-link pressable rounded-lg px-4 py-3 text-sm font-medium ${
                     isActive ? 'bg-primary-25 text-primary-700' : 'text-gray-700'
                   }`
                 }

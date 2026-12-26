@@ -116,7 +116,7 @@ export function ReadingArticlePage() {
               href={articleUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-primary-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-primary-700"
+              className="pressable inline-flex items-center gap-2 rounded-full bg-primary-600 px-6 py-3 text-sm font-semibold text-white hover:bg-primary-700"
             >
               {article.pubmedUrl
                 ? 'View on PubMed'
@@ -130,7 +130,7 @@ export function ReadingArticlePage() {
                 href={article.fullTextUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="ml-4 inline-flex items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700"
+                className="pressable ml-4 inline-flex items-center gap-2 text-sm font-semibold text-primary-600 hover:text-primary-700"
               >
                 Full text link
                 <ExternalLink className="h-4 w-4" />

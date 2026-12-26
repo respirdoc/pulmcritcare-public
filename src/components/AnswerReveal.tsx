@@ -21,8 +21,10 @@ export function AnswerReveal({
 
   return (
     <div
-      className={`answer-reveal rounded-2xl border border-gray-100 ${
-        open ? 'is-open bg-white shadow-sm' : 'bg-surface'
+      className={`answer-reveal pressable rounded-2xl border border-gray-100 ${
+        open
+          ? 'is-open bg-white shadow-[0_1px_2px_rgb(15_23_42_/_0.04),0_8px_20px_rgb(29_68_84_/_0.05)]'
+          : 'bg-surface'
       }`}
     >
       <div

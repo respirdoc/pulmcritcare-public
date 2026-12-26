@@ -72,13 +72,13 @@ export function BlogPage() {
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
                 placeholder="Search by title, topic, or tag..."
-                className="w-full rounded-2xl border border-gray-200 bg-white py-3 pl-11 pr-11 text-sm outline-none ring-primary-200 focus:ring-2"
+                className="w-full rounded-2xl border border-gray-100 bg-white py-3 pl-11 pr-11 text-sm shadow-[0_1px_2px_rgb(15_23_42_/_0.04)] outline-none ring-primary-200 focus:ring-2"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
+                  className="pressable absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
                   aria-label="Clear search"
                 >
                   <X className="h-4 w-4" />
@@ -92,7 +92,7 @@ export function BlogPage() {
                 <button
                   type="button"
                   onClick={() => selectTag(null)}
-                  className={`rounded-full px-3 py-1 text-sm font-semibold transition ${
+                  className={`pressable rounded-full px-3 py-1 text-sm font-semibold ${
                     !selectedTag
                       ? 'bg-primary-600 text-white'
                       : 'bg-white text-primary-700 ring-1 ring-primary-200 hover:bg-primary-25'
@@ -108,7 +108,7 @@ export function BlogPage() {
                       key={tag}
                       type="button"
                       onClick={() => selectTag(tag)}
-                      className={`rounded-full px-3 py-1 text-sm font-semibold transition ${
+                      className={`pressable rounded-full px-3 py-1 text-sm font-semibold ${
                         isActive
                           ? 'bg-primary-600 text-white'
                           : 'bg-white text-primary-700 ring-1 ring-primary-200 hover:bg-primary-25'
@@ -145,7 +145,7 @@ export function BlogPage() {
                 setSearchQuery('')
                 selectTag(null)
               }}
-              className="mt-4 text-sm font-semibold text-primary-600 hover:text-primary-700"
+              className="pressable mt-4 text-sm font-semibold text-primary-600 hover:text-primary-700"
             >
               Clear filters
             </button>

@@ -3,6 +3,7 @@ import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { splitTeachingSelfAssessment } from '../lib/teaching-self-assessment'
 import { ReadingArticleQuestions } from './ReadingArticleQuestions'
+import { ScrollFade } from './ScrollFade'
 
 function getNodeText(node: ReactNode): string {
   if (typeof node === 'string' || typeof node === 'number') return String(node)
@@ -42,9 +43,9 @@ function MarkdownBody({ content }: { content: string }) {
             </figure>
           ),
           table: ({ children }) => (
-            <div className="table-scroll">
+            <ScrollFade className="table-scroll">
               <table>{children}</table>
-            </div>
+            </ScrollFade>
           ),
           p: ({ children }) => {
             const text = getNodeText(children).trim()
