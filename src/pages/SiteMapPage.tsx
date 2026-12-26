@@ -1,6 +1,7 @@
 import { createContext, useContext, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ChevronDown, ChevronRight, Map, Network } from 'lucide-react'
+import { ChevronRight, Map, Network } from 'lucide-react'
+import { CLICKABLE_CARD_CLASS } from '../lib/clickable-card'
 import {
   countSiteMapNodes,
   getSiteMapTree,
@@ -40,11 +41,15 @@ function SiteMapTreeNode({
           <button
             type="button"
             onClick={() => setOpenLocal((v) => !v)}
-            className="mt-0.5 rounded-md p-0.5 text-gray-400 hover:bg-white hover:text-primary-600"
+            className="pressable mt-0.5 rounded-md p-0.5 text-gray-400 hover:bg-white hover:text-primary-600"
             aria-expanded={open}
             aria-label={open ? 'Collapse section' : 'Expand section'}
           >
-            {open ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}
+            <ChevronRight
+              className={`h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+                open ? 'rotate-90' : ''
+              }`}
+            />
           </button>
         ) : (
           <span className="ml-1 mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary-200" />
@@ -122,7 +127,7 @@ export function SiteMapPage() {
             <button
               type="button"
               onClick={() => setExpandAll((v) => !v)}
-              className="rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-medium text-primary-700 shadow-sm hover:border-primary-200"
+              className="pressable rounded-lg border border-gray-100 bg-white px-3 py-1.5 font-medium text-primary-700 shadow-[0_1px_2px_rgb(15_23_42_/_0.04)] hover:border-primary-200"
             >
               {expandAll ? 'Use compact tree' : 'Expand all branches'}
             </button>
@@ -137,7 +142,7 @@ export function SiteMapPage() {
             <Link
               key={`glance-${node.id}`}
               to={node.path}
-              className="cursor-pointer rounded-2xl border border-gray-200 bg-white p-4 hover:border-gray-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600"
+              className={CLICKABLE_CARD_CLASS}
             >
               <p className="text-sm font-semibold text-gray-900">{node.title}</p>
               <p className="mt-2 text-xs leading-snug text-gray-500">
